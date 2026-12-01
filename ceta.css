@@ -574,3 +574,227 @@ html { scroll-padding-top: 108px; }
  .alfred-classroom-frame .course-stage-status small { max-width:none; font-size:.69rem; line-height:1.4; }
  #application-evidence-tier { width:100%; min-width:0; max-width:100%; }
 }
+
+/* Campus homepage and classroom presentation. */
+body[data-page="index"] .page-main {
+  max-width: none;
+  padding: 0 0 72px;
+  background: #f7f4eb;
+}
+
+body[data-page="index"] .academic-banner.grizzly-hero {
+  min-height: clamp(460px, 60vh, 640px);
+  padding-inline: max(0px, calc((100vw - 1320px) / 2));
+  border-radius: 0;
+  border-bottom-color: #b79858;
+}
+
+body[data-page="index"] .grizzly-hero .banner-lead {
+  max-width: 850px;
+  padding: clamp(46px, 5.4vw, 86px) clamp(34px, 6.8vw, 112px);
+}
+
+body[data-page="index"] .grizzly-hero-overline {
+  color: #dfc992;
+  font-size: .69rem;
+  letter-spacing: .13em;
+}
+
+body[data-page="index"] .hero-rule {
+  width: 44px;
+  height: 1px;
+  background: #b79858;
+}
+
+body[data-page="index"] .grizzly-hero h1 {
+  margin-block: 17px 23px;
+  font-size: clamp(3rem, 6vw, 5.7rem);
+  line-height: 1;
+  letter-spacing: -.045em;
+}
+
+body[data-page="index"] .grizzly-hero h1 em {
+  color: #e6d2a1;
+}
+
+body[data-page="index"] .grizzly-hero .banner-lead > p {
+  max-width: 590px;
+  margin-bottom: 24px;
+  color: #e0e9e2;
+  font-size: clamp(1rem, 1.35vw, 1.15rem);
+  line-height: 1.7;
+}
+
+body[data-page="index"] .grizzly-hero-actions {
+  gap: 10px 20px;
+}
+
+body[data-page="index"] .grizzly-hero-actions > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+body[data-page="index"] .grizzly-outline-link {
+  color: #f1e4c3;
+  text-decoration-color: #b79858;
+}
+
+body[data-page="index"] .grizzly-hero a:focus-visible {
+  outline: 3px solid #e6d2a1;
+  outline-offset: 4px;
+}
+
+body[data-page="index"] .grizzly-hero-caption {
+  margin-top: 28px;
+}
+
+body[data-page="index"] .seal-halo img {
+  filter: drop-shadow(0 18px 32px rgb(0 0 0 / 20%));
+}
+
+body[data-page="index"] :is(.creed-panel, .grizzly-learning-record, .home-intro, .home-learning-grid, .institutional-section-title, .academic-shortcuts, .independence-note) {
+  width: min(1180px, calc(100% - 60px));
+  margin-inline: auto;
+}
+
+body[data-page="index"] .creed-panel {
+  margin-top: 54px;
+  padding: 34px 0;
+  background: transparent;
+  border: 0;
+  border-block: 1px solid #d9d2c1;
+}
+
+body[data-page="index"] .creed-tenets > div {
+  grid-template-columns: minmax(0, 1fr);
+  padding-left: 24px;
+  border-left: 1px solid #d9d2c1;
+}
+
+body[data-page="index"] :is(.creed-num, .shortcut-number) {
+  display: none;
+}
+
+body[data-page="index"] .grizzly-learning-record {
+  margin-top: 24px;
+  padding: 24px 0;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #d9d2c1;
+}
+
+body[data-page="index"] .home-intro {
+  margin-top: 58px;
+}
+
+body[data-page="index"] :is(.resume-card, .next-card) {
+  background: #fffefa;
+  border-color: #d8ddd6;
+  box-shadow: 0 12px 38px rgb(16 56 44 / 5%);
+}
+
+body[data-page="index"] .academic-shortcut {
+  background: transparent;
+  border-color: #d4d9d1;
+}
+
+.alfred-classroom-frame :is(.course-overview, .lesson-page, .card) {
+  background: #fffefa;
+}
+
+.alfred-classroom-frame .course-overview {
+  border-top: 3px solid #225441;
+}
+
+.alfred-classroom-frame .lesson-body > p {
+  max-inline-size: 72ch;
+}
+
+.alfred-classroom-frame :is(.stage-tab, .choice) {
+  min-height: 48px;
+}
+
+@media (max-width: 800px) {
+  body[data-page="index"] .page-main {
+    padding-bottom: 48px;
+  }
+
+  body[data-page="index"] .academic-banner.grizzly-hero {
+    min-height: auto;
+    padding-inline: clamp(22px, 5.6vw, 36px);
+  }
+
+  body[data-page="index"] .grizzly-hero .banner-lead {
+    padding: 34px 0 28px;
+  }
+
+  body[data-page="index"] .grizzly-hero-overline {
+    font-size: .65rem;
+    letter-spacing: .075em;
+  }
+
+  body[data-page="index"] .grizzly-hero h1 {
+    margin-block: 14px 18px;
+    font-size: clamp(2rem, 9.3vw, 3.7rem);
+    line-height: 1.04;
+  }
+
+  body[data-page="index"] .grizzly-hero-caption {
+    margin-top: 20px;
+  }
+
+  body[data-page="index"] :is(.creed-panel, .grizzly-learning-record, .home-intro, .home-learning-grid, .institutional-section-title, .academic-shortcuts, .independence-note) {
+    width: calc(100% - 40px);
+  }
+
+  body[data-page="index"] .creed-tenets > div {
+    padding-left: 12px;
+  }
+}
+
+@media (max-width: 450px) {
+  body[data-page="index"] .grizzly-hero-actions {
+    justify-content: flex-start;
+    column-gap: 14px;
+  }
+
+  body[data-page="index"] .banner-action {
+    flex-basis: 100%;
+    justify-content: center;
+  }
+
+  .alfred-classroom-frame :is(.card-grid, .stat-grid),
+  body[data-page="study"] :is(.card-grid, .stat-grid) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 380px) {
+  .site-header .header-inner {
+    column-gap: 8px;
+  }
+
+  .site-header .brand {
+    flex: 1 1 0;
+    min-width: 0;
+    gap: 8px;
+  }
+
+  .site-header .brand img {
+    flex: none;
+    width: 40px;
+    height: 48px;
+  }
+
+  .site-header .brand strong {
+    font-size: .85rem;
+    letter-spacing: .045em;
+  }
+
+  .site-header .menu-toggle {
+    flex: none;
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
