@@ -812,3 +812,264 @@ body[data-page="index"] .academic-shortcut {
     transform: none;
   }
 }
+
+/* Alfred classroom visual pass — final presentation layer. */
+.alfred-classroom-frame {
+  gap: 16px;
+}
+
+.alfred-classroom-frame .sidebar,
+.alfred-classroom-frame .course-overview,
+.alfred-classroom-frame .rail-panel,
+.alfred-lesson-view .lesson-page,
+.alfred-lesson-view .ux-page-directory {
+  border-radius: 8px;
+}
+
+.alfred-classroom-frame .sidebar,
+.alfred-classroom-frame .rail-panel {
+  background: #f7f6f0;
+  border-color: #d9e1d9;
+  box-shadow: none;
+}
+
+.alfred-classroom-frame .sidebar {
+  padding: 14px;
+}
+
+.alfred-classroom-frame .rail-panel {
+  padding: 18px 16px;
+}
+
+.alfred-classroom-frame .module-link,
+.alfred-classroom-frame .stage-tab,
+.alfred-classroom-frame .page-dot {
+  transition: color 150ms ease, border-color 150ms ease, background-color 150ms ease;
+}
+
+.alfred-classroom-frame .module-link:hover {
+  background: #edf2ec;
+  border-color: #cbd8cd;
+}
+
+.alfred-classroom-frame .module-link.active,
+.alfred-classroom-frame .module-link[aria-current="page"] {
+  background: #e1ebe2;
+  color: #143f2d;
+  box-shadow: inset 3px 0 #a78348;
+}
+
+.alfred-classroom-frame .stage-tab.current {
+  background: #194c3b;
+  border-color: #194c3b;
+  color: #fff;
+}
+
+.alfred-classroom-frame .stage-tab.complete:not(.current) {
+  background: #e3eee5;
+  border-color: #8faf98;
+  color: #195d3e;
+}
+
+.alfred-classroom-frame :is(.module-link, .stage-tab, .page-dot):focus-visible {
+  outline: 3px solid #9a6f28;
+  outline-offset: 2px;
+}
+
+.alfred-classroom-frame .course-description,
+.alfred-classroom-frame .course-overview-tools,
+.alfred-classroom-frame .rail-panel p,
+.alfred-classroom-frame .rail-detail {
+  color: #53665a;
+}
+
+.alfred-lesson-view .lesson-page {
+  border-top-color: #a78348;
+}
+
+.alfred-lesson-view .lesson-head {
+  background: #f3f0e6;
+  border-bottom: 1px solid #d8ded7;
+}
+
+.alfred-lesson-view .lesson-head .small {
+  color: #53665a;
+  line-height: 1.6;
+}
+
+.alfred-lesson-view .lesson-head .progress-track {
+  background: #dce4dc;
+}
+
+.alfred-lesson-view .lesson-head .progress-fill {
+  background: #276247;
+}
+
+.alfred-lesson-view .lesson-body {
+  background: #fffefa;
+}
+
+.alfred-lesson-view .lesson-body > :is(p, ul, ol),
+.alfred-lesson-view .gold-section > :is(p, ul, ol) {
+  max-width: 68ch;
+}
+
+.alfred-lesson-view .lesson-foot {
+  background: #f3f6f1;
+  border-top: 1px solid #d6dfd7;
+}
+
+.alfred-lesson-view .lesson-foot .btn {
+  transition: color 150ms ease, border-color 150ms ease, background-color 150ms ease;
+}
+
+.alfred-lesson-view .ux-page-directory {
+  background: #f7f6f0;
+  border-color: #d9e1d9;
+}
+
+.alfred-lesson-view .ux-page-directory .page-dot.active {
+  background: #194c3b;
+  border-color: #194c3b;
+  color: #fff;
+  box-shadow: inset 0 0 0 2px #c2a86b;
+}
+
+.alfred-lesson-view .ux-page-directory .page-dot.done:not(.active) {
+  background: #e5eee6;
+  border-color: #8faf98;
+  color: #174e35;
+}
+
+body[data-page="practice"] .card-grid {
+  gap: 16px;
+}
+
+body[data-page="practice"] .card-grid > .card,
+body[data-page="assessments"] .card-grid.two > .card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border-radius: 8px;
+  border-top: 3px solid #789982;
+}
+
+body[data-page="assessments"] .card-grid.two > .card {
+  border-top-color: #a78348;
+}
+
+body[data-page="practice"] .card-grid > .card .btn,
+body[data-page="assessments"] .card-grid.two > .card .btn {
+  align-self: flex-start;
+  margin-top: auto;
+  transition: color 150ms ease, border-color 150ms ease, background-color 150ms ease;
+}
+
+body[data-page="practice"] .card-grid > .card:focus-within,
+body[data-page="assessments"] .card-grid.two > .card:focus-within {
+  border-color: #8d6a2e;
+}
+
+.alfred-test-view .question,
+#practice-form > .question,
+.provisional-practice .question {
+  padding: clamp(17px, 2.5vw, 28px);
+  background: #fff;
+  border: 1px solid #dbe4dc;
+  border-radius: 8px;
+}
+
+.alfred-test-view .question legend,
+#practice-form > .question legend,
+.provisional-practice .question legend {
+  color: #315e46;
+  font-weight: 750;
+}
+
+.alfred-test-view .question > p,
+#practice-form > .question > p,
+.provisional-practice .question > p {
+  max-width: 68ch;
+  color: #23372d;
+  font-size: 1.075rem;
+  line-height: 1.68;
+}
+
+.alfred-test-view .choice,
+#practice-form > .question .choice,
+.provisional-practice .question .choice {
+  min-height: var(--ux-touch);
+  align-items: flex-start;
+  gap: 9px;
+  border-radius: 8px;
+  line-height: 1.52;
+  transition: color 150ms ease, border-color 150ms ease, background-color 150ms ease;
+}
+
+.alfred-test-view .choice:hover,
+#practice-form > .question .choice:hover,
+.provisional-practice .question .choice:hover {
+  background: #f4f8f3;
+  border-color: #789d85;
+}
+
+.alfred-test-view .choice:has(input:checked),
+#practice-form > .question .choice:has(input:checked),
+.provisional-practice .question .choice:has(input:checked) {
+  background: #e5efe6;
+  border-color: #2d6c4b;
+  color: #143c2a;
+}
+
+.alfred-test-view .choice input,
+#practice-form > .question .choice input,
+.provisional-practice .question .choice input {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin-top: 4px;
+  accent-color: #1e6445;
+}
+
+.alfred-test-view .choice:has(input:focus-visible),
+#practice-form > .question .choice:has(input:focus-visible),
+.provisional-practice .question .choice:has(input:focus-visible) {
+  outline: 3px solid #9a6f28;
+  outline-offset: 2px;
+}
+
+@media (max-width: 800px) {
+  .alfred-classroom-frame {
+    gap: 12px;
+  }
+
+  body[data-page="practice"] .card-grid {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 540px) {
+  .alfred-test-view .question,
+  #practice-form > .question,
+  .provisional-practice .question {
+    padding: 16px;
+  }
+
+  .alfred-test-view .choice,
+  #practice-form > .question .choice,
+  .provisional-practice .question .choice {
+    padding: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .alfred-classroom-frame :is(.module-link, .stage-tab, .page-dot),
+  .alfred-lesson-view .lesson-foot .btn,
+  body[data-page="practice"] .card-grid > .card .btn,
+  body[data-page="assessments"] .card-grid.two > .card .btn,
+  .alfred-test-view .choice,
+  #practice-form > .question .choice,
+  .provisional-practice .question .choice {
+    transition: none !important;
+  }
+}
