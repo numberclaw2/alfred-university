@@ -645,6 +645,14 @@ body[data-page="index"] .grizzly-hero a:focus-visible {
   outline-offset: 4px;
 }
 
+body[data-page="index"] .grizzly-hero .banner-action {
+  transition: background-color 150ms ease-out, border-color 150ms ease-out, transform 150ms ease-out;
+}
+
+body[data-page="index"] .grizzly-hero .banner-action:active {
+  transform: scale(.98);
+}
+
 body[data-page="index"] .grizzly-hero-caption {
   margin-top: 28px;
 }
@@ -796,5 +804,11 @@ body[data-page="index"] .academic-shortcut {
     flex: none;
     min-width: 44px;
     min-height: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-page="index"] .grizzly-hero .banner-action:active {
+    transform: none;
   }
 }

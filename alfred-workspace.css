@@ -156,6 +156,11 @@ label.option:has(input:checked) {
   border-color: var(--green);
 }
 
+label.option:has(input:focus-visible) {
+  outline: 3px solid #986820;
+  outline-offset: 3px;
+}
+
 :where(button, a, input, select, textarea, summary):focus-visible {
   outline: 3px solid #986820;
   outline-offset: 3px;
@@ -169,10 +174,15 @@ label.option:has(input:checked) {
   background: var(--forest);
   color: white;
   font-weight: 650;
+  transition: background-color 150ms ease-out, transform 150ms ease-out;
 }
 
 .primary-study:hover {
   background: var(--green);
+}
+
+.primary-study:active {
+  transform: scale(.98);
 }
 
 .note,
@@ -191,6 +201,7 @@ label.option:has(input:checked) {
 
 .stats strong {
   font-size: clamp(1.5rem, 3vw, 2rem);
+  font-variant-numeric: tabular-nums;
 }
 
 .stats span {
@@ -326,5 +337,9 @@ footer {
   * {
     scroll-behavior: auto !important;
     transition: none !important;
+  }
+
+  .primary-study:active {
+    transform: none;
   }
 }
