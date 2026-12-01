@@ -1,0 +1,27 @@
+{
+  "passed": 21,
+  "checks": [
+    "349 original teaching pages represented exactly",
+    "worked example and teach-back source fields unchanged",
+    "638 concepts resolve to original companion pages",
+    "nine targeted practice source notes",
+    "all 262 competency IDs present",
+    "graph claim tags cover every competency",
+    "100 practice question numbers present",
+    "guide sixth edition and targeted original passages",
+    "1997 supplemental items valid references and answer indexes",
+    "dedicated retrieval coverage all concepts",
+    "1451 formal question placements valid answer indexes",
+    "all previous site files retained",
+    "all existing formal data and banks unchanged",
+    "189 unique cached assets exist",
+    "no connected AI scripts",
+    "initial route hides teaching material",
+    "route displays original worked lesson after prediction",
+    "mobile route no horizontal overflow",
+    "fresh check does not display companion",
+    "formal and credential values preserved",
+    "no uncaught browser errors"
+  ],
+  "scope": "structural whole-catalog checks and bounded source comparison; Chromium fixture; not full semantic academic review"
+}

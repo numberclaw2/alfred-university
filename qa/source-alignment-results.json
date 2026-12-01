@@ -1,0 +1,1358 @@
+{
+  "passed": 20,
+  "checks": [
+    "262 unique objectives extracted from actual supplied competency PDF",
+    "coverage manifest exact objective ID set",
+    "knowledge graph exact objective ID set",
+    "all 638 nodes retain original page and section references",
+    "all 1997 supplemental IDs unique and linked to known concepts",
+    "every concept retains a dedicated retrieval item",
+    "practice PDF has 100 numbered question starts",
+    "source guide identifies sixth edition",
+    "sample calculation AALE3B:M02:coulomb-force:1",
+    "sample calculation AALE3B:M02:prefix:1",
+    "sample calculation AALE5I:M02:prefix:1",
+    "sample calculation AALE5I:M02:prefix:2",
+    "sample calculation AALE5I:M03:ohm:1",
+    "sample calculation AALE5I:M03:ohm:2",
+    "sample calculation AALE5J:M06:rms-definition:1",
+    "sample calculation AALE5J:M07:rc-time:1",
+    "sample calculation AALE5L:M16:hex:1",
+    "sample calculation AALE5L:M16:grouping:1",
+    "sample calculation AALE5N:M25:photon:1",
+    "sample calculation AALE5N:M26:cap-reactance:1"
+  ],
+  "sourceSHA256": {
+    "competencies": "f4a7edb2bb07bd378b6e461397855bd62f91ff4ca0b19c154770e4bb3793f2e2",
+    "practice": "4f62505f9e89f30f3e0f057d4e07c182ecf7320acaf89abaa15262e60dc641fa",
+    "guide": "e7b4de6f4ff171b1ea27f6cd1104bf9df61f17473f7baecaf11f82ccf609aeab"
+  },
+  "objectiveCount": 262,
+  "missingObjectiveIDs": [],
+  "extraObjectiveIDs": [],
+  "sampledSupplementalCalculations": 12,
+  "sourceDiscrepancies": [
+    {
+      "practiceQuestion": 8,
+      "finding": "The supplied wording describes inverse distance without the square; the existing M02 graph correctly specifies inverse-square for stationary point charges. The sampled retrieval calculation follows that relationship."
+    },
+    {
+      "practiceQuestion": 35,
+      "finding": "Time constant and tau denote the same quantity; the practice options include both. The graph explicitly states the ideal first-order RC assumption and 63.2% of total change."
+    },
+    {
+      "practiceQuestion": 84,
+      "finding": "The practice wording lists lead and tin in that order, but the eutectic alloy designation is 63% tin / 37% lead. The existing M15 graph uses Sn/Pb and 183°C. Do not infer general workshop instructions from this practice item."
+    }
+  ],
+  "crossSectionCandidateCount": 181,
+  "crossSectionCandidates": [
+    {
+      "conceptId": "M02:current",
+      "page": "L01-0-00",
+      "outsideSectionTags": [
+        "3.2.2"
+      ]
+    },
+    {
+      "conceptId": "M02:capacitor-charge",
+      "page": "L01-0-00",
+      "outsideSectionTags": [
+        "3.2.2"
+      ]
+    },
+    {
+      "conceptId": "M02:ratings",
+      "page": "L01-0-10",
+      "outsideSectionTags": [
+        "2.4",
+        "2.6"
+      ]
+    },
+    {
+      "conceptId": "M03:power-forms",
+      "page": "L01-0-10",
+      "outsideSectionTags": [
+        "2.13",
+        "2.13.1",
+        "9.1"
+      ]
+    },
+    {
+      "conceptId": "M04:series",
+      "page": "L02-0-00",
+      "outsideSectionTags": [
+        "4.17"
+      ]
+    },
+    {
+      "conceptId": "M04:parallel",
+      "page": "L02-0-00",
+      "outsideSectionTags": [
+        "4.17"
+      ]
+    },
+    {
+      "conceptId": "M04:series-equivalent",
+      "page": "L02-0-13",
+      "outsideSectionTags": [
+        "4.17"
+      ]
+    },
+    {
+      "conceptId": "M04:parallel-equivalent",
+      "page": "L02-0-13",
+      "outsideSectionTags": [
+        "4.17"
+      ]
+    },
+    {
+      "conceptId": "M04:parallel-bound",
+      "page": "L02-0-13",
+      "outsideSectionTags": [
+        "4.17"
+      ]
+    },
+    {
+      "conceptId": "M04:bridge-voltage",
+      "page": "L02-0-02",
+      "outsideSectionTags": [
+        "4.1"
+      ]
+    },
+    {
+      "conceptId": "M04:bridge-balance",
+      "page": "L02-0-02",
+      "outsideSectionTags": [
+        "4.1"
+      ]
+    },
+    {
+      "conceptId": "M04:loaded-bottom",
+      "page": "L02-0-15",
+      "outsideSectionTags": [
+        "4.17"
+      ]
+    },
+    {
+      "conceptId": "M04:inverse-divider",
+      "page": "L02-0-15",
+      "outsideSectionTags": [
+        "4.17"
+      ]
+    },
+    {
+      "conceptId": "M04:mixed-reduction",
+      "page": "L05-0-00",
+      "outsideSectionTags": [
+        "4.17"
+      ]
+    },
+    {
+      "conceptId": "M05:stage-trace",
+      "page": "L13-0-04",
+      "outsideSectionTags": [
+        "6.2"
+      ]
+    },
+    {
+      "conceptId": "M05:package-pinout",
+      "page": "L13-1-03",
+      "outsideSectionTags": [
+        "6.10"
+      ]
+    },
+    {
+      "conceptId": "M05:premises-wiring",
+      "page": "L13-0-05",
+      "outsideSectionTags": [
+        "6.7"
+      ]
+    },
+    {
+      "conceptId": "M06:rise-time",
+      "page": "L03-0-09",
+      "outsideSectionTags": [
+        "8.12"
+      ]
+    },
+    {
+      "conceptId": "M07:field-exchange",
+      "page": "L04-0-05",
+      "outsideSectionTags": [
+        "2.9"
+      ]
+    },
+    {
+      "conceptId": "M07:transient-settling",
+      "page": "L04-0-08",
+      "outsideSectionTags": [
+        "2.9"
+      ]
+    },
+    {
+      "conceptId": "M07:capacitive-reactance",
+      "page": "L06-0-00",
+      "outsideSectionTags": [
+        "2.8"
+      ]
+    },
+    {
+      "conceptId": "M07:replacement-ind",
+      "page": "L07-0-00",
+      "outsideSectionTags": [
+        "2.9",
+        "3.3"
+      ]
+    },
+    {
+      "conceptId": "M07:reactive-fault",
+      "page": "L07-0-02",
+      "outsideSectionTags": [
+        "2.8"
+      ]
+    },
+    {
+      "conceptId": "M08:polar-z",
+      "page": "L06-0-01",
+      "outsideSectionTags": [
+        "4.9"
+      ]
+    },
+    {
+      "conceptId": "M08:series-resonance",
+      "page": "L06-0-05",
+      "outsideSectionTags": [
+        "4.3"
+      ]
+    },
+    {
+      "conceptId": "M08:parallel-resonance",
+      "page": "L06-0-05",
+      "outsideSectionTags": [
+        "4.4"
+      ]
+    },
+    {
+      "conceptId": "M08:pure-phase",
+      "page": "L06-0-04",
+      "outsideSectionTags": [
+        "2.10"
+      ]
+    },
+    {
+      "conceptId": "M08:step-response",
+      "page": "L04-0-05",
+      "outsideSectionTags": [
+        "4.2"
+      ]
+    },
+    {
+      "conceptId": "M08:loading",
+      "page": "L06-1-00",
+      "outsideSectionTags": [
+        "4.13"
+      ]
+    },
+    {
+      "conceptId": "M09:motor-generator",
+      "page": "L07-0-01",
+      "outsideSectionTags": [
+        "2.3"
+      ]
+    },
+    {
+      "conceptId": "M09:device-selection",
+      "page": "L06-0-04",
+      "outsideSectionTags": [
+        "3.9"
+      ]
+    },
+    {
+      "conceptId": "M09:fault-report",
+      "page": "L07-0-00",
+      "outsideSectionTags": [
+        "2.5"
+      ]
+    },
+    {
+      "conceptId": "M09:device-comparison",
+      "page": "L07-1-02",
+      "outsideSectionTags": [
+        "2.3",
+        "3.4"
+      ]
+    },
+    {
+      "conceptId": "M10:crystal",
+      "page": "L11-0-06",
+      "outsideSectionTags": [
+        "4.5"
+      ]
+    },
+    {
+      "conceptId": "M10:timer-thresholds",
+      "page": "L11-0-09",
+      "outsideSectionTags": [
+        "4.14"
+      ]
+    },
+    {
+      "conceptId": "M11:junction",
+      "page": "L08-0-03",
+      "outsideSectionTags": [
+        "3.7",
+        "3.7.1"
+      ]
+    },
+    {
+      "conceptId": "M11:bridge-peak",
+      "page": "L08-0-00",
+      "outsideSectionTags": [
+        "3.7.2"
+      ]
+    },
+    {
+      "conceptId": "M11:recovery",
+      "page": "L07-0-06",
+      "outsideSectionTags": [
+        "3.7.1"
+      ]
+    },
+    {
+      "conceptId": "M11:dynamic-choice",
+      "page": "L07-0-06",
+      "outsideSectionTags": [
+        "3.7.1"
+      ]
+    },
+    {
+      "conceptId": "M11:ratings",
+      "page": "L08-1-01",
+      "outsideSectionTags": [
+        "3.7.2",
+        "3.7.3"
+      ]
+    },
+    {
+      "conceptId": "M11:replacement",
+      "page": "L08-1-01",
+      "outsideSectionTags": [
+        "3.6.2"
+      ]
+    },
+    {
+      "conceptId": "M11:zener-fault",
+      "page": "L08-0-04",
+      "outsideSectionTags": [
+        "3.7.3"
+      ]
+    },
+    {
+      "conceptId": "M11:fault-record",
+      "page": "L08-0-04",
+      "outsideSectionTags": [
+        "3.6.2"
+      ]
+    },
+    {
+      "conceptId": "M12:base-drive",
+      "page": "L08-0-01",
+      "outsideSectionTags": [
+        "3.5.2"
+      ]
+    },
+    {
+      "conceptId": "M12:regions",
+      "page": "L08-0-04",
+      "outsideSectionTags": [
+        "3.5.2"
+      ]
+    },
+    {
+      "conceptId": "M12:gain",
+      "page": "L08-0-04",
+      "outsideSectionTags": [
+        "3.5.3"
+      ]
+    },
+    {
+      "conceptId": "M12:mos-structure",
+      "page": "L08-0-02",
+      "outsideSectionTags": [
+        "3.5.1"
+      ]
+    },
+    {
+      "conceptId": "M12:gate-charge",
+      "page": "L08-0-02",
+      "outsideSectionTags": [
+        "3.5.1"
+      ]
+    },
+    {
+      "conceptId": "M12:vgs",
+      "page": "L08-0-02",
+      "outsideSectionTags": [
+        "3.5.2"
+      ]
+    },
+    {
+      "conceptId": "M12:enhancement",
+      "page": "L08-0-02",
+      "outsideSectionTags": [
+        "3.5.2",
+        "3.5.3"
+      ]
+    },
+    {
+      "conceptId": "M12:body-diode",
+      "page": "L08-0-02",
+      "outsideSectionTags": [
+        "3.5.1"
+      ]
+    },
+    {
+      "conceptId": "M12:jfet",
+      "page": "L08-1-04",
+      "outsideSectionTags": [
+        "3.5.1",
+        "3.5.2"
+      ]
+    },
+    {
+      "conceptId": "M12:depletion",
+      "page": "L08-1-04",
+      "outsideSectionTags": [
+        "3.5.3"
+      ]
+    },
+    {
+      "conceptId": "M12:shockley",
+      "page": "L08-1-04",
+      "outsideSectionTags": [
+        "3.5.2"
+      ]
+    },
+    {
+      "conceptId": "M12:qpoint",
+      "page": "L08-0-05",
+      "outsideSectionTags": [
+        "3.5.2"
+      ]
+    },
+    {
+      "conceptId": "M12:emitter-feedback",
+      "page": "L08-0-05",
+      "outsideSectionTags": [
+        "3.5.2"
+      ]
+    },
+    {
+      "conceptId": "M12:bypass",
+      "page": "L08-0-05",
+      "outsideSectionTags": [
+        "3.5.2"
+      ]
+    },
+    {
+      "conceptId": "M12:inverting-stage",
+      "page": "L10-0-00",
+      "outsideSectionTags": [
+        "3.5"
+      ]
+    },
+    {
+      "conceptId": "M12:cmos",
+      "page": "L10-0-06",
+      "outsideSectionTags": [
+        "3.8"
+      ]
+    },
+    {
+      "conceptId": "M12:ujt",
+      "page": "L10-0-06",
+      "outsideSectionTags": [
+        "3.5"
+      ]
+    },
+    {
+      "conceptId": "M12:device-evidence",
+      "page": "L10-0-07",
+      "outsideSectionTags": [
+        "3.5",
+        "3.8"
+      ]
+    },
+    {
+      "conceptId": "M13:blocks",
+      "page": "L09-0-01",
+      "outsideSectionTags": [
+        "10.5"
+      ]
+    },
+    {
+      "conceptId": "M13:fuse-placement",
+      "page": "L09-0-01",
+      "outsideSectionTags": [
+        "10.8"
+      ]
+    },
+    {
+      "conceptId": "M13:l-filter",
+      "page": "L08-0-00",
+      "outsideSectionTags": [
+        "10.4.1"
+      ]
+    },
+    {
+      "conceptId": "M13:t-filter",
+      "page": "L08-0-00",
+      "outsideSectionTags": [
+        "10.4.2"
+      ]
+    },
+    {
+      "conceptId": "M13:pi-filter",
+      "page": "L08-0-00",
+      "outsideSectionTags": [
+        "10.4.3"
+      ]
+    },
+    {
+      "conceptId": "M13:dropout",
+      "page": "L08-0-02",
+      "outsideSectionTags": [
+        "10.9"
+      ]
+    },
+    {
+      "conceptId": "M13:feedback-setpoint",
+      "page": "L09-0-00",
+      "outsideSectionTags": [
+        "10.5"
+      ]
+    },
+    {
+      "conceptId": "M13:line-load",
+      "page": "L09-1-00",
+      "outsideSectionTags": [
+        "10.5"
+      ]
+    },
+    {
+      "conceptId": "M13:smps",
+      "page": "L09-0-02",
+      "outsideSectionTags": [
+        "10.11"
+      ]
+    },
+    {
+      "conceptId": "M13:buck",
+      "page": "L09-0-02",
+      "outsideSectionTags": [
+        "10.11",
+        "10.9"
+      ]
+    },
+    {
+      "conceptId": "M13:boost",
+      "page": "L09-0-02",
+      "outsideSectionTags": [
+        "10.11",
+        "10.9"
+      ]
+    },
+    {
+      "conceptId": "M13:inductor-ripple",
+      "page": "L09-1-02",
+      "outsideSectionTags": [
+        "10.11"
+      ]
+    },
+    {
+      "conceptId": "M13:switcher-protection",
+      "page": "L09-1-02",
+      "outsideSectionTags": [
+        "10.11"
+      ]
+    },
+    {
+      "conceptId": "M13:ripple-measure",
+      "page": "L09-0-03",
+      "outsideSectionTags": [
+        "10.4"
+      ]
+    },
+    {
+      "conceptId": "M13:battery",
+      "page": "L09-1-03",
+      "outsideSectionTags": [
+        "10.3.1"
+      ]
+    },
+    {
+      "conceptId": "M13:rail-budget",
+      "page": "L09-1-05",
+      "outsideSectionTags": [
+        "10.9"
+      ]
+    },
+    {
+      "conceptId": "M13:power-tree",
+      "page": "L09-1-05",
+      "outsideSectionTags": [
+        "10.8"
+      ]
+    },
+    {
+      "conceptId": "M13:reg-loss",
+      "page": "L09-0-06",
+      "outsideSectionTags": [
+        "10.5"
+      ]
+    },
+    {
+      "conceptId": "M13:efficiency",
+      "page": "L09-0-06",
+      "outsideSectionTags": [
+        "10.11",
+        "10.5"
+      ]
+    },
+    {
+      "conceptId": "M13:acceptance",
+      "page": "L09-0-07",
+      "outsideSectionTags": [
+        "10.11",
+        "10.4",
+        "10.5",
+        "10.8"
+      ]
+    },
+    {
+      "conceptId": "M14:roles",
+      "page": "L10-0-00",
+      "outsideSectionTags": [
+        "11.9"
+      ]
+    },
+    {
+      "conceptId": "M14:voltage-gain",
+      "page": "L10-1-02",
+      "outsideSectionTags": [
+        "9.6"
+      ]
+    },
+    {
+      "conceptId": "M14:power-db",
+      "page": "L10-1-02",
+      "outsideSectionTags": [
+        "9.6"
+      ]
+    },
+    {
+      "conceptId": "M14:level-db",
+      "page": "L10-1-02",
+      "outsideSectionTags": [
+        "9.6"
+      ]
+    },
+    {
+      "conceptId": "M14:cascade-db",
+      "page": "L10-1-02",
+      "outsideSectionTags": [
+        "9.6"
+      ]
+    },
+    {
+      "conceptId": "M14:input-load",
+      "page": "L10-0-04",
+      "outsideSectionTags": [
+        "11.2"
+      ]
+    },
+    {
+      "conceptId": "M14:buffer",
+      "page": "L10-0-04",
+      "outsideSectionTags": [
+        "11.3.2",
+        "11.5"
+      ]
+    },
+    {
+      "conceptId": "M14:coupling",
+      "page": "L10-0-04",
+      "outsideSectionTags": [
+        "11.2"
+      ]
+    },
+    {
+      "conceptId": "M14:inverting-bjt",
+      "page": "L10-0-05",
+      "outsideSectionTags": [
+        "11.2",
+        "11.3.1"
+      ]
+    },
+    {
+      "conceptId": "M14:inverting-fet",
+      "page": "L10-0-05",
+      "outsideSectionTags": [
+        "11.3.2"
+      ]
+    },
+    {
+      "conceptId": "M14:class-tradeoff",
+      "page": "L10-0-07",
+      "outsideSectionTags": [
+        "11.7"
+      ]
+    },
+    {
+      "conceptId": "M14:feedback",
+      "page": "L10-1-00",
+      "outsideSectionTags": [
+        "11.4"
+      ]
+    },
+    {
+      "conceptId": "M14:stability",
+      "page": "L10-1-00",
+      "outsideSectionTags": [
+        "11.4",
+        "11.7"
+      ]
+    },
+    {
+      "conceptId": "M14:bandwidth",
+      "page": "L10-0-01",
+      "outsideSectionTags": [
+        "11.4",
+        "11.9"
+      ]
+    },
+    {
+      "conceptId": "M14:response",
+      "page": "L10-0-01",
+      "outsideSectionTags": [
+        "11.4",
+        "11.9"
+      ]
+    },
+    {
+      "conceptId": "M14:clipping",
+      "page": "L10-1-01",
+      "outsideSectionTags": [
+        "11.7"
+      ]
+    },
+    {
+      "conceptId": "M14:slew",
+      "page": "L10-1-01",
+      "outsideSectionTags": [
+        "11.4",
+        "11.7"
+      ]
+    },
+    {
+      "conceptId": "M14:measurement",
+      "page": "L10-0-03",
+      "outsideSectionTags": [
+        "11.8",
+        "11.8.1"
+      ]
+    },
+    {
+      "conceptId": "M14:fault",
+      "page": "L10-1-03",
+      "outsideSectionTags": [
+        "11.7"
+      ]
+    },
+    {
+      "conceptId": "M14:review",
+      "page": "L10-1-04",
+      "outsideSectionTags": [
+        "11.6.1",
+        "11.7",
+        "11.9"
+      ]
+    },
+    {
+      "conceptId": "M15:pcb",
+      "page": "L12-0-09",
+      "outsideSectionTags": [
+        "5.8"
+      ]
+    },
+    {
+      "conceptId": "M15:alloy",
+      "page": "L29-0-02",
+      "outsideSectionTags": [
+        "5.5"
+      ]
+    },
+    {
+      "conceptId": "M15:heat",
+      "page": "L12-0-03",
+      "outsideSectionTags": [
+        "5.1",
+        "5.9"
+      ]
+    },
+    {
+      "conceptId": "M15:flux",
+      "page": "L12-0-06",
+      "outsideSectionTags": [
+        "5.4"
+      ]
+    },
+    {
+      "conceptId": "M15:wetting",
+      "page": "L12-0-06",
+      "outsideSectionTags": [
+        "5.8"
+      ]
+    },
+    {
+      "conceptId": "M15:rework",
+      "page": "L12-0-01",
+      "outsideSectionTags": [
+        "5.10",
+        "5.8.2"
+      ]
+    },
+    {
+      "conceptId": "M15:traceability",
+      "page": "L12-0-05",
+      "outsideSectionTags": [
+        "5.8.1"
+      ]
+    },
+    {
+      "conceptId": "M15:inspection",
+      "page": "L29-0-00",
+      "outsideSectionTags": [
+        "5.8.2"
+      ]
+    },
+    {
+      "conceptId": "M15:evidence",
+      "page": "L29-0-04",
+      "outsideSectionTags": [
+        "5.12",
+        "5.8"
+      ]
+    },
+    {
+      "conceptId": "M16:mask",
+      "page": "L14-0-01",
+      "outsideSectionTags": [
+        "9.5"
+      ]
+    },
+    {
+      "conceptId": "M17:active-low",
+      "page": "L11-0-08",
+      "outsideSectionTags": [
+        "13.4"
+      ]
+    },
+    {
+      "conceptId": "M17:bus",
+      "page": "L11-0-04",
+      "outsideSectionTags": [
+        "13.5"
+      ]
+    },
+    {
+      "conceptId": "M18:instrument",
+      "page": "L03-1-00",
+      "outsideSectionTags": [
+        "13.9"
+      ]
+    },
+    {
+      "conceptId": "M18:reference",
+      "page": "L03-1-04",
+      "outsideSectionTags": [
+        "13.9"
+      ]
+    },
+    {
+      "conceptId": "M18:pulse-response",
+      "page": "L18-0-01",
+      "outsideSectionTags": [
+        "13.9"
+      ]
+    },
+    {
+      "conceptId": "M18:propagation",
+      "page": "L18-1-01",
+      "outsideSectionTags": [
+        "13.9"
+      ]
+    },
+    {
+      "conceptId": "M18:sample",
+      "page": "L18-1-01",
+      "outsideSectionTags": [
+        "13.9"
+      ]
+    },
+    {
+      "conceptId": "M18:decoder",
+      "page": "L18-1-02",
+      "outsideSectionTags": [
+        "13.9"
+      ]
+    },
+    {
+      "conceptId": "M18:contention",
+      "page": "L18-0-05",
+      "outsideSectionTags": [
+        "8.11"
+      ]
+    },
+    {
+      "conceptId": "M19:agreement",
+      "page": "L18-0-04",
+      "outsideSectionTags": [
+        "12.5"
+      ]
+    },
+    {
+      "conceptId": "M19:layer-test",
+      "page": "L17-0-02",
+      "outsideSectionTags": [
+        "12.4"
+      ]
+    },
+    {
+      "conceptId": "M19:cable-edge",
+      "page": "L17-0-08",
+      "outsideSectionTags": [
+        "12.2"
+      ]
+    },
+    {
+      "conceptId": "M19:audio-level",
+      "page": "L19-0-00",
+      "outsideSectionTags": [
+        "12.1"
+      ]
+    },
+    {
+      "conceptId": "M19:connector",
+      "page": "L19-0-01",
+      "outsideSectionTags": [
+        "12.2"
+      ]
+    },
+    {
+      "conceptId": "M19:acceptance",
+      "page": "L19-0-03",
+      "outsideSectionTags": [
+        "12.4"
+      ]
+    },
+    {
+      "conceptId": "M20:branch",
+      "page": "L14-0-06",
+      "outsideSectionTags": [
+        "15.6"
+      ]
+    },
+    {
+      "conceptId": "M20:mcu",
+      "page": "L16-0-03",
+      "outsideSectionTags": [
+        "15.1"
+      ]
+    },
+    {
+      "conceptId": "M20:flowchart",
+      "page": "L14-0-03",
+      "outsideSectionTags": [
+        "15.6"
+      ]
+    },
+    {
+      "conceptId": "M20:loop",
+      "page": "L14-0-03",
+      "outsideSectionTags": [
+        "15.6"
+      ]
+    },
+    {
+      "conceptId": "M20:language",
+      "page": "L14-0-02",
+      "outsideSectionTags": [
+        "15.7"
+      ]
+    },
+    {
+      "conceptId": "M20:firmware",
+      "page": "L14-0-07",
+      "outsideSectionTags": [
+        "15.7"
+      ]
+    },
+    {
+      "conceptId": "M20:registers",
+      "page": "L15-0-01",
+      "outsideSectionTags": [
+        "13.12"
+      ]
+    },
+    {
+      "conceptId": "M20:clock",
+      "page": "L16-0-00",
+      "outsideSectionTags": [
+        "15.3"
+      ]
+    },
+    {
+      "conceptId": "M21:fault",
+      "page": "L17-0-08",
+      "outsideSectionTags": [
+        "16.5"
+      ]
+    },
+    {
+      "conceptId": "M21:download",
+      "page": "L27-0-00",
+      "outsideSectionTags": [
+        "16.4"
+      ]
+    },
+    {
+      "conceptId": "M22:coax",
+      "page": "L19-0-04",
+      "outsideSectionTags": [
+        "7.6"
+      ]
+    },
+    {
+      "conceptId": "M22:bonding",
+      "page": "L19-0-05",
+      "outsideSectionTags": [
+        "7.8"
+      ]
+    },
+    {
+      "conceptId": "M22:geometry",
+      "page": "L19-0-13",
+      "outsideSectionTags": [
+        "7.11"
+      ]
+    },
+    {
+      "conceptId": "M22:return-loss",
+      "page": "L19-1-03",
+      "outsideSectionTags": [
+        "7.10"
+      ]
+    },
+    {
+      "conceptId": "M22:pairs",
+      "page": "L19-0-01",
+      "outsideSectionTags": [
+        "7.6.1"
+      ]
+    },
+    {
+      "conceptId": "M23:domain",
+      "page": "L03-0-02",
+      "outsideSectionTags": [
+        "8.13"
+      ]
+    },
+    {
+      "conceptId": "M23:rbw",
+      "page": "L03-0-06",
+      "outsideSectionTags": [
+        "8.13"
+      ]
+    },
+    {
+      "conceptId": "M23:spectrum-overload",
+      "page": "L03-0-06",
+      "outsideSectionTags": [
+        "8.13"
+      ]
+    },
+    {
+      "conceptId": "M23:substitution",
+      "page": "L03-0-04",
+      "outsideSectionTags": [
+        "8.8"
+      ]
+    },
+    {
+      "conceptId": "M23:hypothesis",
+      "page": "L03-0-10",
+      "outsideSectionTags": [
+        "8.13",
+        "8.14",
+        "8.15",
+        "8.8",
+        "8.9"
+      ]
+    },
+    {
+      "conceptId": "M23:limits",
+      "page": "L13-0-02",
+      "outsideSectionTags": [
+        "8.8",
+        "8.9"
+      ]
+    },
+    {
+      "conceptId": "M23:safe-sequence",
+      "page": "L13-0-05",
+      "outsideSectionTags": [
+        "8.8",
+        "8.9"
+      ]
+    },
+    {
+      "conceptId": "M24:level-reference",
+      "page": "L19-0-08",
+      "outsideSectionTags": [
+        "17.9"
+      ]
+    },
+    {
+      "conceptId": "M24:level-conversion",
+      "page": "L19-0-08",
+      "outsideSectionTags": [
+        "17.9"
+      ]
+    },
+    {
+      "conceptId": "M24:stage-gain",
+      "page": "L10-0-07",
+      "outsideSectionTags": [
+        "17.9"
+      ]
+    },
+    {
+      "conceptId": "M24:av-trace",
+      "page": "L19-0-04",
+      "outsideSectionTags": [
+        "17.8"
+      ]
+    },
+    {
+      "conceptId": "M24:panel",
+      "page": "L19-0-09",
+      "outsideSectionTags": [
+        "17.8"
+      ]
+    },
+    {
+      "conceptId": "M24:speaker-load",
+      "page": "L19-0-14",
+      "outsideSectionTags": [
+        "17.6"
+      ]
+    },
+    {
+      "conceptId": "M24:recovery",
+      "page": "L20-0-05",
+      "outsideSectionTags": [
+        "17.4"
+      ]
+    },
+    {
+      "conceptId": "M25:photon",
+      "page": "L19-0-14",
+      "outsideSectionTags": [
+        "18.3",
+        "18.3.2"
+      ]
+    },
+    {
+      "conceptId": "M25:materials",
+      "page": "L19-0-14",
+      "outsideSectionTags": [
+        "18.3.2"
+      ]
+    },
+    {
+      "conceptId": "M25:photo-detector",
+      "page": "L19-0-10",
+      "outsideSectionTags": [
+        "18.2"
+      ]
+    },
+    {
+      "conceptId": "M25:camera",
+      "page": "L19-0-11",
+      "outsideSectionTags": [
+        "18.4"
+      ]
+    },
+    {
+      "conceptId": "M25:image-chain",
+      "page": "L19-0-07",
+      "outsideSectionTags": [
+        "18.1.1",
+        "18.4"
+      ]
+    },
+    {
+      "conceptId": "M26:propagating",
+      "page": "L20-0-09",
+      "outsideSectionTags": [
+        "19.2"
+      ]
+    },
+    {
+      "conceptId": "M26:rf-power",
+      "page": "L20-0-11",
+      "outsideSectionTags": [
+        "19.1",
+        "9.3"
+      ]
+    },
+    {
+      "conceptId": "M26:bands",
+      "page": "L20-0-00",
+      "outsideSectionTags": [
+        "19.7"
+      ]
+    },
+    {
+      "conceptId": "M26:matching",
+      "page": "L06-0-02",
+      "outsideSectionTags": [
+        "19.8"
+      ]
+    },
+    {
+      "conceptId": "M26:resonance",
+      "page": "L06-0-05",
+      "outsideSectionTags": [
+        "19.8"
+      ]
+    },
+    {
+      "conceptId": "M26:polarization",
+      "page": "L20-0-03",
+      "outsideSectionTags": [
+        "19.2"
+      ]
+    },
+    {
+      "conceptId": "M26:rf-report",
+      "page": "L20-1-05",
+      "outsideSectionTags": [
+        "19.9"
+      ]
+    },
+    {
+      "conceptId": "M27:end-to-end",
+      "page": "L20-0-02",
+      "outsideSectionTags": [
+        "20.2",
+        "20.4"
+      ]
+    },
+    {
+      "conceptId": "M27:channel",
+      "page": "L20-0-01",
+      "outsideSectionTags": [
+        "20.2"
+      ]
+    },
+    {
+      "conceptId": "M27:data-quality",
+      "page": "L20-0-11",
+      "outsideSectionTags": [
+        "20.2"
+      ]
+    },
+    {
+      "conceptId": "M27:multiplex",
+      "page": "L20-0-11",
+      "outsideSectionTags": [
+        "20.4"
+      ]
+    },
+    {
+      "conceptId": "M27:standards",
+      "page": "L20-0-04",
+      "outsideSectionTags": [
+        "20.2"
+      ]
+    },
+    {
+      "conceptId": "M27:shared-antenna",
+      "page": "L20-0-10",
+      "outsideSectionTags": [
+        "20.1"
+      ]
+    },
+    {
+      "conceptId": "M27:layer-fault",
+      "page": "L20-0-12",
+      "outsideSectionTags": [
+        "20.5"
+      ]
+    },
+    {
+      "conceptId": "M28:literature",
+      "page": "L28-0-04",
+      "outsideSectionTags": [
+        "21.3"
+      ]
+    },
+    {
+      "conceptId": "M28:hypothesis",
+      "page": "L28-0-06",
+      "outsideSectionTags": [
+        "21.7"
+      ]
+    },
+    {
+      "conceptId": "M28:triage",
+      "page": "L22-0-00",
+      "outsideSectionTags": [
+        "21.8"
+      ]
+    },
+    {
+      "conceptId": "M28:warranty",
+      "page": "L22-0-06",
+      "outsideSectionTags": [
+        "21.3",
+        "21.4"
+      ]
+    },
+    {
+      "conceptId": "M28:injection",
+      "page": "L28-1-00",
+      "outsideSectionTags": [
+        "21.7"
+      ]
+    },
+    {
+      "conceptId": "M28:classification",
+      "page": "L28-1-00",
+      "outsideSectionTags": [
+        "21.4"
+      ]
+    },
+    {
+      "conceptId": "M03:energy-wh",
+      "page": "L01-0-02",
+      "outsideSectionTags": [
+        "9.2"
+      ]
+    }
+  ],
+  "limits": "Structural mapping audit and bounded author review only. Not independent SME validation of all 373 pages, formal assessments, 638 claims, or 1,997 supplemental questions; no pass guarantee."
+}

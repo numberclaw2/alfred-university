@@ -1,0 +1,16 @@
+{
+  "passed": 10,
+  "checks": [
+    "first M02 current check loads",
+    "correct selection with erroneous equation opens repair",
+    "correct selection remains recorded, no provisional pass",
+    "reasoning feedback shown",
+    "second faulty equation retains concern and enables explicit deferral",
+    "deferred concept explicitly unresolved",
+    "deferred concept does not increment passed total",
+    "academic and credentials untouched",
+    "13 M02 equation rules registered",
+    "no browser errors"
+  ],
+  "scope": "Chromium fixture with synthetic M02 checkpoint"
+}

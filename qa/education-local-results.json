@@ -1,0 +1,13 @@
+{
+  "passed": 8,
+  "checks": [
+    "no connected AI global",
+    "offline activities visible",
+    "no AI or handoff buttons",
+    "authored explanation shown",
+    "recall card saved",
+    "uncommitted check locks panel",
+    "historical notes readable without new external writes",
+    "no browser errors"
+  ]
+}

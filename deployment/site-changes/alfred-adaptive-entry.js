@@ -1,0 +1,9 @@
+/* Universal adaptive launcher: optional, registered instructional modules only. */
+(()=>{'use strict';
+ const q=new URLSearchParams(location.search),stage=q.get('stage')||'learn',id=(q.get('module')||'').toUpperCase();
+ const c=globalThis.AlfredAdaptive?.get(id);if(document.body.dataset.page!=='learn'||!/^M(0[1-9]|1[0-9]|2[0-8])$/.test(id)||!['start','learn','practice'].includes(stage))return;
+ const raw=q.get('page')||'0',page=/^\d+$/.test(raw)&&Number(raw)<(c?.pageOrder.length??globalThis.ALFRED_CETA_DATA?.course?.find(m=>m.id===id)?.pages.length??0)?raw:'0';
+ const root=document.getElementById('app');if(!root)return;const panelId='alfred-adaptive-'+id.toLowerCase()+'-entry';
+ function mount(){if((id==='M02'&&!AlfredAdaptive.eligible(c))||root.querySelector('#'+panelId))return;const anchor=root.querySelector('.course-overview');if(!anchor)return;const panel=document.createElement('section');panel.className='card';panel.id=panelId;panel.setAttribute('aria-label','Guided study');const kicker=document.createElement('div');kicker.className='eyebrow';kicker.textContent='Guided classroom · '+id;const h=document.createElement('h3');h.textContent='Guided study path';const p=document.createElement('p');p.textContent=c?`Diagnose prerequisites, predict, learn one concept at a time, and check your understanding. All ${c.nodes.length} concepts use separate formative records; regular coursework and grades are unchanged.`:'Study concepts in source-page order with fresh checks and reading checkpoints. Formative records are separate from grades.';const a=document.createElement('a');a.className='btn outline';a.href=c?'alfred-adaptive.html?module='+encodeURIComponent(id)+'&from='+stage+'&page='+page:'alfred-module-route.html?module='+encodeURIComponent(id);a.textContent='Open or resume guided study →';panel.append(kicker,h,p,a);anchor.after(panel)}
+ mount();new MutationObserver(mount).observe(root,{childList:true,subtree:true});
+})();

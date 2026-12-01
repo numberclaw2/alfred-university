@@ -1,0 +1,21 @@
+{
+  "passed": 15,
+  "checks": [
+    "empty source exports no academic records",
+    "41 allowlisted record groups",
+    "backup captures actual session, route, plan, sketch and deck",
+    "credential and academic key excluded",
+    "preflight and identical reimport",
+    "different destination fails closed",
+    "foreign key rejected",
+    "malformed M02 rejected",
+    "malformed plan rejected",
+    "storage failure rolls back newly written keys",
+    "export and restore preserve academic bytes",
+    "file-input preflight has not applied data",
+    "actual restore controls succeeded",
+    "actual restore bytes match",
+    "no browser fixture errors"
+  ],
+  "scope": "Chromium fixture only"
+}
