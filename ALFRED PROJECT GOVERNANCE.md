@@ -6,6 +6,12 @@
 **Historical source:** the exact `ALFRED PROJECT GOVERNANCE.md` compiled 2026-10-07 from commit `c0e831d22ec7d1c345f8a3629d145d483844635f`, appended **verbatim** after this preface.  
 **Later source of authority:** user's October 2026 CETa-only remodel direction, Phases 1–14 design decisions, and the October 23 user correction calling for university personality/beauty and retention of all valid legacy learning rules.  
 
+### December 2, 2026 · ETA 2027 alignment
+
+- The [currently published ETA competency PDF](https://www.etai.org/comps/CETa_comps.pdf) now governs active course scope with 264 entries across 20 categories. Computer electronics through technician work procedures move from categories 15–21 to 14–20. Earlier release records and assessment attempts use their original edition and numbering.
+- Module 14 teaches and checks amplifier configuration, bias, coupling and operation under 11.1.1. Module 26 teaches and checks harmonics and waveform distortion under 18.1.1. The 2027 mock forms cover both additions and keep distinct score and draft records. The earlier editions remain available on the exam pages.
+- The existing Sixth Edition companion and errata remain study sources. ETA’s published outline controls exam scope. Alfred’s objective tags and practice scores are study evidence pending independent review.
+
 ### The current controlling priority
 
 **Make Alfred a uniquely beautiful, Grizzly-branded, credible academic *independent CETa learning experience* that actually teaches from first principles and reliably demonstrates learning.** The separate Career syllabus is no longer a required track, but practical technician concepts that substantively serve CETa preparation remain within the course. Preserve the quality standards won through earlier audits; remove only requirements genuinely superseded by the focused CETa mission.
@@ -16,7 +22,7 @@ Newest explicit user instructions govern; then this 2026-10-23 amendment; then s
 
 ### Current course contract
 
-- **Scope:** CETa only, 30 flexibly paced modules, 84 planned instructional/readiness sections, 262 provisional ETA competency mappings requiring current-source/coverage confirmation. Preserve meaningful technician/lab applications that directly reinforce those objectives. Two distinct fresh 100-question mock runs ≥85% is Alfred's own internal preparation target, not ETA's official pass standard or certificate.
+- **Scope:** CETa only, 30 flexibly paced modules and 264 mapped entries from the currently published ETA outline. Preserve meaningful technician and lab applications that reinforce those objectives. Two distinct 100-question mock runs ≥85% remain Alfred’s internal preparation target. ETA sets its certification threshold separately.
 - **Pedagogy:** Alfred teaches, with true first-principles explanations, prerequisites, real-world physical interpretations, correct calculations, worked examples, misconception repairs, source-authentic visuals, justified multimodal references, active retrieval, spaced practice, proper difficulty and section-linked remediation. Complete instruction first; remove unnecessary redundancy second.
 - **Official Sixth Edition Study Guide:** a required point-of-use co-source after relevant Alfred instruction, with accurately checked chapter/page ranges, publisher errata, workload budgeting, and rights-aware private access. Never hide first-use relevant readings under optional review or relegate them all to module orientation.
 - **Media/literature:** credible and legally reusable/source-authentic diagrams and technical illustrations before Alfred-made technical drawings; exact-topic Required video/reading placements, timestamps where reused, annotations and learner actions, Required/Study/Engineering Library semantics, centralized library + in-class contextual integration, backlinks. No universal per-page quota or random link dumps.
