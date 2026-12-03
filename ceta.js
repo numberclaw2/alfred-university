@@ -707,7 +707,9 @@ function render(){if(activeExamTicker!==null){window.clearInterval(activeExamTic
 upgradeChrome();
 render();
 if (PAGE === 'learn' && stage === 'learn' && location.hash.startsWith('#detail-')) {
-  requestAnimationFrame(() => by(location.hash.slice(1))?.scrollIntoView({block:'start',behavior:'instant'}));
+  requestAnimationFrame(() => {
+    document.getElementById(location.hash.slice(1))?.scrollIntoView({block:'start',behavior:'instant'});
+  });
 }
 initCloudIndicator();
 if(location.protocol==='https:'&&'serviceWorker' in navigator){navigator.serviceWorker.register('./service-worker.js').catch(e=>console.warn('Offline cache unavailable:',e))}
