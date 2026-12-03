@@ -4,9 +4,13 @@ Alfred adds 64 teaching sections to 60 existing Learn pages. Each section explai
 
 ## Original scan follow-up
 
-Three further Learn sections use information recovered from the original guide photos. The Appendix A Form 2 item 6 stem and keyed response are readable in the original. Its lesson works through how an analog receiver can reduce gain as the incoming signal gets stronger. The lower answer choices are still cut off.
+Three further Learn sections used information recovered from the original guide photos. The Appendix A Form 2 item 6 lesson works through how an analog receiver can reduce gain as the incoming signal gets stronger. Two Chapter 18 walkthroughs traced the visible Appendix C labels.
 
-Two Chapter 18 walkthroughs use the readable labels in Appendix C. Printed p. 217 covers the UHF and VHF tuners, the shared IF circuit and its video and sound paths. Printed p. 218 covers board F, the four-diode bridge D6103–D6106 and how to distinguish it from the nearby rectifier branches. The guide links directly to each worked example. Some fine connector and wire labels remain faint.
+## Printed-copy follow-up
+
+The new photos establish the full stems and choices for Unit 4 Questions 6–7 on printed p. 84 and Practice Exam 2 Question 6 on p. 202. Two Learn sections explain MOSFET input impedance and the space benefit of integrating circuitry in an IC package. The analog receiver lesson now accounts for all of the choices on p. 202.
+
+The Appendix C walkthroughs now trace BT-842’s UIF output through BT-802 to the shared board A IF input on p. 217. On p. 218 they identify the power-entry fuse and switch, the 25 V bridge D6103–D6106, and the separate relay-damping branch. A new original review works through service records and technical reporting from Chapters 21–22.
 
 ## Competencies
 
@@ -40,7 +44,7 @@ The appendix detail also covers optical fiber acceptance angle, legacy display m
 
 ### Source limits
 
-- The five unresolved question stems comprise Unit 4 items 6–7, clipped along the left edge of printed p. 84, and Unit 9 items 1–3. The original scan goes from the Chapter 22 quiz on p. 193 straight to Appendix A on p. 194. The publisher key on p. 223 lists Unit 9.
+- The three Unit 9 stems remain unverified. The physical copy goes from the Chapter 22 quiz on p. 193 straight to Appendix A on p. 194. The publisher key on p. 223 lists Unit 9. Alfred’s Chapters 21–22 review covers the chapter skills with an original example.
 
 ## Official AST practice
 
@@ -49,6 +53,8 @@ The AST review points to the diode-transistor circuit explanation for the discre
 ## Verification
 
 All 64 sections rendered on their 60 Learn pages at desktop and phone widths. Browser checks exercised the topic search, direct links, worked examples, feedback reveals, guide references and an offline reload with its figure. A comparison with the preceding release verified all 375 lesson IDs, 264 current competency IDs, 100 official practice-item references and existing scored question records.
+
+The printed-copy follow-up passed desktop and phone checks for all six affected topics and their guide links. The revised MOSFET and line-rectifier sections also loaded offline. The runtime comparison verified the existing lesson, competency and scored assessment records.
 
 ## Figures
 

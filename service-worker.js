@@ -1,6 +1,6 @@
 /* Alfred CETa-only PWA cache. One cache version; do not rewrite educational HTML responses. */
 /* 2026-10-28 integration: cache all instructional corrections and the expanded search. */
-const CACHE='alfred-ceta-guide-drawings-20261203';
+const CACHE='alfred-ceta-printed-guide-20261203';
 const STATIC=[
   'alfred-ceta-bnc-connectors.jpg',
   'alfred-ceta-capacitor-start-motor.png',

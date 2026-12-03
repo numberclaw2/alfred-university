@@ -288,12 +288,13 @@
 
     function guideReview(chapter, form) {
       const chapters = Object.entries(content.chapters);
+      const technicalWorkReview = lessonDetailUrl(modules.get('M28'), 'L28-0-02', 1);
       const groups = [1, 2].map(number => {
         const rows = content.appendix.filter(row => row.form === number);
         return `<details class="card guide-review-section" id="guide-practice-${number}"${String(number) === form ? ' open' : ''}>
           <summary>Appendix A · Practice Exam ${number}</summary>
           <p>${bookLink(rows[0].printed,'Open Practice Exam ' + number)} · ${bookLink([223,223],'Publisher answer section')}</p>
-          ${number === 2 ? `<p class="small">Use the <a href="${errataUrl}#page=2" target="_blank" rel="noopener noreferrer">publisher corrections for Q2 and Q24 ↗</a>. The original scan shows Q6’s wording and keyed choice. The lower answer choices are partly cropped. <a href="${lessonDetailUrl(modules.get('M26'), 'L20-0-11', 1)}">Review analog receiver signal compression</a>.</p>` : ''}
+          ${number === 2 ? `<p class="small">Use the <a href="${errataUrl}#page=2" target="_blank" rel="noopener noreferrer">publisher corrections for Q2 and Q24 ↗</a>. Q6 and all four choices were checked against printed p. 202. <a href="${lessonDetailUrl(modules.get('M26'), 'L20-0-11', 1)}">Review analog receiver signal compression</a>.</p>` : ''}
           <div class="table-scroll"><table class="simple-table"><thead><tr><th scope="col">Questions</th><th scope="col">Review by topic</th></tr></thead><tbody>
           ${rows.map(row => `<tr><th scope="row">Q${esc(printRange(row.questions))}<br>${bookLink(row.printed)}</th>
             <td><ul>${row.topics.map(topic => `<li>${esc(topic.topic)}<br><span class="small">${objectiveLinks(topic.objectives)}</span></li>`).join('')}</ul></td></tr>`).join('')}
@@ -311,13 +312,15 @@
           <p>${bookLink(ch.printed,'Read chapter · printed pp. ' + printRange(ch.printed))} · ${bookLink(ch.quiz,(ch.quizLabel || 'Chapter quiz') + ' · printed pp. ' + printRange(ch.quiz))}</p>
           ${Number(n) === 1 ? '<p class="small">Program information reflects the printing. Check the current ETA listing for certification policies.</p>' : ''}
           ${n === '18' ? '<p><a href="#guide-appendix-c">Appendix C drawing walkthroughs</a></p>' : ''}
+          ${n === '21' || n === '22' ? `<p><a href="${technicalWorkReview}">Work the Chapters 21–22 review</a></p>` : ''}
           <ul>${ch.sections.map(section => `<li>${bookLink(section.printed)} · ${esc(section.topic)}<br><span class="small">${objectiveLinks(section.objectives)}</span></li>`).join('')}</ul>
           <p class="small">${bookLink([223,223],'Open publisher answer section')}</p>
         </details>`).join('')}
         <details class="card guide-review-section">
           <summary>Unit review questions</summary>
           <ul>${content.unitReviews.map(([name,pages,chapterIds]) => `<li>${bookLink(pages,name)} · ${chapterIds.map(n => `<a href="${guideChapterUrl(n)}">Chapter ${n}</a>`).join(' · ')}</li>`).join('')}</ul>
-          <p class="small">The original photo crops the left edge of Unit 4 questions 6–7 on printed p. 84. The ${bookLink([223,223],'answer section lists three Unit 9 items')}. The original scan goes directly from the Chapter 22 quiz on printed p. 193 to Appendix A on p. 194. Use <a href="${guideChapterUrl(21)}">Chapter 21</a> and <a href="${guideChapterUrl(22)}">Chapter 22</a> for the service-record and writing material.</p>
+          <p class="small">Unit 4 questions 6–7 were checked against printed p. 84. Review <a href="${lessonDetailUrl(modules.get('M12'), 'L08-0-02', 0)}">MOSFET gate impedance</a> and <a href="${lessonDetailUrl(modules.get('M12'), 'L10-0-02', 1)}">IC package space requirements</a>.</p>
+          <p class="small">In this printing, the Chapter 22 quiz on p. 193 leads directly into Appendix A on p. 194. The ${bookLink([223,223],'answer section lists three Unit 9 items')}. <a href="${technicalWorkReview}">Work Alfred’s Chapters 21–22 review</a> for practice with service records and technical writing.</p>
         </details>
         ${groups}
         <section class="card" id="guide-appendix-c" aria-labelledby="guide-appendix-c-title">
@@ -326,7 +329,6 @@
             <li>${bookLink([217,217],'Tuner and IF block · printed p. 217')} · <a href="${lessonDetailUrl(modules.get('M05'), 'L13-0-04', 0)}">Trace the tuner and IF block</a></li>
             <li>${bookLink([218,218],'Line rectifier · printed p. 218')} · <a href="${lessonDetailUrl(modules.get('M05'), 'L13-0-06', 0)}">Trace the line-rectifier section</a></li>
           </ul>
-          <p class="small">The walkthroughs use labels checked in the original scan. Some fine connector and wire labels require a sharper copy.</p>
         </section>
       </section>`;
     }

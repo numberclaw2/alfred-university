@@ -516,10 +516,10 @@
         "title": "Trace the Appendix C tuner and IF block",
         "printed": [161, 217],
         "reading": [
-          "Turn printed p. 217 until the two tuners sit on the left. BT-842 is the UHF tuner and BT-802 is the VHF tuner. Follow the selected signal path to IF IN on board A and then to the video IF amplifier, VIF AMP, in IC201. From there, track the video detector toward the video output. Follow the SIF DET branch toward IC202 for sound IF, FM detection, volume control and audio drive.",
-          "Trace signal and control lines separately. The RF and video IF automatic gain control (AGC) blocks adjust gain in response to signal level. AFT, shown at IC151, means automatic fine tuning and responds to a tuning error. Comparing reception on the two bands helps locate a fault on a band-specific path or in the shared IF section. Keep the same signal conditions when you compare the two paths."
+          "Turn printed p. 217 until the tuners are on the left. The UHF antenna feeds BT-842. Its UHF intermediate-frequency output, UIF, connects to UIF IN on BT-802. The VHF antenna has its own input on BT-802. Follow BT-802’s IF OUT to IF IN on board A. This path explains how both bands can feed the same IF stages.",
+          "On board A, follow IC201’s VIF AMP toward video detection and the video output. The SIF DET branch leads to IC202 for sound IF, FM detection, volume control and audio drive. Read the control traces separately. VHF AGC SW D201 and UHF AGC SW D202 are on the band-specific automatic gain-control paths. AFT at IC151 is automatic fine tuning and responds to a tuning error."
         ],
-        "example": "In a paper service case, a known VHF signal gives a normal picture and sound, but a known UHF signal does not reach the shared IF input. Start with the UHF antenna path, band selection and the BT-842 tuner path. The working VHF result shows that the shared IF and output stages can work under the observed conditions.",
+        "example": "In a paper service case, VHF picture and sound are normal. During the UHF check, the service record shows the expected UIF signal at BT-802’s UIF IN and no usable signal at its IF OUT. The observations focus the diagnosis on the UHF selection and transfer path within BT-802. The working VHF case independently shows that board A can process IF under the tested conditions.",
         "prompt": "The picture is normal, but the sound is missing on both bands. Use the block labels to name the branch and the first blocks you would check.",
         "answer": "The normal picture supports the common path through video IF and detection. Start at SIF DET and follow the separate sound path through IC202, checking sound IF, FM detection, volume control and audio drive. A shared audio supply, mute control or output fault can also affect both bands."
       }
@@ -529,8 +529,8 @@
         "title": "Trace the Appendix C line-rectifier section",
         "printed": [162, 218],
         "reading": [
-          "Locate the chassis drawing marked F (LINE RECT) on printed p. 218. Start with the power-entry region at lower left. In the upper-right portion, D6103, D6104, D6105 and D6106 form a four-diode bridge. Identify the two AC terminals and the DC output and return by following the lines and diode directions. Then trace from the DC output to the filter and onward to the load.",
-          "D6107 and D6108 are shown on separate rectifier branches. D6109 is marked DAMP beside the relay circuit. Follow each net to identify its function even when adjacent devices share the D prefix. This is a paper trace of an older line-powered circuit. Use the equipment service procedure to establish a safe measurement reference for physical service."
+          "Locate board F (LINE RECT) on printed p. 218. Find fuse F6101 and the S6101 power switch in the lower portion. In the upper portion, locate the rectifier marked by D6101 and D6102. The bridge below it uses D6103 through D6106 and is marked 25 V RECT. Follow that bridge’s two AC connections toward the transformer. Follow the joined cathodes toward the positive DC output and reservoir capacitor, and the opposite corner toward the DC return.",
+          "D6107 and D6108 are shown on separate rectifier branches. D6109 is marked DAMP alongside relay RY6101. Use the connection lines to distinguish that coil-damping branch from the supply rectifiers. M601 is the fan motor shown at lower right. This is a paper trace of an older line-powered circuit. For physical service, use the equipment procedure and specified measurement reference."
         ],
         "example": "In a simplified 60 Hz supply with the same four-diode topology, the service record shows normal AC at the bridge input. The output charges its reservoir capacitor once per cycle, at 60 Hz. A healthy bridge charges twice per cycle, at 120 Hz. An open bridge diode or connection on one conduction path could explain the missing alternate charging pulses.",
         "prompt": "A different record shows unusually large 120 Hz ripple and low DC voltage under load. What would you check next?",
@@ -975,6 +975,20 @@
         "answer": "I_C = I_E − I_B = 4.9 mA. Actual current gain depends on the device and bias conditions."
       }
     ],
+    "M12:L08-0-02": [
+      {
+        "title": "Why the MOSFET gate has high input impedance",
+        "printed": [84],
+        "reading": [
+          "The gate of a MOSFET is insulated from the channel. A gate-to-source voltage changes the electric field and controls the channel. Once the gate voltage has settled, the device draws only a small gate leakage current in normal operation. High input impedance is the feature tested by Unit 4 Question 6.",
+          "The gate and its neighboring conductors also form capacitances. During a voltage transition, the driver must transfer charge. Choose a driver using the device’s gate charge at the applicable switching conditions. A BJT in a sustained on-state normally needs continuous base drive, which is a different control mechanism."
+        ],
+        "example": "Suppose a gate at 5 V has 0.1 µA of steady leakage in an illustrative test. Its effective DC input resistance at that point is 5 V ÷ 0.1 µA = 50 MΩ. A driver delivering 10 nC in 100 ns supplies an average of 100 mA during that transition.",
+        "prompt": "For a simple gate model with 2 nF of capacitance, estimate the average current to move its voltage from 0 V to 5 V in 1 µs. What happens after it settles?",
+        "answer": "Q = CΔV = 10 nC and average current is Q ÷ t = 10 mA during the step. After the voltage settles, the ideal capacitor current stops and the remaining DC gate current is leakage. Use the manufacturer’s gate-charge data for a practical driver.",
+        "references": [["Texas Instruments on MOSFET gate charge and drive", "https://www.ti.com/lit/ml/slua618a/slua618a.pdf"]]
+      }
+    ],
     "M12:L10-0-02": [
       {
         "title": "Packages, shunt capacitance and the guide’s equipment categories",
@@ -992,6 +1006,18 @@
         "example": "A 1 kΩ node sees 50 pF of stray capacitance to return. In a first-order model that creates a pole near 3.18 MHz. A redesign that reduces the shunt capacitance to 10 pF moves the pole near 15.9 MHz at the same resistance.",
         "prompt": "A drawing identifies a part as DIP-8. Which facts can you infer from the package name?",
         "answer": "It has a dual in-line arrangement with eight positions. The package name alone supplies neither function nor pin assignments. Read the actual part documentation."
+      },
+      {
+        "title": "How IC packages reduce board space",
+        "printed": [84],
+        "reading": [
+          "An integrated circuit combines circuit elements on a semiconductor die. The package protects the die and connects it to the board through pins, leads, pads or balls. Putting functions that would otherwise use several discrete components into a compact packaged IC can reduce board area. That space benefit is the point of Unit 4 Question 7.",
+          "Compare the board land pattern and the required assembly clearances. External components add to the total area. For a real choice, use the part drawing, pinout and thermal information alongside the space calculation. Power consumption and heat removal are separate engineering checks."
+        ],
+        "example": "A board reserves 14 mm × 10 mm for a circuit built from discrete components. An integrated implementation, including its required external parts and clearances, occupies 8 mm × 7 mm. The occupied area falls from 140 mm² to 56 mm², a reduction of 84 mm² or 60%.",
+        "prompt": "A design can use either a through-hole IC or a smaller surface-mount version. What information would you check before changing the layout?",
+        "answer": "Check the exact part and pin assignment, land pattern, clearances, assembly process and required external parts. Check the operating ratings and available path for heat in the new package.",
+        "references": [["IEEE on integrated circuit packaging", "https://technav.ieee.org/area/integrated-circuit-packaging/"]]
       }
     ],
     "M11:L08-0-02": [
@@ -1462,6 +1488,17 @@
         "example": "A vibration investigation has a short results abstract, a body with reasoning, figures of each measurement and an appendix with raw records. A supervisor checks the distribution list and approved document markings before release.",
         "prompt": "Where should you put a one-paragraph account of the outcome, a list of authorized recipients, and a table of all waveform plots?",
         "answer": "Use the abstract for the outcome, distribution list for recipients and figure list for the waveform references. Follow the governing template for where those sections appear."
+      },
+      {
+        "title": "Chapters 21–22 review · From service record to technical report",
+        "printed": [182, 187, 188, 193],
+        "reading": [
+          "Use the service record to identify the equipment, capture the reported symptom, track the authorized work and preserve dated changes. Record the test conditions and acceptance limits with the before-and-after readings. That evidence gives a technician enough context to repeat the check or continue the work.",
+          "Build the report for the intended reader. Summarize the purpose and outcome in the abstract. Put the method, results and reasoning in the body. Link the worksheet or figures that support each conclusion. Identify the recipients and release the report through the approved document process."
+        ],
+        "example": "A client authorizes up to $120 for a controller repair. The estimate is $105. The work order records 10.6 V before and 11.9 V after the repair, both under the same specified load, with a limit of 11.4–12.6 V. The report summarizes the measured recovery, links the work order and worksheet, and identifies the load condition covered by the result.",
+        "prompt": "Another job’s revised estimate is $155 against a $120 authorization. What belongs in the work order before the additional work, and what belongs in the report after the final test?",
+        "answer": "Record the revised estimate and reason, then obtain and record authorization before doing the additional work. After testing, document the equipment, method, conditions, limits and measured results. Summarize the outcome for the intended reader and link the supporting records."
       }
     ],
     "M28:L28-0-03": [
@@ -1646,7 +1683,7 @@
         "printed": [202, 223],
         "reading": [
           "Appendix A, Practice Exam 2 item 6 asks what analog receiver signal compression does. The keyed response describes reducing the amplitude of a strong signal within the receive path. An automatic gain control loop senses signal level and turns down the gain of a variable RF or IF stage as the received level rises. This narrows the change in level delivered to later stages.",
-          "In this example the gain change leaves the tuned frequency and modulation mode as they were. A mixer translates frequency, an IF filter sets the accepted bandwidth, and an overloaded amplifier can compress through nonlinearity. The clue for automatic gain control is that the receiver deliberately commands a gain change in response to level."
+          "The remaining choices concern digital-to-analog conversion, modulation conversion and background noise. An analog AGC loop can use a level detector, a reference and an analog variable-gain stage. Its control action changes amplitude while preserving the tuned frequency and modulation mode. Noise behavior and nonlinear overload are separate checks on receiver performance."
         ],
         "example": "A measured input rises from −75 dBm to −55 dBm. The gain controller changes the stage gain from 45 dB to 30 dB. Using output level = input level + gain, the output changes from −30 dBm to −25 dBm. The input rose by 20 dB and the controlled output rose by 5 dB.",
         "prompt": "An input rises from −65 dBm to −50 dBm while gain falls from 30 dB to 18 dB. How much did the output level rise?",

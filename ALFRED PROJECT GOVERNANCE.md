@@ -15,6 +15,7 @@
 [Detailed lesson release notes](ALFRED_CETA_LESSON_DETAIL_RELEASE_2026-12-03.md)
 
 - The original guide scan follow-up verifies the Appendix A Form 2 item 6 stem and keyed concept. Three additional Learn sections explain receiver gain control and trace the readable tuner, IF and line-rectifier labels on printed pp. 217–218. The guide flags the five unresolved stems, the clipped Form 2 distractors and the schematic text that still needs a sharper source.
+- The printed-copy follow-up checks the full Unit 4 Questions 6–7 and Appendix A Form 2 Question 6 and refines both Appendix C traces. Three Learn additions teach MOSFET gate impedance, IC package space requirements and an original Chapters 21–22 review. Printed pp. 193–194 establish the transition from the Chapter 22 quiz to Appendix A. The three Unit 9 stems remain unverified against the publisher’s text.
 
 ### December 2, 2026 · Source practice and study-guide alignment
 
