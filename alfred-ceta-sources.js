@@ -34,8 +34,16 @@
     const course = root.ALFRED_CETA_DATA?.course || [];
     for (const module of course) {
       for (const page of module.pages) {
-        const notes = content.lessonNotes[module.id + ':' + page.id];
-        if (notes) page.goldTeaching.paragraphs.push(...notes);
+        const key = module.id + ':' + page.id;
+        const paragraphs = page.goldTeaching.paragraphs;
+        const notes = content.lessonNotes[key];
+        if (notes) paragraphs.push(...notes);
+
+        const heading = content.lessonHeadings?.[key];
+        if (heading) {
+          const paragraph = paragraphs.find(([title]) => title === heading[0]);
+          if (paragraph) paragraph[0] = heading[1];
+        }
       }
 
       for (const reading of module.readings) {
@@ -86,6 +94,60 @@
     function lessonUrl(module, pageId) {
       const index = module.pages.findIndex(p => p.id === pageId);
       return moduleUrl(module.id, 'learn', index >= 0 ? index : 0);
+    }
+
+    function detailId(module, page, index) {
+      return `detail-${module.id}-${page.id}-${index + 1}`;
+    }
+
+    function lessonDetails(module, page, formatText) {
+      const details = content.lessonDetails?.[module.id + ':' + page.id] || [];
+      const links = details.map((detail, index) =>
+        `<a href="#${detailId(module, page, index)}">${esc(detail.title)}</a>`
+      );
+      const sections = details.map((detail, index) => {
+        const id = detailId(module, page, index);
+        const figure = detail.figure;
+        const illustration = figure ? `<figure class="gold-visual">
+          <img src="${esc(figure.file)}" alt="${esc(figure.alt)}" loading="lazy">
+          <figcaption>${esc(figure.caption)}
+            ${figure.credit ? `<span class="gold-credit">${esc(figure.credit)} · <a href="${esc(figure.source)}" target="_blank" rel="noopener noreferrer">Original image</a> · <a href="${esc(figure.license)}" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></span>` : '<span class="gold-credit">Alfred teaching diagram</span>'}
+          </figcaption>
+        </figure>` : '';
+        const references = detail.printed.map(n => bookLink([n, n], 'Study guide p. ' + n));
+        for (const [label, url] of detail.references || []) {
+          references.push(`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`);
+        }
+        return `<section class="gold-section" id="${id}" aria-labelledby="${id}-title">
+          <h3 id="${id}-title">${esc(detail.title)}</h3>
+          ${detail.reading.map(text => `<p>${formatText(text)}</p>`).join('')}
+          ${illustration}
+          <h4>Worked example</h4><p>${formatText(detail.example)}</p>
+          <div class="muted-box">
+            <h4>Try it</h4><p>${formatText(detail.prompt)}</p>
+            <details><summary>Reveal the reasoning</summary><p>${formatText(detail.answer)}</p></details>
+          </div>
+          <p class="small">${references.join(' · ')}</p>
+        </section>`;
+      }).join('');
+      return {
+        navigation: links.length ? `<nav class="small" aria-label="Go to a topic in this lesson">${links.join(' · ')}</nav>` : '',
+        sections
+      };
+    }
+
+    function searchLessonDetails(module, page, term) {
+      const details = content.lessonDetails?.[module.id + ':' + page.id] || [];
+      return details.flatMap((detail, index) => {
+        if (![detail.title, ...detail.reading].join(' ').toLowerCase().includes(term)) return [];
+        const intro = detail.reading[0];
+        return [{
+          title: detail.title,
+          url: lessonUrl(module, page.id) + '#' + detailId(module, page, index),
+          kind: module.id + ' · Teaching page',
+          detail: intro.length > 160 ? intro.slice(0, 157) + '…' : intro
+        }];
+      });
     }
 
     function objectiveLesson(id) {
@@ -171,6 +233,9 @@
       const evidence = task.kind === 'observed' ?
         'Use qualified observation to record physical performance. The written task is a rehearsal.' :
         'Compare your reasoning with the model. This exercise does not change your scored results.';
+      const related = (task.relatedLessons || []).map(([label, moduleId, pageId]) =>
+        `<a href="${lessonUrl(modules.get(moduleId), pageId)}">${esc(label)}</a>`
+      );
       return `<section class="card" id="competency-task" aria-labelledby="competency-task-title">
         <h2 id="competency-task-title">Competency practice</h2>
         ${choose}
@@ -185,7 +250,7 @@
           <p>${esc(task.model)}</p>
           <p class="small">${evidence}</p>
         </details>
-        <p class="small"><a href="${objectiveLesson(objective.id)}">Review the teaching</a> · <a href="standards.html?module=${module.id}">Competency list</a></p>
+        <p class="small"><a href="${objectiveLesson(objective.id)}">Review the teaching</a>${related.map(link => ' · ' + link).join('')} · <a href="standards.html?module=${module.id}">Competency list</a></p>
       </section>`;
     }
 
@@ -224,7 +289,7 @@
         return `<details class="card guide-review-section" id="guide-practice-${number}"${String(number) === form ? ' open' : ''}>
           <summary>Appendix A · Practice Exam ${number}</summary>
           <p>${bookLink(rows[0].printed,'Open Practice Exam ' + number)} · ${bookLink([223,223],'Publisher answer section')}</p>
-          ${number === 2 ? `<p class="small">Use the <a href="${errataUrl}#page=2" target="_blank" rel="noopener noreferrer">publisher corrections for Q2 and Q24 ↗</a>.</p>` : ''}
+          ${number === 2 ? `<p class="small">Use the <a href="${errataUrl}#page=2" target="_blank" rel="noopener noreferrer">publisher corrections for Q2 and Q24 ↗</a>. The scan crops part of Q6. Review <a href="${lessonUrl(modules.get('M26'), 'L20-0-11')}">receiver gain and compression</a> for the visible topic.</p>` : ''}
           <div class="table-scroll"><table class="simple-table"><thead><tr><th scope="col">Questions</th><th scope="col">Review by topic</th></tr></thead><tbody>
           ${rows.map(row => `<tr><th scope="row">Q${esc(printRange(row.questions))}<br>${bookLink(row.printed)}</th>
             <td><ul>${row.topics.map(topic => `<li>${esc(topic.topic)}<br><span class="small">${objectiveLinks(topic.objectives)}</span></li>`).join('')}</ul></td></tr>`).join('')}
@@ -239,7 +304,7 @@
         </div>
         ${chapters.map(([n, ch]) => `<details class="card guide-review-section" id="guide-chapter-${n}"${n === chapter ? ' open' : ''}>
           <summary>Chapter ${n} · ${esc(ch.title)}</summary>
-          <p>${bookLink(ch.printed,'Read chapter · printed pp. ' + printRange(ch.printed))} · ${bookLink(ch.quiz,'Chapter quiz · printed pp. ' + printRange(ch.quiz))}</p>
+          <p>${bookLink(ch.printed,'Read chapter · printed pp. ' + printRange(ch.printed))} · ${bookLink(ch.quiz,(ch.quizLabel || 'Chapter quiz') + ' · printed pp. ' + printRange(ch.quiz))}</p>
           ${Number(n) === 1 ? '<p class="small">Program information reflects the printing. Check the current ETA listing for certification policies.</p>' : ''}
           <ul>${ch.sections.map(section => `<li>${bookLink(section.printed)} · ${esc(section.topic)}<br><span class="small">${objectiveLinks(section.objectives)}</span></li>`).join('')}</ul>
           <p class="small">${bookLink([223,223],'Open publisher answer section')}</p>
@@ -247,12 +312,13 @@
         <details class="card guide-review-section">
           <summary>Unit review questions</summary>
           <ul>${content.unitReviews.map(([name,pages,chapterIds]) => `<li>${bookLink(pages,name)} · ${chapterIds.map(n => `<a href="${guideChapterUrl(n)}">Chapter ${n}</a>`).join(' · ')}</li>`).join('')}</ul>
+          <p class="small">Unit 4 questions 6–7 are cropped on printed p. 84. The answer section lists three Unit 9 items, but their wording is missing from this scan. Use <a href="${guideChapterUrl(21)}">Chapter 21</a> and <a href="${guideChapterUrl(22)}">Chapter 22</a> for the service-record and writing material.</p>
         </details>
         ${groups}
       </section>`;
     }
 
-    return { astReview, guideReview, libraryLinks, objectiveLesson, practice, practiceUrl, readingCards, sourcesAtLesson };
+    return { astReview, guideReview, lessonDetails, libraryLinks, objectiveLesson, practice, practiceUrl, readingCards, searchLessonDetails, sourcesAtLesson };
   }
 
   function bindValueCheck(form) {

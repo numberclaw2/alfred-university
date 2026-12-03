@@ -6,6 +6,14 @@
 **Historical source:** the exact `ALFRED PROJECT GOVERNANCE.md` compiled 2026-10-07 from commit `c0e831d22ec7d1c345f8a3629d145d483844635f`, appended **verbatim** after this preface.  
 **Later source of authority:** user's October 2026 CETa-only remodel direction, Phases 1–14 design decisions, and the October 23 user correction calling for university personality/beauty and retention of all valid legacy learning rules.  
 
+### December 3, 2026 · Detailed lesson alignment
+
+- The lesson audit now drives 64 original teaching additions across 60 Learn pages. Each presents a short explanation, a worked case and a fresh example with a separate feedback reveal. Direct topic links and search make the new reading easy to reach. The course uses ten figures, including an attributed photograph and diagrams for the worked cases.
+- Expanded reading addresses the five partially taught 2027 items, the EM5 companion and the specific supervised workmanship evidence for solder wick and crimping. The Sixth Edition additions address the identified legible gaps in chapter instruction, chapter and unit reviews, and both appendix forms. The guide flags the six cropped or missing question stems and faint schematic details.
+- Lesson, reading, scored-form and progress identifiers remain stable. Reading and written rehearsal provide learning evidence. Observed physical performance provides separate workmanship evidence. Independent exam readiness and certification are governed by the established external standards.
+
+[Detailed lesson release notes](ALFRED_CETA_LESSON_DETAIL_RELEASE_2026-12-03.md)
+
 ### December 2, 2026 · Source practice and study-guide alignment
 
 - The live competencies, ETA’s 100-item AST practice test and the supplied Sixth Edition guide have course routes from the Library, Coverage and Assessments. Each competency has an original task and model response. Calculation checks use the stated units. Tasks that call for physical demonstration identify the supervised evidence required.

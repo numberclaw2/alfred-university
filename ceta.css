@@ -1113,3 +1113,6 @@ body[data-page="assessments"] .card-grid.two > .card:focus-within {
   display: block;
   width: 100%;
 }
+
+.gold-section[id^="detail-"]{scroll-margin-top:7rem}
+.gold-content>nav[aria-label="Go to a topic in this lesson"]{margin:0 0 1.4rem}

@@ -18,7 +18,7 @@
     "1.11": {"lesson": "L01-0-07", "prompt": "Plan an approved ladder setup for a service location. Explain inspection, footing, angle or locking, access and what changes near exposed electrical hazards.", "model": "Check condition, duty rating and footing. Secure and set the correct ladder geometry or lock the spreaders. Maintain secure contact and keep access clear. Use suitable equipment and maintain required clearances around electrical hazards. Follow applicable ladders and fall-protection rules."},
     "1.12": {"lesson": "L01-0-07", "prompt": "Prepare a departure inspection for a service van carrying a ladder, test instruments and a tablet. Identify hazards during travel and unloading.", "model": "Secure the ladder in an appropriate rack, contain tools and equipment against movement, preserve visibility and distribute load correctly. Set or use screens only as permitted when safely stopped or hands-free by policy. Check overhead clearance and unloading surroundings."},
     "1.13": {"lesson": "L01-0-07", "prompt": "Match ordinary paper, flammable liquid, energized electrical equipment, combustible metal and cooking oil to their fire classes and appropriate extinguisher markings.", "model": "Paper is A, liquid is B, energized equipment is C, combustible metal is D and cooking oil is K. Select an extinguisher specifically rated for the hazard. Metal agents must suit the metal. Follow site procedures and evacuate if conditions exceed training."},
-    "1.14": {"lesson": "L01-0-04", "prompt": "Give the initial priorities for a suspected live shock, an electrical fire and an eye injury from a fiber fragment. Explain when to hand off to emergency responders.", "model": "For shock, keep clear until safely isolated and call emergency help. For fire, alert and evacuate under site procedure, using trained response only if safe. For a suspected embedded fiber, protect the eye from further contact and get urgent professional help. Follow the dispatcher and site plan."},
+    "1.14": {"lesson": "L01-0-04", "relatedLessons": [["Optical and fiber incident response", "M01", "L12-0-00"]], "prompt": "Give the initial priorities for a suspected live shock, an electrical fire and an eye injury from a fiber fragment. Explain when to hand off to emergency responders.", "model": "For shock, keep clear until safely isolated and call emergency help. For fire, alert and evacuate under site procedure, using trained response only if safe. For a suspected embedded fiber, protect the eye from further contact and get urgent professional help. Follow the dispatcher and site plan."},
     "2.1": {"lesson": "L02-0-03", "prompt": "Draw or describe a simple atom and explain how the charges and relative positions relate to electrons available for conduction.", "model": "Protons are positive and neutrons are neutral in the nucleus. Electrons are negative and occupy states around it. Outer electrons and the material's electronic structure determine how easily charge can move. An ion has unequal proton and electron counts."},
     "2.2": {"lesson": "L07-0-10", "prompt": "Explain what happens when current in a coil increases, then when a magnet moves through an unpowered coil. Include the direction rule for induced effects.", "model": "Current creates a magnetic field. More current generally increases the field before core saturation. Changing magnetic flux produces an induced emf. Its effect opposes the change in flux that produced it, consistent with Lenz's law."},
     "2.2.1": {"lesson": "L07-0-10", "prompt": "Compare the field of a permanent magnet, a steady-current solenoid and a changing-current solenoid. Sketch the field behavior and explain the relevant difference.", "model": "A permanent magnet has a persistent dipole field. A DC solenoid has a field sustained by current, with direction set by the winding and current. A varying solenoid field changes flux and can induce voltage nearby. Outside a dipole, field lines run from north to south and close through the material."},
@@ -26,7 +26,7 @@
     "2.3": {"lesson": "L07-0-10", "prompt": "Choose four technician applications of magnetic fields and explain what magnetism does in each.", "model": "A relay uses force to move contacts. A motor uses forces to produce torque. A transformer uses changing linked flux to transfer energy. An inductive sensor detects changes in field or coupling. Match the function to its input and output."},
     "2.4": {"lesson": "L02-0-07", "prompt": "Give an electrical example for light, heat, motion and signal processing. Identify what changes form or is controlled in each case.", "model": "An LED converts electrical input to light and heat. A resistor heater dissipates power as heat. A motor delivers mechanical work from electrical energy. An amplifier uses supply energy to reproduce a signal at greater amplitude within its limits."},
     "2.5": {"lesson": "L07-0-01", "prompt": "Compare one motor and one generator using a sketch of a coil and magnetic field. Explain where electrical and mechanical energy enter and leave.", "model": "A motor drives current through conductors in a field to create torque. A generator moves conductors relative to a field, changing linked flux and inducing emf. A connected load can draw current and impose counter-torque. Energy losses occur in both."},
-    "2.5.1": {"lesson": "L07-0-01", "prompt": "Open ETA’s EM5 outline. Find one motor or generator topic that extends this lesson, then explain where it would change a troubleshooting decision.", "model": "A useful note names a specific EM5 entry, identifies a new distinction or test condition and connects it to a safe technician decision. This entry directs you to an additional ETA source.", "kind": "reference"},
+    "2.5.1": {"lesson": "L07-0-01", "relatedLessons": [["Generator and motor variants in EM5", "M09", "L07-0-00"]], "prompt": "Open ETA’s EM5 outline. Find one motor or generator topic that extends this lesson, then explain where it would change a troubleshooting decision.", "model": "A useful note names a specific EM5 entry, identifies a new distinction or test condition and connects it to a safe technician decision. This entry directs you to an additional ETA source.", "kind": "reference"},
     "2.6": {"lesson": "L01-0-09", "prompt": "A 6 V source drives a 1 kΩ resistor. Define voltage, current and resistance using the circuit, and predict what changes if resistance doubles.", "model": "Voltage is energy per charge across two points. Current is charge flow per time through the branch. Resistance relates voltage to current for the ohmic load. At fixed 6 V, 6 mA falls to 3 mA when resistance doubles.", "values": [{"label": "Initial current", "unit": "mA", "value": 6.0, "tolerance": 1e-07}, {"label": "Current with doubled resistance", "unit": "mA", "value": 3.0, "tolerance": 1e-07}]},
     "2.7": {"lesson": "L02-0-06", "prompt": "Select resistor materials or construction for a precise small-signal reference, a high-dissipation load and a low-cost general position. Explain each choice.", "model": "Metal film suits many precision, low-noise positions. A properly rated wirewound or power construction handles high dissipation, with parasitics checked. Carbon film fits many general positions. Check tolerance, power, temperature coefficient and frequency behavior."},
     "2.8": {"lesson": "L07-0-04", "prompt": "Explain capacitance physically. Match ceramic, film and electrolytic parts to three jobs and compare dielectric, construction and polarity.", "model": "Capacitors store field energy across a dielectric. Small ceramic parts can decouple fast switching. Film parts suit many stable timing or signal uses. Electrolytics supply larger capacitance for low-frequency energy storage and often require correct polarity. Check voltage and frequency limits."},
@@ -88,7 +88,7 @@
     "5.1": {"lesson": "L12-0-00", "prompt": "Inspect a paper solder-station setup with a hot iron, nearby cleaner and a customer PCB. Identify the burn, fire and product-damage risks and controls.", "model": "Use an appropriate stand and keep the cord and hand path clear. Separate heat from combustibles and flammable cleaners. Protect the approved isolated board with the specified ESD and temperature controls. Follow work instructions and ventilation requirements."},
     "5.2": {"lesson": "L12-0-00", "prompt": "Explain what the visible fume over ordinary hand soldering usually comes from. Name a route of lead exposure, a health effect and controls for each exposure.", "model": "Heated flux produces fumes that can irritate the airways and may sensitize workers. Use suitable fume extraction. Lead-bearing residue can transfer from hands to the mouth and lead can harm the nervous system. Follow hygiene rules and keep food away from the work area."},
     "5.3": {"lesson": "L29-0-02", "prompt": "List ways solder or flux can spatter and explain one preventive control for each. Include personal protection.", "model": "Moisture, excessive heat and abrupt application of flux or solder can cause spatter. Keep materials dry and use specified temperature and controlled application. Wear suitable eye protection and keep faces and nearby parts clear of the hazard."},
-    "5.4": {"lesson": "L12-0-07", "prompt": "Explain what flux does during soldering and compare rosin, water-soluble and no-clean flux choices for an electronics assembly.", "model": "Flux helps remove or disrupt oxides and allows wetting. Different flux systems vary in activity, residue and cleaning requirements. Water-soluble residues often require thorough cleaning. No-clean and rosin residue choices depend on the process requirements. Use electronics-approved materials."},
+    "5.4": {"lesson": "L12-0-06", "prompt": "Explain what flux does during soldering and compare rosin, water-soluble and no-clean flux choices for an electronics assembly.", "model": "Flux helps remove or disrupt oxides and allows wetting. Different flux systems vary in activity, residue and cleaning requirements. Water-soluble residues often require thorough cleaning. No-clean and rosin residue choices depend on the process requirements. Use electronics-approved materials."},
     "5.5": {"lesson": "L29-0-00", "prompt": "Compare typical tin-lead and lead-free electronic solders and explain what determines the correct alloy and flux for a repair.", "model": "Tin-lead alloys often melt at lower temperatures and may be specified for some legacy assemblies. Tin-silver-copper alloys are common lead-free choices and typically require a different thermal profile. Follow the approved alloy, compatibility, regulation and process documentation."},
     "5.6": {"lesson": "L12-0-03", "prompt": "Draw a lead with a heat shunt and explain when the clip protects a component and when it can make joint heating harder.", "model": "A clip between the joint and sensitive component body conducts some heat away. It can protect the part during an approved hand procedure. Extra thermal mass changes the joint heat balance, so use the specified tools and temperature profile and verify wetting."},
     "5.7": {"lesson": "L12-0-02", "prompt": "A joint moves intermittently and solder appears poorly bonded to the pad. Identify signs of a cold or poorly wetted joint and distinguish appearance evidence from root cause.", "model": "Look for failure to wet the pad or lead, disturbance or cracking, and an unreliable electrical connection. Insufficient heat, oxidation or movement during solidification can contribute. A dull finish alone can be normal for some alloys. Compare against workmanship criteria."},
@@ -304,7 +304,7 @@
     {"number": 34, "module": "M09", "page": "L07-0-11", "topic": "Ideal transformer voltage ratios", "objective": "3.4.1", "note": "Use the ideal turns ratio with the same voltage convention on both windings. Actual measurements can differ with loading."},
     {"number": 35, "module": "M07", "page": "L04-0-08", "topic": "RC time constant and fraction of step change", "objective": "9.2", "note": "RC is the time constant, denoted by τ. Both the name and its symbol describe the same quantity. After 1τ, a first-order step has completed about 63% of its change."},
     {"number": 36, "module": "M07", "page": "L07-0-04", "topic": "Series capacitance", "objective": "3.2.1"},
-    {"number": 37, "module": "M07", "page": "L06-0-00", "topic": "Capacitive reactance from frequency and capacitance", "objective": "2.10"},
+    {"number": 37, "module": "M07", "page": "L06-0-00", "topic": "Capacitive reactance from frequency and capacitance", "objective": "2.10", "note": "Use X_C = 1/(2πfC). At 440 Hz and 9 µF, full precision gives about 40.19 Ω. The source’s nearest rounded option is 40.21 Ω."},
     {"number": 38, "module": "M08", "page": "L06-0-04", "topic": "RC phasors versus total series-circuit phase", "objective": "4.9", "note": "State which element voltage or source voltage is the reference before assigning a phase angle. The total circuit angle depends on R and X."},
     {"number": 39, "module": "M07", "page": "L06-0-00", "topic": "Ideal capacitor lead and lag", "objective": "2.10", "note": "In the ideal capacitor, current leads its own terminal voltage by 90°. The phase of a larger network can be different."},
     {"number": 40, "module": "M07", "page": "L06-0-00", "topic": "Frequency versus capacitive reactance", "objective": "2.10"},
@@ -313,7 +313,7 @@
     {"number": 43, "module": "M22", "page": "L19-0-04", "topic": "Coax propagation speed, permittivity and permeability", "objective": "18.10"},
     {"number": 44, "module": "M08", "page": "L06-0-03", "topic": "Series impedance magnitude", "objective": "2.11", "note": "Sum series R and signed net X in rectangular form, then take the magnitude. R and reactance magnitudes add at right angles in the ideal case."},
     {"number": 45, "module": "M11", "page": "L07-0-07", "topic": "Approximate silicon junction drop", "objective": "3.7.2", "note": "The ordinary silicon approximation is about 0.7 V forward at a representative current. Real voltage changes with current, temperature and device."},
-    {"number": 46, "module": "M12", "page": "L08-0-05", "topic": "NPN bias conditions and operating point", "objective": "3.5.2", "note": "A forward-biased base-emitter junction alone does not determine an NPN’s operating region. Check the collector junction and load."},
+    {"number": 46, "module": "M12", "page": "L08-0-05", "topic": "NPN bias conditions and operating point", "objective": "3.5.2", "note": "The keyed pin voltages give the expected polarity order for an NPN, but they imply V_BE = 2 V. That is too large for the usual forward-active silicon model. Calculate the junction differences, then check the collector junction and load."},
     {"number": 47, "module": "M22", "page": "L19-0-03", "topic": "AWG and conductor size", "objective": "7.4"},
     {"number": 48, "module": "M04", "page": "L05-0-01", "topic": "Power from a reduced DC network", "objective": "4.17"},
     {"number": 49, "module": "M04", "page": "L05-0-01", "topic": "Power in one resistor branch", "objective": "4.17"},
@@ -328,7 +328,7 @@
     {"number": 58, "module": "M11", "page": "L08-0-02", "topic": "Legacy UJT versus a thyristor", "objective": "3.6", "note": "A legacy unijunction transistor can generate trigger pulses. A thyristor instead uses regenerative conduction and latches under the stated current conditions."},
     {"number": 59, "module": "M12", "page": "L08-0-04", "topic": "Common-base current gain", "objective": "3.5.3"},
     {"number": 60, "module": "M11", "page": "L08-0-02", "topic": "Thyristor layer and junction count", "objective": "3.6.1"},
-    {"number": 61, "module": "M08", "page": "L06-0-03", "topic": "Series RL impedance from resistance and reactance", "objective": "2.11", "note": "Use √(R² + X_L²) for series RL impedance magnitude. A rounded textbook reactance can slightly change the result."},
+    {"number": 61, "module": "M08", "page": "L06-0-03", "topic": "Series RL impedance from resistance and reactance", "objective": "2.11", "note": "Use √(R² + X_L²) for series RL impedance magnitude. Full-precision arithmetic gives about 980.39 Ω. The source uses a rounded reactance and its nearest listed value is 979.93 Ω."},
     {"number": 62, "module": "M08", "page": "L04-0-02", "topic": "Voltage across a parallel LC branch", "objective": "4.4", "note": "Combine the parallel L and C at the same node voltage before adding the series portion. A series LC explanation does not fit the diagram."},
     {"number": 63, "module": "M08", "page": "L06-0-02", "topic": "Source-current magnitude in a parallel RLC network", "objective": "4.4", "note": "Use a common voltage reference. Add resistor current on the real axis and subtract the opposing inductor and capacitor currents on the imaginary axis before taking the magnitude."},
     {"number": 64, "module": "M14", "page": "L10-1-02", "topic": "Decibels for a power ratio", "objective": "9.6", "note": "Use 10 log₁₀ of a power ratio. Use a voltage ratio with 20 log₁₀ when the impedances are equal or the voltage-level definition calls for it."},
@@ -344,7 +344,7 @@
     {"number": 74, "module": "M16", "page": "L11-0-00", "topic": "Hexadecimal radix", "objective": "9.4"},
     {"number": 75, "module": "M16", "page": "L11-0-07", "topic": "Decimal-to-hexadecimal conversion", "objective": "9.4"},
     {"number": 76, "module": "M16", "page": "L11-0-07", "topic": "Converting each operand to decimal before adding", "objective": "9.4", "note": "Add right to left and carry when a binary column sums to 2 or 3. Converting both operands to decimal is an independent check."},
-    {"number": 77, "module": "M17", "page": "L11-0-03", "topic": "Inferring gate behavior from circuit logic", "objective": "13.1"},
+    {"number": 77, "module": "M17", "page": "L11-0-01", "topic": "Inferring gate behavior from circuit logic", "objective": "13.1"},
     {"number": 78, "module": "M17", "page": "L11-0-03", "topic": "Deriving a truth table from a gate network", "objective": "13.2"},
     {"number": 79, "module": "M20", "page": "L15-0-05", "topic": "EAROM and modern nonvolatile-memory terminology", "objective": "14.4", "note": "EAROM is historical terminology for electrically alterable nonvolatile storage. Verify the data sheet for the properties of the particular memory."},
     {"number": 80, "module": "M20", "page": "L14-0-06", "topic": "CPU control, arithmetic and interfaces", "objective": "14.3"},
@@ -419,7 +419,7 @@
   const chapters = {
     1: {"title": "The ETA certification program", "printed": [1, 6], "quiz": [6, 6], "sections": [{"printed": [1, 6], "topic": "ETA certification levels, ethics and certification administration", "objectives": ["20.4", "20.6"]}]},
     2: {"title": "Safety precautions", "printed": [7, 15], "quiz": [15, 15], "sections": [{"printed": [7, 10], "topic": "Shock, isolation, grounding and high-voltage hazards", "objectives": ["1.1", "1.3", "1.7", "10.1"]}, {"printed": [11, 15], "topic": "Fires, emergency response and field safety", "objectives": ["1.6", "1.12", "1.13", "1.14"]}]},
-    3: {"title": "Basic mathematics for electronics", "printed": [16, 24], "quiz": [23, 24], "sections": [{"printed": [16, 19], "topic": "Scientific units, power, source resistance and basic wave relationships", "objectives": ["9.8", "9.9", "9.1", "2.12.1"]}, {"printed": [20, 24], "topic": "Capacitor charge, time constant, inductance, impedance and resonance", "objectives": ["3.2.2", "9.2", "2.11", "4.8"]}]},
+    3: {"title": "Basic mathematics for electronics", "printed": [16, 24], "quiz": [23, 24], "quizLabel": "Worked problems and reference tables", "sections": [{"printed": [16, 19], "topic": "Scientific units, power, source resistance and basic wave relationships", "objectives": ["9.8", "9.9", "9.1", "2.12.1"]}, {"printed": [20, 24], "topic": "Capacitor charge, time constant, inductance, impedance and resonance", "objectives": ["3.2.2", "9.2", "2.11", "4.8"]}]},
     4: {"title": "DC circuits", "printed": [25, 35], "quiz": [34, 34], "sections": [{"printed": [25, 27], "topic": "Electrical matter, circuit quantities, Ohm’s law and power", "objectives": ["2.1", "2.6", "9.1"]}, {"printed": [28, 35], "topic": "Series and parallel networks, load power, measurements and unit review", "objectives": ["4.1", "4.10", "4.17", "8.6"]}]},
     5: {"title": "Capacitance, inductance, transformers and filters", "printed": [36, 44], "quiz": [44, 44], "sections": [{"printed": [36, 39], "topic": "Resistance, markings and mixed networks", "objectives": ["3.1.2", "4.17"]}, {"printed": [39, 41], "topic": "Capacitance, construction, coil cores and combinations", "objectives": ["2.8", "3.2.1", "2.9", "3.3.1"]}, {"printed": [41, 44], "topic": "Transformer ratios and filter behavior", "objectives": ["3.4.1", "4.13", "4.8"]}]},
     6: {"title": "AC circuit operations", "printed": [45, 52], "quiz": [52, 52], "sections": [{"printed": [45, 47], "topic": "AC quantities, reactance and phase", "objectives": ["2.12.1", "2.10", "4.9"]}, {"printed": [48, 52], "topic": "Impedance in combination circuits, vectors and power factor", "objectives": ["2.11", "4.3", "4.4", "4.7"]}]},
@@ -448,7 +448,6 @@
     ["RF and telecommunications", [131, 131], [13, 14, 15]],
     ["Digital circuits and microprocessors", [157, 158], [16, 17]],
     ["Diagnostics, instruments and workmanship", [181, 181], [18, 19, 20]],
-    ["Shop management and writing", [193, 193], [21, 22]],
   ];
   const appendix = [
     {"form": 1, "printed": [194, 194], "questions": [1, 12], "topics": [{"topic": "Wavelength and decibel ratios", "objectives": ["9.3", "9.6"]}, {"topic": "Number conversion and binary addition", "objectives": ["9.4"]}, {"topic": "Resistor markings, thermistors, capacitor networks and wire size", "objectives": ["3.1.2", "3.1.3", "2.8", "7.4"]}, {"topic": "Full-wave ripple, sensing, autotransformers and dual traces", "objectives": ["10.10", "2.12", "8.15", "8.12"]}]},
@@ -461,11 +460,11 @@
     {"form": 1, "printed": [201, 201], "questions": [95, 100], "topics": [{"topic": "Baseband signal level and spectrum display", "objectives": ["16.9", "8.13"]}, {"topic": "Nonvolatile storage, solder/workmanship evidence and phase", "objectives": ["14.4", "5.7", "5.8", "4.9"]}]},
     {"form": 2, "printed": [202, 202], "questions": [1, 12], "topics": [{"topic": "Legacy disk, memory, display and PC components", "objectives": ["14.1", "14.4", "16.1"]}, {"topic": "Scope displays, receiver IF and cable attenuation", "objectives": ["8.12", "18.6", "7.10"]}, {"topic": "Audio fault isolation, radio gain, charging and LED use", "objectives": ["16.8", "18.6", "10.3.1", "17.2.1"]}]},
     {"form": 2, "printed": [203, 203], "questions": [13, 25], "topics": [{"topic": "Scope terminology, inverting op-amp, circuit types and signal definitions", "objectives": ["8.12.1", "11.6.1", "4.13", "16.4"]}, {"topic": "Stored-energy precautions and schematics", "objectives": ["10.1", "6.3"]}, {"topic": "Resistive equivalents and audio signals", "objectives": ["4.17", "16.9"]}]},
-    {"form": 2, "printed": [204, 204], "questions": [26, 37], "topics": [{"topic": "DC generation, safe fault isolation and capacitor behavior", "objectives": ["2.5", "13.9", "2.8", "10.10"]}, {"topic": "Fiber, meter choice and block/logic interpretation", "objectives": ["17.7", "8.1", "6.2", "13.1"]}, {"topic": "PC memory and LED bias", "objectives": ["14.4", "17.2.1"]}]},
-    {"form": 2, "printed": [205, 205], "questions": [38, 49], "topics": [{"topic": "Zener rating, rectification and switch-mode conversion", "objectives": ["3.7.3", "10.10", "10.11"]}, {"topic": "Measurement and numeric conversion, capacitor combinations, Ohm’s law and sources", "objectives": ["8.12", "9.4", "2.8", "9.1", "2.12"]}]},
+    {"form": 2, "printed": [204, 204], "questions": [26, 37], "topics": [{"topic": "DC generation, safe fault isolation and a diode-capacitor doubler", "objectives": ["2.5", "13.9", "2.8", "10.10"]}, {"topic": "Fiber, meter choice and block/logic interpretation", "objectives": ["17.7", "8.1", "6.2", "13.1"]}, {"topic": "PC memory and LED bias", "objectives": ["14.4", "17.2.1"]}]},
+    {"form": 2, "printed": [205, 205], "questions": [38, 49], "topics": [{"topic": "Zener rating, rectification and switch-mode conversion", "objectives": ["3.7.3", "10.10", "10.11"]}, {"topic": "Analog speed control, PC interfaces, capacitor combinations and Ohm’s law", "objectives": ["11.6", "14.9", "2.8", "9.1", "2.12"]}]},
     {"form": 2, "printed": [206, 206], "questions": [50, 61], "topics": [{"topic": "Analog scales, scope axes, inductive and capacitive reactance", "objectives": ["8.1", "8.12.1", "2.10", "9.2"]}, {"topic": "Cells, regulation, magnetic force and antenna references", "objectives": ["10.3", "10.5", "2.5", "18.2"]}, {"topic": "Components, instruments and differential gain", "objectives": ["3.7", "8.5", "11.6.1"]}]},
-    {"form": 2, "printed": [207, 207], "questions": [62, 74], "topics": [{"topic": "Generator excitation and basic capacitance or electrical quantities", "objectives": ["2.5", "3.2.2", "2.6"]}, {"topic": "Transformer ratio, semiconductor behavior, tuned circuits and inductor sums", "objectives": ["3.4.1", "3.5", "4.8", "2.9"]}]},
-    {"form": 2, "printed": [208, 208], "questions": [75, 87], "topics": [{"topic": "Photo devices, blocks, capacitors, inductors and resistor markings", "objectives": ["17.3", "6.2", "2.8", "2.9", "3.1.2"]}, {"topic": "Feedline selection, logic tracing and encoding", "objectives": ["18.2.1", "13.8", "9.4"]}, {"topic": "Varying capacitance, meter multipliers, resonance and MOSFET behavior", "objectives": ["3.2.1", "8.2", "4.8", "3.5.1"]}]},
+    {"form": 2, "printed": [207, 207], "questions": [62, 73], "topics": [{"topic": "Generator excitation, armature paths and electrical quantities", "objectives": ["2.5", "2.6", "2.11"]}, {"topic": "Transformer ratio, semiconductor behavior, tuned circuits and inductor sums", "objectives": ["3.4.1", "3.5", "4.8", "2.9"]}]},
+    {"form": 2, "printed": [208, 208], "questions": [74, 87], "topics": [{"topic": "Photo devices, blocks, capacitors, inductors and resistor markings", "objectives": ["17.3", "6.2", "2.8", "2.9", "3.1.2"]}, {"topic": "Feedline selection, logic tracing and encoding", "objectives": ["18.2.1", "13.8", "9.4"]}, {"topic": "Varying capacitance, meter multipliers, resonance and MOSFET behavior", "objectives": ["3.2.1", "8.2", "4.8", "3.5.1"]}]},
     {"form": 2, "printed": [209, 209], "questions": [88, 100], "topics": [{"topic": "Transformer effects, PLLs, RF and optical displays", "objectives": ["3.4", "4.12", "18.6", "17.1.1"]}, {"topic": "Solder tools, ferrite, binary addition, drift and diode behavior", "objectives": ["5.11", "3.3", "9.4", "11.4", "3.7.1"]}, {"topic": "Line-of-sight propagation", "objectives": ["18.1", "18.7"]}]},
   ];
   const lessonNotes = {
@@ -501,5 +500,1303 @@
       ["Service-panel precautions", "The approved panel and circuit determine the permissible breaker or fuse replacement. Leave internal panel work to qualified personnel who can isolate the applicable supply and verify the condition of the parts they will contact. Turning off a branch breaker leaves other parts of the panel supplied. Describe the protection device, circuit rating and observed fault when escalating a service-panel problem."],
     ],
   };
-  root.AlfredCetaSourceContent = Object.freeze({ tasks, ast, assignments, chapters, unitReviews, appendix, lessonNotes });
+  const lessonHeadings = {
+    "M27:L20-0-02": [
+      "CETa 20.1: compare the purposes of two-way radio services",
+      "CETa 19.1 · Compare the purposes of two-way radio services"
+    ],
+    "M28:L28-0-07": [
+      "CETa 21.5: productivity and first-pass yield measure different things",
+      "CETa 20.5 · Productivity and first-pass yield measure different things"
+    ]
+  };
+  const lessonDetails = {
+    "M01:L12-0-09": [
+      {
+        "title": "How the CET program developed",
+        "printed": [
+          1,
+          5,
+          6
+        ],
+        "reading": [
+          "The Sixth Edition traces the broader Certified Electronics Technician program to 1965 and dates ETA’s certification-maintenance program to 1996. The book distinguishes the Associate foundation from experience-based specialty and higher levels. It also describes how a certification administrator arranges and protects the official exam. Some credentials have separate paths.",
+          "For the book’s historical questions, use its dates and terminology. For actual eligibility, renewal, continuing education or proctor arrangements, open ETA’s current certification and maintenance guidance. The old administrator directory, older exam sequence and example training-hour totals describe their publication period."
+        ],
+        "example": "Separate three questions in a study note. The origin of the CET program belongs to 1965 in the guide. ETA’s maintenance-program launch belongs to 1996. Whether a particular credential needs renewal or has an applicable experience requirement is a current ETA policy question.",
+        "prompt": "The guide mentions an old continuing-education schedule. Which source governs a renewal due this year?",
+        "answer": "Use current ETA guidance for that credential. Use Chapter 1 to answer what the older schedule was and to understand why maintenance exists.",
+        "references": [
+          [
+            "ETA electronics certifications",
+            "https://www.etai.org/electronics.html"
+          ]
+        ]
+      },
+      {
+        "title": "Read the historical certification pathways with their dates",
+        "printed": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "reading": [
+          "In the printing used here, the Associate examination is a foundation for many electronics specialties. The guide describes a journeyman path using experience or training and a specialty examination, a separate Senior path with a higher exam score, and a Master path built from multiple specialties. The chapter describes Computer Service Technician as one historical stand-alone credential. The current published ETA profiles are the place to verify active credentials and application requirements.",
+          "The book’s older maintenance example uses a four-year cycle, either retesting or documenting 40 training contact hours, and describes the move toward reporting updates during the cycle. The guide describes completing Associate before advancing to journeyman, with arrangements for taking the exams together. Use current rules for your own application or renewal."
+        ],
+        "example": "A learner mistakes the historical Senior example’s 85% score for the official CETa examination’s passing score. Read the two credential descriptions separately, then find current exam details directly in ETA’s listing.",
+        "prompt": "A book table lists fees, administrators and older specialty titles. Which items are stable enough to use as course history, and which must be verified now?",
+        "answer": "Use dated facts and role descriptions for history. Confirm today’s fees, administrators, exam routes and renewal requirements from ETA.",
+        "references": [
+          [
+            "ETA’s current certification maintenance information",
+            "https://www.etai.org/maintenance.html"
+          ]
+        ]
+      }
+    ],
+    "M01:L01-0-03": [
+      {
+        "title": "B+ rails, leakage readings and equipment limits",
+        "printed": [
+          7,
+          8,
+          15
+        ],
+        "reading": [
+          "In older vacuum-tube schematics, B+ designates the DC plate or anode supply. The name usually marks the supply’s function. Its voltage, reference node and ability to retain energy depend on the equipment. A present-day design may use the same label for a supply rail with a different voltage.",
+          "Leakage or touch current is evaluated using the product’s required test configuration, including the measurement network, accessible point, supply conditions and product class. The older guide’s 500 µA example is a textbook equipment case. An applicable product standard and approved service procedure supply the actual acceptance limit."
+        ],
+        "example": "On a shaded vintage schematic, the manual identifies a B+ rail with a filter capacitor and calls out a separate chassis leakage test. The paper inspection identifies a stored-energy hazard on B+ and a separate, equipment-specific touch-current test. Read the equipment legend and procedure for each.",
+        "prompt": "A repaired device has a B+ label but its service manual is unavailable. Can its supply voltage or allowable leakage be inferred from Chapter 2’s examples?",
+        "answer": "Both need the actual model, applicable test conditions and documentation. Treat the unknown source and stored energy as hazards and route it to qualified service."
+      }
+    ],
+    "M01:L01-0-07": [
+      {
+        "title": "ANSI A14 and OSHA ladder decisions",
+        "printed": [
+          11,
+          15
+        ],
+        "reading": [
+          "ANSI A14 is a family of ladder consensus standards. OSHA’s construction appendix points to examples for wood, metal, fixed and reinforced-plastic ladders. Inspect the actual ladder, read its duty label and follow the applicable workplace rule. The intended load includes the user, tools and materials.",
+          "Use 29 CFR 1910.23 for general-industry ladder use and 1926.1053 for construction ladders. The general-industry fall-protection rule 1910.28 excludes portable ladders from that section. A fixed ladder, an unprotected platform edge, and a portable extension ladder are different work conditions. For common unprotected sides and edges, the general-industry example starts at 4 ft under 1910.28(b)(1), while the construction example starts at 6 ft under 1926.501(b)(1). Different activities and site rules can require different protection. Construction ladder rules address stable footing, extension at upper landings, ladder angle and nonconductive side rails where contact with exposed energized equipment is possible. Isolate the electrical hazard and follow site procedures."
+        ],
+        "example": "A portable extension ladder serves an upper landing on a construction job. Check the duty label and defects, secure the setup and confirm the construction rule for top access. That rule calls for side rails generally at least 3 ft above the landing, or the specified secured and graspable alternative when extension cannot be achieved. If the site involves exposed electric power, the crew must address that hazard before use.",
+        "prompt": "A colleague equates a portable stepladder in a shop with an unprotected elevated platform. Which rule distinction changes your decision?",
+        "answer": "Check §1910.23 for portable ladder placement, load and use. Evaluate the platform separately under the relevant fall-protection rule and site conditions. Replace a damaged ladder and choose equipment rated for the actual task.",
+        "references": [
+          [
+            "OSHA general-industry ladders",
+            "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.23"
+          ],
+          [
+            "OSHA construction ladders",
+            "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1053"
+          ],
+          [
+            "ANSI A14 examples in OSHA Appendix A",
+            "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926SubpartXAppA"
+          ],
+          [
+            "OSHA duty to have fall protection",
+            "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.28"
+          ],
+          [
+            "OSHA construction fall protection",
+            "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.501"
+          ]
+        ]
+      }
+    ],
+    "M01:L12-0-00": [
+      {
+        "title": "Respond to a suspected optical or fiber injury",
+        "printed": [
+          11,
+          15
+        ],
+        "reading": [
+          "Separate possible laser exposure from a mechanical fiber fragment. Invisible optical power can reach an eye without a warning flash or immediate discomfort. A fragment can penetrate an eye or skin. Stop the work, warn others, secure the equipment using the authorized procedure and contact the site emergency lead or laser safety officer.",
+          "Suspected laser eye exposure or a possible embedded fragment needs prompt professional assessment. Follow the workplace emergency plan. Avoid rubbing the eye or trying to remove an embedded fragment. Give the responders the exposure time, equipment identity, known wavelength or class, and location of the possible contact. Authorized personnel secure the area and collect fragments using the approved sharps procedure."
+        ],
+        "example": "A technician briefly looked toward a disconnected port and reports a new visual spot. The tool’s wavelength is invisible. Treat the event as a possible eye exposure, make the area safe, notify the site lead and get urgent medical evaluation. A later power reading cannot undo or diagnose the exposure.",
+        "prompt": "A coworker reports a sharp sensation in the eye while stripping fiber, even though the transmitter was confirmed off. Which branch of the response applies?",
+        "answer": "Treat the reported contact as a possible mechanical eye injury. Stop work, avoid rubbing or removing a fragment, seek prompt professional assessment and secure scrap under the approved procedure.",
+        "references": [
+          [
+            "University of Florida laser emergency procedure",
+            "https://www.ehs.ufl.edu/wp-content/uploads/2021/06/Laser-Emergency.pdf"
+          ],
+          [
+            "MedlinePlus eye emergencies",
+            "https://medlineplus.gov/ency/article/000054.htm"
+          ]
+        ]
+      }
+    ],
+    "M01:L01-0-05": [
+      {
+        "title": "Surge limiting and the construction of time-delay fuses",
+        "printed": [
+          62,
+          69,
+          197,
+          208
+        ],
+        "reading": [
+          "A metal-oxide varistor or MOV presents high resistance at normal voltage and conducts much more strongly during a sufficiently large overvoltage. In a properly designed surge protective device it diverts a brief current pulse and limits the transient voltage. Thermal or overcurrent protection may disconnect a degraded device. A series fuse opens for enough current over time and a breaker interrupts a fault within its rating.",
+          "Fuse elements can implement delay in different ways. One traditional small time-delay construction places a fusible wire around an insulating core. Some dual-element fuses separate a fast short-circuit element from a thermal time-delay assembly. Use the specified listing, interrupting rating and time–current curve to identify a replacement."
+        ],
+        "example": "A surge strip uses a varistor across the supply and a protective device in series. Draw the varistor as normally high resistance. A short transient can make it conduct across the supply. A sustained overload in the series path calls for the separate protective device.",
+        "prompt": "Two fuses both say 500 mA. One is time-delay and one is fast acting. Why might they behave differently at start-up?",
+        "answer": "The time–current curves differ. An approved time-delay fuse can tolerate a specified short inrush where the fast fuse can open. Match the full equipment specification.",
+        "references": [
+          [
+            "Littelfuse Fuseology selection guide",
+            "https://www.littelfuse.com/assetdocs/fuseology-selection-guide?assetguid=fa4aa360-f6c4-4eec-88a6-3d7ec3fe57d5"
+          ]
+        ]
+      }
+    ],
+    "M05:L13-0-03": [
+      {
+        "title": "Read the service manual’s schematic legend",
+        "printed": [
+          9,
+          15
+        ],
+        "reading": [
+          "A schematic symbol identifies a function. A line weight, shaded shape, border or special marking can convey extra information defined by that particular manual. Some older service drawings use shading to identify safety-critical parts for which exact replacements are specified. A different drawing can use shading for readability or a functional area."
+        ],
+        "example": "A manual legend marks several input capacitors as requiring authorized, exact replacements. A same-value general-purpose part has the wrong safety rating. Match the manual and associated approval, then verify the installed part’s identification through the prescribed release process.",
+        "prompt": "One drawing shades all of its power-supply blocks and another shades two individual parts. Which marking establishes a replacement requirement?",
+        "answer": "Use each drawing’s legend and parts list. The visual styling alone cannot establish a voltage, part rating or authorized substitution."
+      }
+    ],
+    "M02:L01-0-08": [
+      {
+        "title": "The pump analogy for voltage and current",
+        "printed": [
+          25,
+          205
+        ],
+        "reading": [
+          "A pump can establish a pressure difference that drives water around a closed path. A battery establishes a potential difference that can drive charge through a closed circuit. Fluid flow corresponds loosely to current, and a restriction corresponds loosely to resistance. Pressure difference and flow are different quantities, just as voltage and current are."
+        ],
+        "example": "An ideal 9 V source and a 3 kΩ resistor give 3 mA. Doubling the resistance at the same source voltage reduces current to 1.5 mA. This is like adding a restriction while holding pressure difference constant. The analogy ends where the hydraulic description cannot represent charge, reactive components or signal propagation.",
+        "prompt": "An open switch stops current in a circuit with an ideal battery. What happens to the battery’s terminal voltage in the simple model?",
+        "answer": "The branch current becomes zero. The battery can still maintain its terminal potential difference, just as a pump system can maintain pressure with a closed valve."
+      }
+    ],
+    "M08:L06-0-01": [
+      {
+        "title": "Conductance, admittance and susceptance",
+        "printed": [
+          23,
+          24,
+          45
+        ],
+        "reading": [
+          "Conductance G is the reciprocal of resistance R for a pure resistor. Admittance Y is the reciprocal of complex impedance Z. Write Y = G + jB, where G is real conductance and B is susceptance. They are all expressed in siemens. A capacitor has positive susceptance and an inductor has negative susceptance with the usual e^(jωt) convention.",
+          "Common symbols in this unit are θ for phase angle, ω for angular frequency, π for the circle constant, Ω for ohms, μ for micro, and τ for time constant. Lowercase φ often marks a phase angle, whereas uppercase Φ commonly represents magnetic flux. Read the definition and unit before using a symbol."
+        ],
+        "example": "A 100 Ω resistor in parallel with a capacitor whose reactance magnitude is 50 Ω has Y = 0.010 + j0.020 S. At 10 V RMS applied, the branch currents are 0.10 A in phase and 0.20 A leading. Their combined magnitude is √(0.10² + 0.20²) ≈ 0.224 A. Dividing 10 V by that current gives about 44.7 Ω in magnitude.",
+        "prompt": "A resistor branch contributes 5 mS and an ideal inductive branch contributes −j12 mS. Find the total admittance and its magnitude.",
+        "answer": "Y = 5 − j12 mS. Its magnitude is 13 mS. Net susceptance is inductive and the total current lags the applied sinusoidal voltage."
+      }
+    ],
+    "M04:L02-0-15": [
+      {
+        "title": "Maximum power transfer from a real source",
+        "printed": [
+          31,
+          34
+        ],
+        "reading": [
+          "Represent a linear DC source by a Thévenin voltage Vth in series with resistance Rth. The load current is Vth/(Rth + RL). Load power is Vth²RL/(Rth + RL)², so the maximum for a positive, adjustable resistance occurs when RL = Rth. A short has zero load voltage and an open has zero load current.",
+          "At this maximum, the load and source resistance each dissipate half the power drawn from the ideal voltage source. Power distribution usually prioritizes small internal losses and stable voltage. For an idealized fixed-frequency AC source with positive real resistance and an adjustable complex load, maximum average power occurs when the load impedance is the complex conjugate of the source impedance."
+        ],
+        "figure": {
+          "file": "alfred-ceta-maximum-load-power.png",
+          "alt": "Power-versus-resistance curve for a 12 volt source and 4 ohms of internal resistance, with the peak at 4 ohms and 9 watts.",
+          "caption": "At the peak the load resistance equals the source resistance. The load receives less power on either side of that peak."
+        },
+        "example": "For Vth = 12 V and Rth = 4 Ω, a 2 Ω load receives 8 W, a 4 Ω load receives 9 W, and an 8 Ω load receives 8 W. For Zth = 50 + j20 Ω at one frequency, use a load of 50 − j20 Ω for the conjugate-match model. The reactances cancel and the 50 Ω real parts match.",
+        "prompt": "A source has Vth = 10 V and Rth = 5 Ω. Find the maximizing load and its power.",
+        "answer": "Use 5 Ω. The series total is 10 Ω, so the current is 1 A and the load receives 1² × 5 = 5 W. The source resistor also dissipates 5 W.",
+        "references": [
+          [
+            "LibreTexts source and load power curves",
+            "https://eng.libretexts.org/Courses/Canada_College/Circuits_and_Devices/04%3A_Analysis_Theorems_and_Techniques/4.06%3A_Maximum_Power_Transfer_Theorem"
+          ]
+        ]
+      }
+    ],
+    "M03:L02-0-03": [
+      {
+        "title": "Decode surface-mount resistor body codes",
+        "printed": [
+          36,
+          39
+        ],
+        "reading": [
+          "Many surface-mount resistors use a digits-and-multiplier code. On a common three-digit marking, the first two digits are significant and the last digit is a power of ten. A common four-digit marking uses three significant digits. An R can mark the decimal point, and a separate EIA-96 system uses a two-digit lookup and a multiplier letter."
+        ],
+        "example": "472 means 47 × 10² Ω = 4.7 kΩ. The four-digit code 1001 means 100 × 10¹ Ω = 1.00 kΩ, and 4R7 means 4.7 Ω in a common decimal-mark style. Very small bodies may be unmarked. Identify packages using the board list, the manufacturer’s scheme and an approved disconnected check if needed.",
+        "prompt": "Using the ordinary digits-and-multiplier scheme, decode 221 and 2202. What does this marking alone tell you about power rating?",
+        "answer": "221 is 22 × 10¹ Ω = 220 Ω. 2202 is 220 × 10² Ω = 22 kΩ. These codes give resistance under the stated scheme. The power rating comes from the part specification and operating conditions."
+      }
+    ],
+    "M07:L07-0-04": [
+      {
+        "title": "Decode older ceramic capacitor markings",
+        "printed": [
+          39,
+          61,
+          195
+        ],
+        "reading": [
+          "Older small ceramic discs may print a capacitance directly in pF and add a tolerance letter. In that convention the guide’s 47 and 47K examples denote 47 pF, with K indicating ±10%. On a common multiplier code the first two digits are significant and the third gives the number of zeros in pF. K in that notation still indicates tolerance."
+        ],
+        "example": "Compare 47K and 473K under the stated disc conventions. The first is nominally 47 pF and the second is 47,000 pF or 47 nF. A 47 pF ±10% part has a 42.3–51.7 pF nominal tolerance band at its specified conditions. Body color and size alone do not establish dielectric, rating, or code family.",
+        "prompt": "An identified disc family uses the three-digit pF code plus tolerance. Interpret 102J, where the part sheet defines J as ±5%.",
+        "answer": "10 × 10² pF = 1,000 pF = 1 nF with ±5% tolerance. Use the part sheet for voltage, dielectric and application limits."
+      }
+    ],
+    "M22:L19-0-03": [
+      {
+        "title": "AWG dimensions and cable identification",
+        "printed": [
+          109,
+          131
+        ],
+        "reading": [
+          "Nominal #18 solid bare AWG conductor is about 0.0403 in or 1.024 mm in diameter. Nominal #24 is about 0.0201 in or 0.511 mm. Their solid conductor areas are approximately 0.823 mm² and 0.205 mm². Insulation and strand arrangement change what a caliper measures on a finished wire.",
+          "The AWG rule is d = 0.005 in × 92^((36 − n)/39), where n is the gauge number. ANSI/TIA-568 descriptions of unshielded twisted pair address communications cable and termination performance. A category or UTP label alone cannot set the conductor’s ampacity."
+        ],
+        "example": "The diameter ratio for #18 and #24 is about 2. The area ratio is about 2² = 4. With the same copper, length and temperature, the #24 conductor therefore has about four times the DC resistance.",
+        "prompt": "The outside of an insulated lead measures about 1.0 mm. Is it necessarily #18 AWG?",
+        "answer": "No. #18’s approximately 1.024 mm refers to the bare solid conductor. Check the conductor specification, and consult its applicable installation or cable rating separately.",
+        "references": [
+          [
+            "NIST copper wire tables",
+            "https://nvlpubs.nist.gov/nistpubs/Legacy/hb/nbshandbook100.pdf"
+          ]
+        ]
+      }
+    ],
+    "M22:L19-0-00": [
+      {
+        "title": "NEC cable articles and building ratings",
+        "printed": [
+          12,
+          15
+        ],
+        "reading": [
+          "The guide’s reference to Article 770 concerns optical fiber cable and raceways. Electrical communications systems are covered by the adopted edition’s Chapter 8. For example, in the 2023 NEC general communications requirements and communications circuits are separated into Articles 800 and 805. Locate the work in the edition adopted where it is installed.",
+          "A marking for flame spread or smoke performance is tied to a cable type and installed location, such as an environmental-air space or riser. Solid or stranded construction, AWG, bandwidth category, and building-location listing serve different purposes."
+        ],
+        "example": "A patch cable has an electrical performance category that meets the link target. To run permanent cable through a plenum, separately verify the cable’s printed environmental listing, route, support and the adopted article. The same decision applies to an optical route under its own cable family.",
+        "prompt": "Two cables both say Category 6. Which fact tells you whether each is permitted in a particular air-handling space?",
+        "answer": "Use each cable’s actual listing, the space classification and the adopted code or authority having jurisdiction. Category 6 describes the channel’s transmission characteristics.",
+        "references": [
+          [
+            "NFPA 70 National Electrical Code",
+            "https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70"
+          ]
+        ]
+      }
+    ],
+    "M08:L06-0-02": [
+      {
+        "title": "Read the RC topology before predicting its response",
+        "printed": [
+          43,
+          69
+        ],
+        "reading": [
+          "An RC circuit has a frequency-dependent divider. If R is in series and C shunts the output, the capacitor impedance falls as frequency rises, reducing high-frequency output. If C is in series and R shunts the output, the capacitor blocks steady DC and increasingly couples higher frequencies. Both contain R and C, so identify the output and return nodes first."
+        ],
+        "example": "For R = 1 kΩ and C = 100 nF, f_c ≈ 1/(2πRC) = 1.59 kHz under light loading. At frequencies well below it, the voltage across C in the low-pass version follows the input. Voltage across R in the high-pass version is small.",
+        "prompt": "The input uses a series capacitor, then a 10 kΩ resistor from output to common. Which end of the band is passed?",
+        "answer": "The voltage is measured across R, so this is a high-pass connection. Well below cutoff capacitor impedance is large and the output is strongly attenuated."
+      }
+    ],
+    "M09:L07-0-01": [
+      {
+        "title": "Capacitor-start motors and auxiliary windings",
+        "printed": [
+          55,
+          56,
+          57,
+          58
+        ],
+        "reading": [
+          "A single main stator winding on single-phase AC produces a pulsating field. A second winding is displaced around the stator. A series start capacitor shifts its current relative to the main winding current. Together the two winding fields generate starting torque in a preferred direction.",
+          "In a capacitor-start induction motor, a speed-operated switch, relay or electronic circuit can disconnect the start branch once the rotor has accelerated. A permanent-split-capacitor design retains a rated run capacitor and auxiliary winding. In a capacitor-start/capacitor-run design, a start capacitor is removed while a run capacitor remains. Use the manufacturer’s diagram."
+        ],
+        "figure": {
+          "file": "alfred-ceta-capacitor-start-motor.png",
+          "alt": "Two parallel branches across a single-phase supply: main winding, and a switch and start capacitor in series with the auxiliary winding.",
+          "caption": "The capacitor is in series with the auxiliary winding. The complete start branch is in parallel with the main winding."
+        },
+        "example": "In a paper fault trace, the motor hums without accelerating but runs if an approved service test establishes rotation. A missing or weak starting field is consistent with an open start branch, bad capacitor or failed control. A blocked shaft or other fault can look similar. Qualified diagnosis starts with the equipment isolated, including assessment of stored energy.",
+        "prompt": "What is the functional difference between a start switch stuck open and one stuck closed in a capacitor-start design?",
+        "answer": "Open can remove starting torque. Closed can leave a start-rated branch powered after acceleration, risking overheating or capacitor damage. Treat both as faults to investigate using the equipment’s approved procedure.",
+        "references": [
+          [
+            "DOE comparison of single-phase motor circuits",
+            "https://www.energy.gov/sites/default/files/2013/08/f2/DOE%20Navigant%20Master%20Presentation.pdf#page=23"
+          ]
+        ]
+      },
+      {
+        "title": "Universal motors, cage rotors and damper windings",
+        "printed": [
+          55,
+          56,
+          57,
+          58,
+          196
+        ],
+        "reading": [
+          "A universal motor is a series-wound commutator motor designed for AC or DC. In the AC case armature and field current reverse together, preserving the torque direction. Historically, its high starting torque and speed made it common in corded drills, mixers and appliances. Separate designs can produce similar torque with electronically commutated motors.",
+          "An induction motor’s squirrel-cage rotor has conducting bars shorted by end rings. The stator’s rotating field induces cage current while the rotor slips below synchronous speed in normal motoring. Some synchronous motors add a shorted damper cage for induction starting and damping. Once synchronized, the synchronous rotor runs at the field speed and its main field arrangement maintains torque."
+        ],
+        "example": "At 60 Hz a four-pole stator field rotates at 1,800 rpm. A cage induction rotor running at 1,746 rpm has 3% slip. A synchronous rotor that has locked to the same field runs at 1,800 rpm. A commutator universal motor is identified by its series circuit and construction, and its speed is not determined by the same slip formula.",
+        "prompt": "Which physical feature allows induction starting in the older synchronous-motor example?",
+        "answer": "The shorted damper bars and end rings support induced currents and torque before the rotor synchronizes."
+      },
+      {
+        "title": "Three-phase connections and DC armature paths",
+        "printed": [
+          53,
+          54,
+          58,
+          207
+        ],
+        "reading": [
+          "In a balanced wye connection, each phase connects between a line and a shared star point. Line-to-line voltage is √3 times phase voltage, and line current equals phase current. In a balanced delta, the three phases join end to end in a loop. Line voltage equals the phase voltage, and the line current magnitude is √3 times the individual phase current.",
+          "A DC generator’s series, shunt or compound field connections control excitation. The armature’s number of parallel paths is a separate construction decision. If equal-voltage paths are correctly arranged in parallel, total current capability can increase at substantially the path voltage. Turns per path, polarity, current sharing and commutation affect what combinations are practical."
+        ],
+        "figure": {
+          "file": "alfred-ceta-wye-and-delta.png",
+          "alt": "Wye winding connections meet at one star point; delta winding connections make a closed triangle with line terminals at the corners.",
+          "caption": "Trace each phase winding to see whether its ends connect line-to-neutral or line-to-line."
+        },
+        "example": "Three 120 V phase windings give about 208 V line-to-line in a balanced wye. The same rated phase voltage in a properly designed balanced delta gives 120 V line-to-line. Separately, two identical paper-model 24 V armature paths each rated 2 A can share a 4 A total at about 24 V in a valid parallel design.",
+        "prompt": "What changes if those two matched 24 V winding paths are instead viewed as an ideal series-additive model?",
+        "answer": "Their voltage adds to 48 V while the same current passes through both, so the per-path 2 A limit still governs. Real generator connections are fixed by the machine design and documentation.",
+        "references": [
+          [
+            "LibreTexts three-phase generator figures",
+            "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/AC_Electrical_Circuit_Analysis%3A_A_Practical_Approach_%28Fiore%29/09%3A_Polyphase_Power/9.2%3A_Polyphase_Definition"
+          ]
+        ]
+      }
+    ],
+    "M09:L07-0-10": [
+      {
+        "title": "Fleming’s left-hand rule for motor force",
+        "printed": [
+          53,
+          56,
+          206
+        ],
+        "reading": [
+          "For a straight current-carrying conductor in a field, the force direction follows the vector product Iℓ × B. Fleming’s motor left-hand rule shows the same relationship: first finger along the magnetic field from north to south, second finger along conventional current, and thumb along force or motion. Field, current and force form perpendicular directions in the simple teaching arrangement."
+        ],
+        "example": "Take conventional current to the right on the page and magnetic field upward. The force points out of the page. Reversing only the current reverses force. Reversing both current and field restores the original force direction. For generator induction distinguish Faraday’s EMF magnitude from Lenz’s explanation of the induced effect’s direction.",
+        "prompt": "The conductor and field are parallel. What does the simple magnetic force model predict?",
+        "answer": "The force is zero because F = BIℓ sin θ and θ = 0°. There can still be other forces and magnetic effects elsewhere in a machine."
+      }
+    ],
+    "M11:L08-0-03": [
+      {
+        "title": "Vacuum tubes and solid-state devices",
+        "printed": [
+          64,
+          65,
+          69
+        ],
+        "reading": [
+          "A thermionic diode uses a heated cathode and a plate to guide electron flow. A triode’s control grid changes plate current, which a plate load can turn into an amplified voltage. Solid-state junction devices perform related switching and amplification functions using charge carriers in semiconductor material.",
+          "A heater consumes power, takes time to warm up, and can fail. Solid-state devices commonly reduced size and eliminated the heater in historical replacements. Reliability still depends on device ratings and thermal environment. The guide’s general longevity comparison is an equipment-era comparison, with exceptions in today’s special-purpose applications."
+        ],
+        "example": "An older audio stage needs a warm-up period before the plate circuit amplifies. A transistor amplifier of similar system function normally relies on a transistor bias circuit instead of a cathode heater.",
+        "prompt": "Why can a transistor perform the same signal role with a different pinout and different supply requirements?",
+        "answer": "The shared role is current control for amplification. The active-device physics and bias requirements differ, so the complete circuits and their ratings govern the design."
+      }
+    ],
+    "M12:L08-0-01": [
+      {
+        "title": "Why a bipolar transistor has a thin base",
+        "printed": [
+          72,
+          75,
+          78
+        ],
+        "reading": [
+          "In a typical BJT the emitter is more heavily doped than the base. A thin, relatively lightly doped base lets a large fraction of the carriers injected by the emitter cross to the collector with limited recombination. The collector structure is designed for its junction voltage and heat dissipation. The thin base is central to transistor action."
+        ],
+        "example": "If an illustrative NPN has emitter current 2.00 mA and collector current 1.98 mA, the base current is the 0.02 mA difference. The collector current is large because most injected carriers reach the collector in forward-active operation.",
+        "prompt": "A different transistor has emitter current 5.0 mA and base current 0.1 mA. Find collector current in the same current-sign convention.",
+        "answer": "I_C = I_E − I_B = 4.9 mA. Actual current gain depends on the device and bias conditions."
+      }
+    ],
+    "M12:L10-0-02": [
+      {
+        "title": "Packages, shunt capacitance and the guide’s equipment categories",
+        "printed": [
+          67,
+          69,
+          79,
+          83
+        ],
+        "reading": [
+          "DIP stands for dual in-line package. It commonly has two parallel rows of through-hole pins. A SOIC uses surface-mount leads. A BGA puts contacts under the package in a ball grid. Pin position, pitch, lead type and electrical function must be checked independently.",
+          "Pins, junctions, wiring and circuit nodes have parasitic capacitance to nearby conductors. At high frequency shunt capacitance lowers impedance to its return path and can reduce amplitude or slow edges. Layout and device technology determine the actual limit. Discrete transistors or passive parts remain useful in RF matching and high-frequency circuits.",
+          "The guide’s older product categories compare consequences of failure. Ordinary consumer use, business or industrial downtime, and critical safety service represent different stakes. A business fax or copier fits the book’s category 2 examples, while a life-support monitor has more consequential failure modes. Real acceptance classes come from the applicable contract and standard."
+        ],
+        "example": "A 1 kΩ node sees 50 pF of stray capacitance to return. In a first-order model that creates a pole near 3.18 MHz. A redesign that reduces the shunt capacitance to 10 pF moves the pole near 15.9 MHz at the same resistance.",
+        "prompt": "A drawing identifies a part as DIP-8. Which facts can you infer from the package name?",
+        "answer": "It has a dual in-line arrangement with eight positions. The package name alone supplies neither function nor pin assignments. Read the actual part documentation."
+      }
+    ],
+    "M11:L08-0-02": [
+      {
+        "title": "What an SCR bench check can establish",
+        "printed": [
+          75,
+          200
+        ],
+        "reading": [
+          "An SCR normally blocks forward current until a valid gate trigger permits conduction. The anode current must reach latching current after triggering and remain above holding current thereafter. Analog resistance ranges can source different currents and may put the positive test potential on a different lead than expected. Identify lead polarity from the meter documentation.",
+          "For a meaningful supervised check, isolate and de-energize the assembly, identify anode, cathode and gate from the device sheet, and choose an approved current-limited test that stays inside all terminal ratings. A meter that cannot supply enough gate or anode current may fail to show latching in a healthy SCR. A single in-circuit reading can include other paths."
+        ],
+        "example": "A paper SCR model needs 3 mA to latch and 2 mA to hold. The available meter supplies at most 1 mA under the relevant setting. Failure to stay on with that meter does not diagnose an open SCR. A controlled compliant setup would measure the current with stated conditions.",
+        "prompt": "A confirmed forward-biased SCR turns off when its anode current falls below the specified holding current. What should the learner conclude?",
+        "answer": "That transition is expected behavior. Diagnose the trigger path, ratings and actual current conditions before interpreting a resistance reading as a fault."
+      }
+    ],
+    "M12:L08-1-04": [
+      {
+        "title": "JFET meter polarity and near-symmetric channel behavior",
+        "printed": [
+          76,
+          200
+        ],
+        "reading": [
+          "The JFET gate forms a PN junction to the channel. Many traditional JFETs have approximately symmetric source-to-drain conduction at small voltage with V_GS near zero. A legacy analog-ohmmeter comparison in both directions tests that limited condition. Some devices are asymmetric or have different pin assignments, and the meter current and lead polarity vary by range.",
+          "For an isolated part, follow the equipment and device procedures. Check the actual source, drain and gate assignments and avoid forward-biasing or overstressing a gate during a channel measurement. Compare both directions under known gate conditions. Use a separate gate-junction check and a controlled bias check if the fault hypothesis calls for it."
+        ],
+        "example": "Two small-signal drain/source readings are similar in both directions after verifying an approximately symmetric device and a defined gate condition. They are consistent with a continuous channel. A shorted gate or missing pinch-off could still be present.",
+        "prompt": "One reading changes sharply when the floating gate is touched or a meter lead is reversed. Is that alone proof of a failed channel?",
+        "answer": "First establish the gate reference and verify meter polarity, test current and pinout. The change can be a bias effect or related to device structure. Use the specified comparison and verify without touching energized equipment."
+      }
+    ],
+    "M13:L09-0-05": [
+      {
+        "title": "A diode-capacitor voltage doubler",
+        "printed": [
+          86,
+          89,
+          204
+        ],
+        "reading": [
+          "In a half-wave voltage doubler, an input coupling capacitor charges during one half-cycle through a clamp diode. During the other half-cycle the AC input adds to that stored voltage. A second diode transfers charge to the output capacitor. Both capacitors have defined polarity and voltage ratings in a real design.",
+          "The ideal no-load result is close to twice the input peak minus two diode drops in the common simple topology. Load current and leakage lower the average output and create ripple. Stored charge can persist in an actual circuit. Use the paper or simulator example to study the current paths."
+        ],
+        "figure": {
+          "file": "alfred-ceta-half-wave-doubler.png",
+          "alt": "A series capacitor feeds the clamp node. One diode connects common to the node and a second connects the node to the output capacitor.",
+          "caption": "On opposite half-cycles, D1 establishes the clamp and D2 transfers charge to the output."
+        },
+        "example": "With a 6 V peak input and two 0.7 V diode drops, the light-load output is approximately 2 × 6 − 2 × 0.7 = 10.6 V. During the negative excursion D1 clamps the intermediate node near −0.7 V. During the positive excursion the intermediate node rises near 11.3 V, allowing D2 to charge the output near 10.6 V.",
+        "prompt": "With a 4 V peak source and the same approximated drops, what no-load value should a simulation approach?",
+        "answer": "2 × 4 − 1.4 = 6.6 V. Actual output depends on diode current, capacitor size and the load.",
+        "references": [
+          [
+            "Reference circuit and half-cycle waveforms",
+            "https://www.allaboutcircuits.com/textbook/semiconductors/chpt-3/voltage-multipliers/"
+          ]
+        ]
+      }
+    ],
+    "M13:L08-0-00": [
+      {
+        "title": "Compare CRC and CLC pi filters",
+        "printed": [
+          87,
+          88,
+          198
+        ],
+        "reading": [
+          "Both π filters start and end with shunt capacitors. The middle element is a resistor in a CRC filter or an inductor in a CLC filter. A resistor is simple and damps resonances, but its DC voltage drop and dissipation increase with load current. A choke presents increasing reactance with frequency and can pass DC with a small winding-resistance drop. It has size, current-rating, saturation and resonance constraints."
+        ],
+        "figure": {
+          "file": "alfred-ceta-pi-filters.png",
+          "alt": "Two pi filters with shunt capacitors on either side of a middle series resistor or middle series choke.",
+          "caption": "The circuits differ at the series element. Compare its DC behavior and its impedance at the ripple frequency."
+        },
+        "example": "A 22 Ω series resistor carrying 0.10 A drops 2.2 V and dissipates 0.22 W. A choke with 2 Ω winding resistance drops 0.2 V at that current. If its inductance is 100 mH, its reactance magnitude at 120 Hz is about 75 Ω. Actual ripple is set by the entire circuit and load.",
+        "prompt": "Which series part is most likely to show significant DC drop as load current rises, assuming the choke remains within its rating?",
+        "answer": "The 22 Ω resistor drops more DC voltage than the 2 Ω choke winding. Check the acceptable ripple, thermal ratings and transient behavior for either filter."
+      }
+    ],
+    "M13:L09-1-00": [
+      {
+        "title": "Calculate percent load regulation",
+        "printed": [
+          88,
+          90,
+          198
+        ],
+        "reading": [
+          "Measure output at no load and full rated load with the input and other stated conditions held constant. The guide uses % load regulation = 100 × (V_no-load − V_full-load)/V_full-load. Some specifications use another reference, so explicitly state the denominator. Ideal zero change gives 0% by this convention."
+        ],
+        "example": "A paper supply is 12.60 V at no load and 12.00 V at full load. Its load regulation by this convention is 100 × 0.60/12.00 = 5.0%. A 6 V supply that remains 6.00 V in both conditions has 0% change. Varying the supply input at a fixed load would be a line-regulation test.",
+        "prompt": "A supply gives 5.10 V unloaded and 5.00 V at rated load. Find its load regulation under the guide’s convention.",
+        "answer": "100 × (5.10 − 5.00)/5.00 = 2.0%. State both test points and keep the input constant when comparing specifications."
+      }
+    ],
+    "M13:L09-1-03": [
+      {
+        "title": "Nickel cells, lead-acid charging and shop precautions",
+        "printed": [
+          57,
+          58,
+          62,
+          84,
+          199,
+          200
+        ],
+        "reading": [
+          "One NiCd or NiMH cell is nominally about 1.2 V. A fully charged unloaded cell can read higher. Four such cells in series have a nominal 4.8 V. The historical NiCd memory-effect discussion describes loss of apparent usable voltage or early voltage depression in some repeated cycling conditions. It does not justify routinely deep-discharging an unknown pack.",
+          "Charging a flooded lead-acid battery can release flammable hydrogen and involves corrosive electrolyte. Charge in an approved ventilated area, control ignition sources, keep the approved PPE and emergency facilities available, and follow the battery and charger procedures. OSHA construction requirements address ventilation, protective equipment and facilities for electrolyte spills. Other work settings have their own applicable rules."
+        ],
+        "example": "In a paper shop review the charger is beside a potential ignition source without verified ventilation. The technician pauses the operation. The designated station, specified charger, handling protection and spill/eye-wash procedures must be identified first.",
+        "prompt": "A circuit originally uses four 1.2 V nickel cells. What nominal voltage would you expect, and why is voltage alone insufficient for selecting a substitute?",
+        "answer": "The nominal pack voltage is 4.8 V. Compare the chemistry, charge algorithm, peak voltage, current capability, dimensions and protection before substituting.",
+        "references": [
+          [
+            "OSHA construction battery charging requirements",
+            "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.441"
+          ]
+        ]
+      }
+    ],
+    "M14:L14-27-01": [
+      {
+        "title": "Small-signal gain in tube and JFET stages",
+        "printed": [
+          91,
+          92,
+          93,
+          101
+        ],
+        "reading": [
+          "For a triode, transconductance g_m is the incremental plate-current change per grid-voltage change at constant plate voltage. Plate resistance r_p is the incremental plate-voltage change per plate-current change at constant grid voltage. The magnitudes satisfy μ = g_m r_p. Equivalently, the magnitude of μ is the plate-voltage change needed per unit grid-voltage change to hold plate current constant.",
+          "Common-cathode, common-emitter and common-source stages typically invert voltage. Common-grid, common-base and common-gate stages can serve low input impedances. Common-plate, common-collector and common-drain followers usually have gain near or below unity and buffer a load. Actual power and voltage gains depend on bias, source and load.",
+          "For a bypassed common-source JFET small-signal stage, voltage gain is approximately −g_m(r_d ∥ R_D ∥ R_L). If an effective external drain load R is defined and μ = g_m r_d, its magnitude can also be written μR/(r_d + R). Both equations describe the same local model with the stated loading assumptions."
+        ],
+        "example": "With g_m = 2 mS, r_d = 20 kΩ and an effective drain load of 5 kΩ, the parallel combination is 4 kΩ, so the gain is about −8. The alternative μ = 40 gives a magnitude of 40 × 5/(20 + 5) = 8.",
+        "prompt": "A common-source design has g_m = 1 mS and the combined drain load is 3 kΩ. What gain do you predict and what does the sign mean?",
+        "answer": "Approximately −3 V/V in the stated small-signal model. The minus sign expresses phase inversion in the midband approximation."
+      }
+    ],
+    "M14:L10-0-00": [
+      {
+        "title": "Video bandwidth depends on the stage and signal",
+        "printed": [
+          94,
+          106,
+          131,
+          195
+        ],
+        "reading": [
+          "A video amplifier must preserve changes in picture information across its specified baseband and handle its actual termination. Older analog television examples use video content from near DC to the low megahertz range, often about 4.2 MHz for U.S. NTSC luminance, with a 6 MHz broadcast RF channel. A wide video amplifier can be specified to around 6 MHz in a legacy exercise. The RF channel width and the required baseband response describe different points in the signal chain.",
+          "Radar video is the detected pulse-amplitude signal. Its required bandwidth depends on pulse rise time and the processing chain rather than a fixed television value. A stage before detection handles RF or IF, with different frequencies and bandwidth constraints."
+        ],
+        "example": "A vintage television video path should pass a 1 MHz baseband feature without substantial attenuation. The broadcast channel is centered far higher than 1 MHz. Testing the baseband stage checks its own response and termination, while the tuner and picture-carrier stages require different instrumentation.",
+        "prompt": "Two stages are labeled video and IF, respectively. Which measurement tells you the first stage preserves picture detail?",
+        "answer": "Measure the video stage’s gain and phase or step response over its stated baseband into the specified load. An RF channel allocation alone cannot establish that response."
+      }
+    ],
+    "M15:L12-0-06": [
+      {
+        "title": "Compare flux chemistry and residue requirements",
+        "printed": [
+          176,
+          177,
+          180,
+          199
+        ],
+        "reading": [
+          "Flux removes or disrupts oxides and helps molten solder wet the surface. For electronics, select the approved chemistry and activity under the assembly process. Traditional rosin fluxes can leave rosin residue. Water-soluble fluxes often require prompt, controlled washing and drying. A qualified no-clean process permits its specified residue under defined conditions. Coatings, high-impedance circuits or cleanliness limits can still require removal.",
+          "Rosin, water-soluble and no-clean describe overlapping aspects of chemistry and use. Verify the actual data sheet, safety data, process compatibility and residue criteria. Use suitable fume control and eye protection. An acid flux intended for plumbing can leave corrosive residue on electronics."
+        ],
+        "example": "A conformally coated high-impedance board has an approved water-soluble process with a specified wash and inspection. The technician uses that process rather than assuming every residue can remain or changing to a visually similar solder.",
+        "prompt": "A no-clean solder wets correctly but the assembly instruction requires a cleanliness test before coating. Do you skip cleaning or inspection?",
+        "answer": "Follow the assembly’s qualified cleaning and acceptance method. The no-clean product label does not change coating compatibility or the job’s release requirements.",
+        "references": [
+          [
+            "Kester no-clean flux technical data example",
+            "https://www.kester.com/downloads?Command=Core_Download&EntryId=38909"
+          ]
+        ]
+      }
+    ],
+    "M15:L12-0-03": [
+      {
+        "title": "Tip power, induction and plated-tip care",
+        "printed": [
+          176,
+          178,
+          180,
+          199,
+          201
+        ],
+        "reading": [
+          "The roughly 30 W example in the guide describes a historical small electronics station. Wattage rates available heat delivery, and controlled tip temperature, tip geometry, joint thermal mass and recovery determine exposure to the assembly. A classic transformer soldering gun passes high secondary current through a loop tip and can generate a substantial alternating magnetic field. Use the approved controlled tool near sensitive electronics.",
+          "A plated tip that oxidizes stops wetting well. Check that the tip is within the specified operating temperature. Use the station maker’s approved cleaner and fresh solder to restore tinning. If the approved recovery procedure fails or the plating is damaged, replace the tip. Filing or sanding can strip the protective plating."
+        ],
+        "example": "A nominally high-power temperature-controlled station with a small correctly shaped tip can still deliver heat precisely. A small oxidized tip at the same setting may demand prolonged contact. Select and maintain the approved tip and look for wetting within the permitted heat exposure.",
+        "prompt": "The tip heats normally but fresh solder beads up on its surface. What do you check before increasing temperature?",
+        "answer": "Inspect for oxidation and plating damage. Use the approved cleaning and tinning technique and check the tip specification. Increased temperature alone can worsen oxidation or damage.",
+        "references": [
+          [
+            "Hakko guidance on tip oxidation and wetting",
+            "https://www.hakko.com/english/support/maintenance/detail.php?seq=181"
+          ]
+        ]
+      }
+    ],
+    "M15:L12-0-02": [
+      {
+        "title": "Joint geometry at high voltage",
+        "printed": [
+          178,
+          201
+        ],
+        "reading": [
+          "A sharp point, solder spike or wire strand concentrates the electric field near the surface. At sufficiently high voltage this can encourage corona, insulation stress or breakdown. In high-voltage equipment, joint profile, clearance through air, creepage along surfaces, cleanliness and insulation are controlled by the approved design and workmanship procedure."
+        ],
+        "example": "Compare two isolated sample photographs. In one the fillet conforms to the terminal shape. In the other a protruding strand comes close to adjacent metal. Record the protrusion and suspect compromised clearance and field geometry. The applicable drawing and inspection criteria determine disposition.",
+        "prompt": "A wire connection passes continuity but has a sharp solder point inside a high-voltage enclosure. Is continuity enough for release?",
+        "answer": "No. Document the workmanship issue and verify geometry, insulation and spacing against the approved procedure. Refer the assembly to qualified inspection."
+      }
+    ],
+    "M15:L12-0-08": [
+      {
+        "title": "Solder-wick demonstration and inspection",
+        "printed": [
+          179,
+          180
+        ],
+        "reading": [
+          "Wick is copper braid that draws molten solder into its strands by capillary action. Rehearse on paper first. For ETA 5.12 use an approved isolated training coupon and authorized observation. The instructor identifies the specified iron, tip, braid size, flux, PPE and extraction before the learner handles the tool.",
+          "Place clean braid over the joint and transfer controlled heat through it until solder flows into the braid. Lift braid and tip together while the solder is still molten. Stop if the braid adheres, the land moves or the allowable heat exposure is reached. Reinspect the land, adjacent joints and board under suitable magnification once cool."
+        ],
+        "example": "For a practice solder bridge, the observer records the selected braid and heat method, whether the learner avoided pulling adhered braid, what excess solder was removed, and what the land and nearby joints look like afterward. Follow the coupon’s approved continuity and isolation checks.",
+        "prompt": "During the demonstration the braid sticks as the solder cools. What should the observer expect the learner to do?",
+        "answer": "Stop pulling. Follow the approved method for reheating and safe release, then inspect the land and traces. Record whether the learner actually demonstrated safe recovery and inspection. Written reasoning rehearses the decision."
+      }
+    ],
+    "M22:L19-0-05": [
+      {
+        "title": "Demonstrate and inspect a crimp",
+        "printed": [
+          109,
+          110,
+          131
+        ],
+        "reading": [
+          "For ETA 7.13, use an instructor-approved scrap wire, contact and specified tool and die. Identify the cutter, stripper and crimper in that sequence. Check strip length, intact strands and terminal orientation. Finish the full tool stroke according to the terminal instructions. The controlled dimensions come from the combination of wire, contact and tooling.",
+          "Compare a compliant example with prepared defects such as cut strands, an empty conductor wing, insulation inside the conductor barrel, excessive exposed conductor or a poorly formed strain relief. On an open-barrel terminal distinguish conductor capture from insulation support. Use prescribed height or sample pull verification where the procedure calls for it."
+        ],
+        "example": "A good training sample has intact, fully captured strands and a properly supported insulated jacket. A second sample passes a simple continuity test but one side of the conductor barrel misses strands. A qualified observer rejects it under the sample criteria and records what the learner checked and measured.",
+        "prompt": "A prepared bad sample has intact continuity but strain relief grips the bare conductor instead of insulation. What should the learner document?",
+        "answer": "Document the wrong support location, probable strain or fatigue risk, and the applicable acceptance criterion. Compare it with compliant support, and perform any required pull test only on a designated training sample."
+      }
+    ],
+    "M06:L03-0-00": [
+      {
+        "title": "Alternate and chop modes on dual-trace scopes",
+        "printed": [
+          173,
+          194
+        ],
+        "reading": [
+          "Many classic dual-trace oscilloscopes use one CRT beam and select between two vertical channels. Alternate mode displays one channel for an entire sweep, then uses the other channel on the following sweep. Chop mode switches rapidly back and forth within a sweep. Digital oscilloscopes instead acquire signals through their channel paths and display the sampled records."
+        ],
+        "example": "At a relatively fast sweep rate, alternate mode can display two clean repetitive traces because both refresh frequently. At a slow sweep the traces can appear to take turns or flicker. Chop mode can make both slow traces visible, provided the switching is fast enough relative to the signal.",
+        "prompt": "A historical dual-trace scope flickers on alternating sweeps during a slow measurement. Which mode is worth comparing?",
+        "answer": "Compare chop. It presents both channels within one sweep. Confirm the instrument’s mode, channel references and timing before interpreting the traces."
+      }
+    ],
+    "M06:L04-0-08": [
+      {
+        "title": "Why an average-responding RMS meter uses 1.11",
+        "printed": [
+          45,
+          166,
+          175,
+          181
+        ],
+        "reading": [
+          "An average-responding AC voltmeter commonly full-wave rectifies and averages its input, then multiplies by about 1.11 to display the RMS-equivalent value for a sine wave. For a sine, rectified mean is 2V_peak/π and RMS is V_peak/√2. Their ratio is π/(2√2), about 1.1107."
+        ],
+        "example": "A centered sine with 10 V peak gives about 6.37 V rectified mean and 7.07 V RMS. A symmetric ±6 V square wave has 6.00 V rectified mean and 6.00 V true RMS. The sine-calibrated average meter would indicate about 6.66 V for the square wave if its bandwidth and other conditions accept the waveform.",
+        "prompt": "A symmetric ±4 V square wave passes both meters’ bandwidth checks. Compare a true-RMS result with a sine-calibrated average-responding result.",
+        "answer": "True RMS is 4.00 V. The sine-calibrated average-responding display is approximately 4.44 V by its scale factor. Coupling, crest factor and bandwidth still matter."
+      }
+    ],
+    "M06:L03-0-02": [
+      {
+        "title": "Phase in oscilloscope X–Y mode",
+        "printed": [
+          173,
+          181
+        ],
+        "reading": [
+          "In X–Y display one signal controls horizontal position and a second controls vertical position. For equal-frequency, equal-scaled sine waves, zero phase difference produces a positive-slope line and 180° gives a negative-slope line. A 90° phase separation produces a circle with equal axis scaling and zero offsets. Other phase or scaling choices can produce ellipses."
+        ],
+        "figure": {
+          "file": "alfred-ceta-scope-xy-patterns.png",
+          "alt": "Three X-Y traces: an upward diagonal for zero degrees, a circle for ninety degrees, and a downward diagonal for one hundred eighty degrees.",
+          "caption": "The plot displays one input against the other, so the circle is a phase relationship rather than a time-versus-voltage trace."
+        },
+        "example": "Set X = 2 cos(ωt) and Y = 2 sin(ωt). Dividing by the common amplitude gives (X/2)² + (Y/2)² = 1. If Y has only half the amplitude with the same display scaling, the circle is compressed vertically to an ellipse.",
+        "prompt": "Two equal-scale input waves give a positive-slope straight line. Which simple phase relationship fits the observation?",
+        "answer": "In the ideal equal-frequency model the signals are in phase, with both deflections changing together. Check axis assignment, polarity and gain before applying the conclusion to an instrument.",
+        "references": [
+          [
+            "Tektronix instrument X–Y mode example",
+            "https://download.tek.com/manual/TBS1000C-Series-Digital-Storage-Oscilloscope-User-Manual-077157100.pdf#page=110"
+          ]
+        ]
+      }
+    ],
+    "M23:L03-0-03": [
+      {
+        "title": "Reading a transistor junction on a traditional ohmmeter",
+        "printed": [
+          169,
+          175
+        ],
+        "reading": [
+          "A transistor junction is nonlinear, so the resistance display depends on the meter’s applied current, polarity and range. On an old analog meter an ordinary lower-resistance range may apply more current than a higher range, but instrument design determines this. The guide’s higher-range suggestion reflects a traditional method to reduce test current."
+        ],
+        "example": "On an isolated training transistor, review the data sheet and meter manual first. Confirm which lead is electrically positive in resistance mode and use a suitable approved test limit. Compare forward and reverse indications under stated conditions and compare them with a known good part or its specification.",
+        "prompt": "An analog and a digital meter give unlike resistance numbers across the same junction but the diode test has plausible polarity and forward drop. Is that automatically a failure?",
+        "answer": "No. The two resistance functions need not use the same source and model. Document the test conditions and use the specified junction test for an acceptance decision."
+      }
+    ],
+    "M09:L07-0-00": [
+      {
+        "title": "Ring testing for shorted turns",
+        "printed": [
+          170,
+          175
+        ],
+        "reading": [
+          "A ring tester briefly excites a compatible isolated inductor or transformer winding, then measures its damped oscillations. A shorted turn can act like a heavily loaded secondary, dissipating stored energy and causing the oscillation to decay faster. A DC continuity check may show little change if the fault affects only one turn."
+        ],
+        "example": "On a paper comparison, a known good sample rings several cycles while the suspect winding with identical setup damps far sooner. First remove alternative loading paths, compare compatible core types and verify the test method. If the difference persists, a shorted turn is a plausible fault.",
+        "prompt": "An in-circuit winding barely rings but the same winding rings normally when isolated by the approved procedure. What changed?",
+        "answer": "The attached circuit may have loaded the test. Interpret the isolated comparison and rated procedure before replacing the winding."
+      },
+      {
+        "title": "Use ETA EM5 to compare generator and motor variants",
+        "printed": [
+          53,
+          55,
+          57,
+          58
+        ],
+        "reading": [
+          "CETa 2.5.1 directs you to the machine detail in ETA’s separate EM5 outline. Read EM5 sections 7 and 8 with the Alfred machine lessons. Section 7 separates DC-generator commutation and excitation from AC alternator construction. A rotating-field alternator can take its main AC output from stationary windings, avoiding the need to carry that output through rotor contacts. A rotating-armature design takes AC from the rotor via its rotating connections.",
+          "Section 8 distinguishes forms of starting torque. Resistance-start split-phase windings use different resistance-to-reactance ratios to displace current phase. A capacitor-start branch increases this phase separation. A shaded-pole motor has a shorted turn around part of the pole. Its induced current delays the field in that portion, yielding a weak sweep of the field and starting torque.",
+          "Keep motor-force and generator-induction directions separate. With conventional current use the motor left-hand rule or the vector force rule. For a generator, the conventional induced direction follows motion crossed with magnetic field for positive charge, as in Fleming’s generator right-hand rule. Reversing the indicated charge-flow convention reverses the current direction, which helps explain the alternate hand-language in the EM5 reference."
+        ],
+        "example": "For a 60 Hz synchronous machine with four poles, n_s = 120 × 60/4 = 1,800 rpm. A stationary-output alternator can use four field poles at that shaft speed for 60 Hz. An induction motor rated for the same supply and pole count runs somewhat slower under normal motoring load.",
+        "prompt": "A tiny fan uses a single-phase shaded-pole motor. Which construction helps it start, and why is its starting torque usually modest?",
+        "answer": "A shorted shading turn delays flux change in part of the stator pole. This produces a small rotating component of field without the stronger second-phase current of a capacitor-start design.",
+        "references": [
+          [
+            "ETA EM5 generator and motor competencies",
+            "https://www.etai.org/comps/EM5_comps.pdf#page=3"
+          ]
+        ]
+      }
+    ],
+    "M23:L03-0-04": [
+      {
+        "title": "An audio test tone for signal tracing",
+        "printed": [
+          165,
+          181
+        ],
+        "reading": [
+          "A clean 1 kHz sine is a common midband audio reference, which makes amplitude and distortion convenient to compare. Use the service document’s frequency, level, impedance, termination and test point. A frequency appropriate for one test cannot establish performance across the entire band."
+        ],
+        "example": "On an isolated training chain, apply the specified tone to the line input and record its level at the input buffer and later outputs with their stated loads. If the tone is visible before a stage and missing afterward, check gain, bias, routing or power in that stage before adjusting anything.",
+        "prompt": "A voltage trace looks clean at 1 kHz but the low-frequency response is suspect. What follow-up isolates the additional issue?",
+        "answer": "Keep the level and termination controlled and compare additional frequencies in the specified band. One clean 1 kHz result is a reference point, not a full response test."
+      }
+    ],
+    "M16:L11-0-05": [
+      {
+        "title": "Compare minterms and maxterms",
+        "printed": [
+          135,
+          136,
+          148
+        ],
+        "reading": [
+          "A minterm is an AND of every input, complemented as needed, that is true for exactly one truth-table row. Sum-of-products combines the minterms of the rows whose output is 1. A maxterm is an OR of every input that is false for exactly one row. Product-of-sums combines the maxterms of the rows whose output is 0."
+        ],
+        "example": "For XOR, Y is 1 at rows 01 and 10, so SOP is (¬A AND B) OR (A AND ¬B). Y is 0 at rows 00 and 11, so POS is (A OR B) AND (¬A OR ¬B). Test row 10 in both representations to confirm they agree.",
+        "prompt": "A two-input function is 0 on row 10. Write the maxterm that is false specifically on that row.",
+        "answer": "The maxterm is (¬A OR B). At A = 1 and B = 0, both literals are 0. In every other row at least one literal is 1."
+      }
+    ],
+    "M20:L14-0-04": [
+      {
+        "title": "Proportional, integral and derivative control",
+        "printed": [
+          150,
+          151,
+          152,
+          156
+        ],
+        "reading": [
+          "Let error e = target − measured value. Proportional action responds to current error. Integral action accumulates error with time and can correct a persistent offset. Derivative action responds to a change rate and can help damp a rapid approach on a suitable loop. Derivative signals are sensitive to noise and are often filtered or formed from the measured value.",
+          "In the continuous control model, the command adds K_p e, K_i times the integral of e over time, and K_d times the derivative of e with respect to time. A PLC calculates approximate values on a scan interval. Gains have units, and output limits or unsuitable gains can cause saturation, overshoot or oscillation."
+        ],
+        "example": "With a constant +2 °C error, K_p = 3% per °C gives a +6% proportional contribution. If the integral gain is 0.5% per °C·s, over four seconds the integral contribution rises 0.5 × 2 × 4 = 4 percentage points. The derivative contribution is zero while error stays constant.",
+        "prompt": "A loop holds steady 1 °C below target for a long time. Which action continues trying to remove that offset? Which action specifically responds when the error changes quickly?",
+        "answer": "Integral action continues accumulating the positive error, subject to the output limits. Derivative action responds to a rapid change in error or measured value depending on implementation."
+      }
+    ],
+    "M20:L14-0-08": [
+      {
+        "title": "Trace an analog motor speed feedback loop",
+        "printed": [
+          149,
+          151,
+          156,
+          205
+        ],
+        "reading": [
+          "An analog speed-control loop compares a reference voltage with a tachometer or sensor voltage representing actual speed. A differential or operational amplifier creates the error signal. A separate power driver controls motor energy. With negative feedback, a load-caused slowdown creates a correction toward the original speed.",
+          "Trace the sensor, error amplifier, power driver and motor as separate stages. A reversed sensor or amplifier sign can produce positive feedback. A clamped output may indicate a driver limit or supply issue instead of a controller error."
+        ],
+        "example": "A reference represents 1,200 rpm at 2.4 V using 2 mV/rpm. When speed falls to 1,100 rpm, feedback is 2.2 V and the error becomes +0.2 V. A proportional gain of 5 V/V requests +1.0 V of correction at the controller output, within the example’s limits. The driver delivers the actual motor current.",
+        "prompt": "The measured motor speed is low while feedback voltage is already above the reference. What should you investigate first?",
+        "answer": "Check the speed sensor scaling, reference point, polarity and calibration. A controller seeing falsely high feedback could correctly reduce the command even though the physical motor is slow."
+      }
+    ],
+    "M28:L28-0-06": [
+      {
+        "title": "The guide’s TEST troubleshooting mnemonic",
+        "printed": [
+          159,
+          160,
+          164
+        ],
+        "reading": [
+          "The Sixth Edition groups four tools as TEST: technical education, experience, service literature, and test equipment. Education supports a prediction. Experience helps choose an efficient first check. Service literature supplies the correct safety and test conditions. The equipment produces evidence against the prediction."
+        ],
+        "example": "An unfamiliar instrument resets when its load increases. Use knowledge of supply sag to form a hypothesis, use experience to consider recent changes, find the manufacturer’s allowed load and test point, and choose a meter or scope suitable for the transient before collecting a measurement.",
+        "prompt": "You have a plausible diagnosis from experience but the service literature calls for a different configuration than the one used. What moves next?",
+        "answer": "Verify the configuration and safe procedure first. Reproduce the observed behavior and check whether a controlled test supports the suspected cause."
+      }
+    ],
+    "M28:L28-0-02": [
+      {
+        "title": "Formal technical report sections and document control",
+        "printed": [
+          188,
+          190,
+          191,
+          192,
+          193
+        ],
+        "reading": [
+          "A report can start with an abstract summarizing purpose, method, main result and conclusion. The body explains the problem and evidence. A figure list locates drawings and plots. An index locates named topics. A distribution list identifies intended recipients. Appendices hold detailed evidence that readers may consult separately.",
+          "A technical report can be distinct from a concise cover or transmittal letter, which sends it to the reader. The book’s older conventions place some markings or supporting lists at specific locations. Apply the employer’s current template and handling rules for controlled material. Authorized distribution, version tracking and classification markings depend on the actual system."
+        ],
+        "example": "A vibration investigation has a short results abstract, a body with reasoning, figures of each measurement and an appendix with raw records. A supervisor checks the distribution list and approved document markings before release.",
+        "prompt": "Where should you put a one-paragraph account of the outcome, a list of authorized recipients, and a table of all waveform plots?",
+        "answer": "Use the abstract for the outcome, distribution list for recipients and figure list for the waveform references. Follow the governing template for where those sections appear."
+      }
+    ],
+    "M28:L28-0-03": [
+      {
+        "title": "Historical service pricing and durable records",
+        "printed": [
+          182,
+          183,
+          184,
+          187
+        ],
+        "reading": [
+          "The guide’s 30-30-30 heuristic splits a shop labor rate into approximately 30% wages, 30% overhead and 30% reinvestment, leaving 10% contingency. It illustrates accounting categories. Actual rates depend on costs, authorization, contracts and local requirements.",
+          "A service record needs durable, traceable entries and approved corrections. The historic book favored permanent black ballpoint for paper forms. Use the current form’s instructions and the approved digital audit trail when applicable. Around machinery, secure or remove loose clothing and accessories as required by the site. The guide’s tie-bar example is period-specific."
+        ],
+        "example": "In the historical $100-per-hour example, $30 goes to each of the three categories and $10 to contingency. For a $120 shop rate under that same illustrative rule, the allocations would be $36, $36, $36 and $12.",
+        "prompt": "A current service ticket exists in a controlled electronic system and a technician recalls the textbook’s pen rule. What should govern the correction of that ticket?",
+        "answer": "Follow the system’s traceable amendment procedure and the applicable work instruction. Preserve the original record and the reason for the change."
+      }
+    ],
+    "M25:L19-0-02": [
+      {
+        "title": "Fiber acceptance angle and numerical aperture",
+        "printed": [
+          107,
+          110,
+          195
+        ],
+        "reading": [
+          "A step-index fiber guides light because its core index n₁ exceeds its cladding index n₂. Light entering the end within the acceptance cone can reach the core-cladding boundary at angles that support total internal reflection. Measure the external half-angle from the fiber axis, not from the sidewall. In air, numerical aperture is approximately NA = √(n₁² − n₂²) = sin θ_max in the simple ray model.",
+          "Launching outside the cone or offset from the core can reduce coupled power. Practical coupling also depends on beam position and focus, end-face quality, connectors, the optical source and the fiber type. Inspect and measure only with the approved optical procedures."
+        ],
+        "figure": {
+          "file": "alfred-ceta-fiber-acceptance.png",
+          "alt": "A fiber end with two dashed rays defining the acceptance cone around its axis and one ray reflecting within the core.",
+          "caption": "The cone’s half-angle is measured outside the fiber from the optical axis. The ray bends at the face before it reaches the core-cladding boundary."
+        },
+        "example": "For n₁ = 1.48 and n₂ = 1.46 in air, NA ≈ √(2.1904 − 2.1316) ≈ 0.242. The external half-angle is arcsin(0.242), about 14°. An aligned 10° launch is inside that ideal cone. A 20° launch is outside.",
+        "prompt": "A fiber’s specified NA is 0.20 in air. What external half-angle does the simple model predict?",
+        "answer": "arcsin(0.20) is about 11.5°. The full cone is about 23°. Check the manufacturer’s specification for the actual launch conditions.",
+        "references": [
+          [
+            "Fiber Optic Association explanation of numerical aperture",
+            "https://www.thefoa.org/tech/lighting/lighting.html"
+          ]
+        ]
+      }
+    ],
+    "M24:L19-0-07": [
+      {
+        "title": "How a carbon microphone works",
+        "printed": [
+          123,
+          131,
+          195
+        ],
+        "reading": [
+          "In the historical carbon transmitter, a diaphragm compresses and relaxes carbon granules as sound arrives. Granule contact changes the effective electrical resistance. In a circuit with a DC feed, the resulting variations in current carry the audio. This differs from a moving-coil microphone that produces a voltage by induction and a condenser microphone that varies capacitance."
+        ],
+        "example": "A paper model places a carbon element in series with a feed source and reference resistance. When sound pressure packs the granules and the element resistance falls, total circuit resistance falls and feed current rises. A coupling path can send the resulting AC variation to the next stage.",
+        "prompt": "Under this model, why can a sound produce little electrical output if the DC feed has opened?",
+        "answer": "Changing the carbon resistance needs a bias current to create the useful current modulation. An open feed interrupts the path, so check the feed and circuit before condemning the microphone."
+      }
+    ],
+    "M25:L19-0-09": [
+      {
+        "title": "Twisted-nematic LCD operation and temperature",
+        "printed": [
+          138,
+          196,
+          200,
+          202
+        ],
+        "reading": [
+          "In one common normally white twisted-nematic cell, crossed polarizers sit on either side of the liquid crystal. With little drive, the twist in the cell rotates the transmitted polarization by roughly 90°, letting light pass the second polarizer. A drive field reduces the twist and darkens the pixel in this configuration. Normally black, IPS, VA and other cells use different optical arrangements.",
+          "Liquid-crystal response changes with temperature. At low temperature molecular response can slow, causing lag or smeared transitions. At temperature extremes contrast and function can change. Use the operating range in the panel specification."
+        ],
+        "example": "A legacy TN panel shows normal steady contrast at room temperature but its cold response to a rapid change is slow. Check panel temperature and its rating before blaming the video clock. Trace the backlight separately when the complete image is uniformly dim.",
+        "prompt": "A normally white, crossed-polarizer TN cell loses segment drive. What is one possible visible outcome?",
+        "answer": "That portion can remain in the higher-transmission state of the simplified model. Confirm actual panel bias and optical arrangement before interpreting the symptom."
+      }
+    ],
+    "M19:L17-0-07": [
+      {
+        "title": "Centronics parallel versus USB printer interfaces",
+        "printed": [
+          145,
+          146,
+          196
+        ],
+        "reading": [
+          "A historical Centronics-compatible printer interface carries eight data bits on parallel lines with control lines such as strobe, busy and acknowledge. One common PC cable used a 25-pin host connection and a 36-contact printer connection. Modern USB carries packetized serial traffic with enumeration and a host-controlled protocol."
+        ],
+        "example": "When a service manual shows D0–D7 plus STROBE and BUSY, you can follow the parallel handshake: the sender presents a byte, signals it is valid, and watches whether the printer accepts it. When the device uses USB, identify enumeration and driver state instead of looking for eight data wires.",
+        "prompt": "A legacy printer has a parallel interface but the host has only USB. What must exist between them?",
+        "answer": "Use a supported active adapter or controller that implements the required protocol, drivers and voltage conventions. Physical connector conversion alone cannot translate these interfaces."
+      }
+    ],
+    "M20:L14-0-05": [
+      {
+        "title": "Legacy video modes and PC disk interfaces",
+        "printed": [
+          144,
+          145,
+          147,
+          202
+        ],
+        "reading": [
+          "Common historical PC display examples are CGA graphics at 320×200 or 640×200 depending on mode, EGA at up to 640×350, VGA commonly 640×480, SVGA often 800×600, and XGA at 1024×768. The guide’s XVGA label refers to an extended high-resolution example. Exact modes, refresh and color depth depend on the adapter and display. Count horizontal and vertical active pixels under a named mode when comparing resolution.",
+          "IDE denotes the older integrated-drive interface often implemented as parallel ATA, with ribbon cable in a desktop. SATA uses a serial point-to-point link and separate data and power connectors on a typical desktop drive. The storage interface, transfer protocol and disk layout are separate concepts."
+        ],
+        "example": "An 800×600 mode has 480,000 active pixel positions and 1024×768 has 786,432. In a different diagnostic case, a wide ATA ribbon and master/slave settings point to a legacy parallel interface, while an ordinary SATA data link goes to one device at each port.",
+        "prompt": "A disk’s data plug is SATA but the display adapter is labeled VGA. Which label has anything to do with disk enumeration?",
+        "answer": "SATA is relevant to storage enumeration. VGA describes a video interface or mode family. Check the storage controller, power and compatible link when the disk is missing."
+      }
+    ],
+    "M26:L20-0-01": [
+      {
+        "title": "See the carrier and sidebands in single-sideband AM",
+        "printed": [
+          105,
+          114,
+          195
+        ],
+        "reading": [
+          "A sinusoid modulating a carrier at f_c produces a lower sideband at f_c − f_m and an upper sideband at f_c + f_m. Ordinary double-sideband AM transmits both sidebands and a carrier. An SSB transmitter retains one sideband. A common SSB voice system also suppresses the carrier and the receiver reinserts a local carrier reference for demodulation.",
+          "A multitone voice signal creates a band of spectral components on each side. Either sideband contains the message information under the ordinary model. The selected sideband and carrier offset must match at the receiver or the recovered voice shifts in pitch."
+        ],
+        "figure": {
+          "file": "alfred-ceta-ssb-sidebands.png",
+          "alt": "Spectrum comparison of standard AM, with lower and upper sidebands and a central carrier, and upper-sideband SSB, with only the upper band retained.",
+          "caption": "The lower and upper sidebands mirror the message around the carrier. The SSB example suppresses the carrier and the opposite sideband."
+        },
+        "example": "With f_c = 1,000 kHz and f_m = 2 kHz, the lower component is 998 kHz and the upper is 1,002 kHz. Selecting USB in a suppressed-carrier system retains 1,002 kHz for that tone. The receiver’s reinserted 1,000 kHz reference recovers the original 2 kHz difference.",
+        "prompt": "A 3 kHz tone modulates a 7,100 kHz carrier. Where is the LSB component, and what happens to the upper component in ideal LSB?",
+        "answer": "The lower component is 7,097 kHz. The ideal LSB signal rejects the component at 7,103 kHz. Carrier suppression depends on the SSB mode.",
+        "references": [
+          [
+            "ARRL bandwidth comparison figure",
+            "https://www.arrl.org/files/file/ARRL%20Handbook%20Supplemental%20Files/2021%20Edition/C_F4Web.pdf#page=2"
+          ]
+        ]
+      }
+    ],
+    "M26:L20-0-05": [
+      {
+        "title": "Image rejection and active AM detection",
+        "printed": [
+          95,
+          97,
+          101,
+          105
+        ],
+        "reading": [
+          "A superheterodyne mixer can make the same IF difference from two inputs on opposite sides of the local oscillator. One is the desired RF and the other is its image. The front-end tuned circuit or preselector rejects the unwanted image before the mixer. An IF filter alone cannot distinguish two signals that fall at the same IF.",
+          "For AM, an envelope detector converts the RF or IF’s varying amplitude to recovered audio. A simple diode and RC network can do this passively. An active detector uses a biased device such as a transistor to help rectify and develop the envelope. Trace the tuned input, the nonlinear detector, the envelope load/filter and the audio output in the guide’s drawing on p97."
+        ],
+        "example": "With a 1,000 kHz desired station and a 455 kHz IF, high-side injection uses a 1,455 kHz LO. A 1,910 kHz input also gives a 455 kHz difference. The preselector passes the desired station and rejects the 1,910 kHz image. After mixing and detection, the detector’s filter suppresses carrier-frequency variation while retaining audio.",
+        "prompt": "A mixer uses a 10.7 MHz IF and high-side LO to receive a 90.0 MHz station. Find the LO and image frequencies.",
+        "answer": "LO = 100.7 MHz. The image is 111.4 MHz because it is 10.7 MHz above the LO. Rejecting it before conversion prevents it from occupying the same IF."
+      }
+    ],
+    "M26:L20-0-11": [
+      {
+        "title": "Receiver noise, compression and automatic gain",
+        "printed": [
+          104,
+          106,
+          131,
+          202
+        ],
+        "reading": [
+          "Early receiver stages matter to weak-signal performance. In the linear cascade model, the first stage adds its own noise and its gain reduces the input-referred contribution from later stages. For two matched stages, total noise factor in linear units is F₁ + (F₂ − 1)/G₁. Bandwidth also determines how much noise reaches the detector.",
+          "Gain compression occurs when a large signal drives a stage beyond its linear range, so output rises less than expected for a further input increase. Automatic gain control intentionally changes gain to accommodate varying received levels. An FM limiter can reduce amplitude variation ahead of frequency detection. Keep these mechanisms distinct while reading the guide’s older receiver terminology."
+        ],
+        "example": "If the front stage has F₁ = 2 and G₁ = 10 and a later stage has F₂ = 5, the cascade noise factor is 2 + 4/10 = 2.4, about 3.8 dB. A test level that overloads the front stage invalidates that small-signal calculation and can put spurious signals into the IF.",
+        "prompt": "A strong nearby signal makes a weak tuned station disappear and the displayed gain drops. Which checks distinguish deliberate gain control from unintended overload?",
+        "answer": "Use approved test levels and compare input/output linearity, gain-control voltage or status, and weak-signal sensitivity with and without the strong input. Check the receiver’s gain-control and overload specifications."
+      }
+    ],
+    "M26:L20-0-00": [
+      {
+        "title": "AM broadcast allocations and antenna gain references",
+        "printed": [
+          108,
+          109,
+          112,
+          199,
+          206
+        ],
+        "reading": [
+          "In the U.S. the AM broadcast band is 535–1,705 kHz. Named carrier frequencies go from 540 to 1,700 kHz in 10 kHz steps. AFC, IF and oscillator frequencies in a receiver are separate from the frequencies assigned to broadcast stations. FCC stands for Federal Communications Commission. WX often means weather in older radio shorthand.",
+          "A thin center-fed half-wave dipole in free space radiates most strongly broadside and has nulls off its ends. A plane cut that contains the wire shows the familiar figure-eight. Gain relative to that dipole is dBd. Gain relative to an isotropic radiator is dBi. For this reference, 0 dBd is about 2.15 dBi."
+        ],
+        "figure": {
+          "file": "alfred-ceta-dipole-pattern.png",
+          "alt": "Two-lobed dipole radiation cut, broad at right angles to the wire and zero off both wire ends.",
+          "caption": "The reference half-wave dipole has broadside maxima and end nulls. Its full three-dimensional pattern wraps around the wire."
+        },
+        "example": "5 dBd corresponds to about 7.15 dBi. For a dipole cut, a receiver broadside to the wire has a stronger ideal signal than one along the wire’s axis at the same distance and polarization.",
+        "prompt": "A datasheet quotes 4.15 dBi. Convert it to dBd using the free-space reference.",
+        "answer": "4.15 − 2.15 = 2.0 dBd. This is a change of reference, with the same physical antenna and direction.",
+        "references": [
+          [
+            "FCC AM broadcast definitions",
+            "https://www.ecfr.gov/current/title-47/section-73.14"
+          ]
+        ]
+      }
+    ],
+    "M26:L20-0-03": [
+      {
+        "title": "Ionospheric absorption, ducting and polarization",
+        "printed": [
+          109,
+          111,
+          112,
+          116,
+          203,
+          205
+        ],
+        "reading": [
+          "Ground wave follows the surface under appropriate conditions, skywave depends on ionospheric propagation, and a space wave commonly follows direct or reflected paths. The daytime ionospheric D region can absorb lower-frequency skywave signals. The D region weakens at night, often allowing more distant reception in the AM band. Other layers, season and frequency also affect a path.",
+          "VHF and UHF links often operate near line of sight. A strong gradient of refractive index in the lower atmosphere can bend and sometimes guide energy along a duct, carrying certain signals unusually far. This tropospheric effect differs physically from ionospheric reflection.",
+          "Conventional terrestrial TV receive antennas were often horizontally oriented to match the service. Typical CB mobile vertical whips use vertical polarization. Use the actual service and antenna as the evidence because installations can use other orientations and circular or mixed polarization."
+        ],
+        "example": "A receiver hears a distant UHF site for a few hours during a suitable weather pattern, far beyond its usual link. Investigate antenna alignment, reflection and possible tropospheric ducting rather than assuming the path has become a permanent reliable link.",
+        "prompt": "A weak VHF signal improves when the receiving linearly polarized antenna rotates to the transmitter’s orientation. Which loss was likely reduced?",
+        "answer": "Polarization mismatch. Path loss and receiver selectivity can still matter after the antennas are aligned.",
+        "references": [
+          [
+            "ITU radiowave propagation through tropospheric refraction",
+            "https://www.itu.int/rec/R-REC-P.834/en"
+          ]
+        ]
+      }
+    ],
+    "M26:L20-0-04": [
+      {
+        "title": "Why waveguide size grows at lower frequency",
+        "printed": [
+          109,
+          116,
+          131,
+          208
+        ],
+        "reading": [
+          "A hollow rectangular guide has a cutoff frequency for its dominant TE₁₀ mode. In air this is approximately f_c = c/(2a), where a is the internal broad wall dimension. Useful operation is above cutoff, within the designed bandwidth. Close to cutoff, the propagation and dispersion behavior changes rapidly."
+        ],
+        "example": "A broad wall of 2.5 cm gives cutoff near 6 GHz in air. For 100 MHz, the broad wall would need to exceed about 1.5 m even to be above cutoff in this simple model. Coax and other appropriate transmission lines are therefore much more practical for many lower-frequency installations.",
+        "prompt": "What happens if a 4 GHz signal is applied to the 2.5 cm example waveguide?",
+        "answer": "4 GHz is below the 6 GHz dominant-mode cutoff, so it does not propagate in the usual traveling mode along a sufficiently long guide. Confirm the actual guide dimensions, fill material and design band."
+      }
+    ],
+    "M22:L19-0-13": [
+      {
+        "title": "Recognize a BNC bayonet connector",
+        "printed": [
+          109,
+          131
+        ],
+        "reading": [
+          "A BNC plug has a rotating collar with slots that engage two pins on the mating jack. The push-and-turn bayonet is its distinguishing mechanical feature. An F connector and a typical SMA connector use threaded coupling. The same connector family can have variants for different impedances or applications. Verify the part specification, not just the shape."
+        ],
+        "figure": {
+          "file": "alfred-ceta-bnc-connectors.jpg",
+          "alt": "MHV plug and jack on the left and BNC plug and jack on the right. View the bayonet fittings on the right-hand pair.",
+          "caption": "Focus on the BNC pair on the right. The plug collar locks onto the jack’s side pins. A similar-looking coupling alone cannot establish voltage rating or safe interchangeability.",
+          "credit": "Photograph by Lulrik. Unmodified.",
+          "source": "https://commons.wikimedia.org/wiki/File:MHV_vs_BNC_connectors.jpg",
+          "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        "example": "A scope cable clicks onto two mating pins with a short turn. That identifies the bayonet style. Confirm the intended 50 Ω or 75 Ω system separately when the application relies on impedance.",
+        "prompt": "A connector has an external threaded nut and no bayonet slots. Should you identify it as BNC because the center contact looks similar?",
+        "answer": "No. Inspect coupling and pin geometry together. Compare the equipment part documentation to distinguish a threaded connector and confirm the correct mate.",
+        "references": [
+          [
+            "Amphenol RF BNC plug and jack drawings",
+            "https://www.amphenolrf.com/en-us/assets/file/4067456646/#page=14"
+          ]
+        ]
+      }
+    ],
+    "M27:L20-0-12": [
+      {
+        "title": "POTS loop voltage, dial tone and DTMF",
+        "printed": [
+          120,
+          121,
+          130,
+          131
+        ],
+        "reading": [
+          "In conventional North American analog telephone service, a nominal −48 V central-office battery feeds the idle loop. Off-hook loop current causes voltage drops in the feed and loop, leaving a substantially lower voltage across the set in many installations. A classroom example can use around 6 V off hook, depending on feed design, length and the subscriber equipment. Ringing can add a substantially higher AC voltage.",
+          "A traditional North American dial tone combines 350 and 440 Hz. A keypad encoder sends one row and one column frequency. Rows from top to bottom are 697, 770, 852 and 941 Hz. The usual three columns are 1209, 1336 and 1477 Hz. A fourth extended keypad column uses 1633 Hz."
+        ],
+        "example": "Digit 5 is in row two and column two, giving 770 + 1336 Hz. Dial tone already exists before digits are pressed. Its 350 + 440 Hz pair tells the subscriber the exchange is ready. These are distinct events in a call.",
+        "prompt": "Which tones does digit 9 send on a 12-key keypad?",
+        "answer": "Row three is 852 Hz and column three is 1477 Hz. Use an isolated simulator or documented trainer for practical work rather than accessing a live line."
+      }
+    ],
+    "M27:L19-0-02": [
+      {
+        "title": "Telephony trunks, signaling and hybrid circuits",
+        "printed": [
+          120,
+          122,
+          123,
+          126,
+          130
+        ],
+        "reading": [
+          "A trunk historically connects telephone switches or central offices. Common-channel signaling such as SS7 can carry call setup and control on a signaling network separate from the voice bearer. A competitive local exchange carrier (CLEC) competes with the incumbent local carrier. A local access and transport area (LATA) is a service-area term from U.S. telephone regulation, independent of a numbering area code.",
+          "A telephone hybrid, historically implemented with a coil and a balancing network, separates incoming and outgoing audio between a shared two-wire loop and a four-wire interface. On the transmit side a balanced hybrid reduces excessive sidetone in the receiver. Impedance imbalance sends more of the local voice signal back into the receive path."
+        ],
+        "example": "Twenty-four 64 kb/s voice channels contribute 1.536 Mb/s. A classical DS1/T1 signal adds 8 kb/s of framing for 1.544 Mb/s. The aggregate rate differs from a single channel’s rate. A separate signaling channel or network can establish the call while the voice occupies one of the bearer channels.",
+        "prompt": "A call reaches a subscriber in another area code. Can that alone tell you whether it is interLATA?",
+        "answer": "No. Identify the endpoints’ service-area boundaries and the calling arrangement. Area code is numbering information and a LATA is a service-area boundary."
+      }
+    ],
+    "M02:L04-0-03": [
+      {
+        "title": "Greek symbols in electronics and the guide",
+        "printed": [
+          24
+        ],
+        "reading": [
+          "Use the printed p. 24 alphabet as a lookup. The first eight names are alpha Α/α, beta Β/β, gamma Γ/γ, delta Δ/δ, epsilon Ε/ε, zeta Ζ/ζ, eta Η/η and theta Θ/θ. The next eight are iota Ι/ι, kappa Κ/κ, lambda Λ/λ, mu Μ/μ, nu Ν/ν, xi Ξ/ξ, omicron Ο/ο and pi Π/π. The final eight are rho Ρ/ρ, sigma Σ/σ, tau Τ/τ, upsilon Υ/υ, phi Φ/φ, chi Χ/χ, psi Ψ/ψ and omega Ω/ω.",
+          "Symbols can carry different meanings by context. Ω is the resistance unit ohm while lowercase ω often means angular frequency. The prefix µ in µF means one millionth. In a triode calculation μ may name a unitless amplification factor. Δ before a variable denotes a change."
+        ],
+        "example": "Contrast 2 kΩ, ω = 2πf, a 2 µF capacitor and μ = 20 for an amplifier. The first is a resistance, the second an angular frequency in radians per second, the third a capacitance, and the fourth a relative gain parameter.",
+        "prompt": "A chart marks λ = 2 m and f = 150 MHz. Which symbol gives length, and which gives cycles per second?",
+        "answer": "Lambda is the wavelength in metres. Frequency f gives cycles per second. The product fλ is a propagation speed in metres per second."
+      }
+    ],
+    "M01:L01-0-06": [
+      {
+        "title": "Interpret the older service-safety exercises",
+        "printed": [
+          15,
+          78,
+          181,
+          203,
+          204
+        ],
+        "reading": [
+          "A schematic can contain charged capacitors, a battery, an external backfeed, or more than one supply. Use equipment-specific isolation and approved stored-energy control. In applicable electrical service, a qualified person verifies the de-energized condition with suitable instruments. The safety sequence applies before handling a transistor, a filter capacitor or an unknown shorted assembly.",
+          "Older exercises may name shorting a device terminal, an unspecified chassis return, or a fixed series resistor. Treat these phrases as context-dependent book material. They cannot replace the approved isolation, current-limiting and verification procedures for the equipment and location."
+        ],
+        "example": "A high-voltage rail remains charged despite an open mains switch. First follow the documented isolation and stored-energy procedure. A selected test point must be verified relative to the correct reference. An unqualified person stops and hands the work to an authorized technician.",
+        "prompt": "A colleague says a low reading between two transistor leads establishes that the entire assembly is de-energized. What evidence is missing?",
+        "answer": "Identify every possible source, the designated test points, their references and the specified verification procedure. A reading between two selected device terminals says little about energy on an unrelated rail or capacitor.",
+        "references": [
+          [
+            "OSHA electrical work practices",
+            "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333"
+          ]
+        ]
+      }
+    ]
+  };
+  root.AlfredCetaSourceContent = Object.freeze({
+    tasks, ast, assignments, chapters, unitReviews, appendix, lessonNotes, lessonHeadings, lessonDetails
+  });
 })(globalThis);
