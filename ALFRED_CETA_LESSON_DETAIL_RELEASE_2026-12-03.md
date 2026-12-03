@@ -42,9 +42,9 @@ The 2027 published outline gives the exam scope. Near each topic, printed-page l
 
 The appendix detail also covers optical fiber acceptance angle, legacy display modes, temperature effects in twisted-nematic LCDs, the wire-gauge and armature-path examples, and historical equipment terms. The source guide labels worked problems, corrects the Appendix A Form 2 page ranges and identifies the scanned question text that is unavailable.
 
-### Source limits
+### Answer-key note
 
-- The three Unit 9 stems remain unverified. The physical copy goes from the Chapter 22 quiz on p. 193 straight to Appendix A on p. 194. The publisher key on p. 223 lists Unit 9. Alfred’s Chapters 21–22 review covers the chapter skills with an original example.
+Unit 9 appears only in the answer key on p. 223 in this printing. The Chapter 22 quiz ends on p. 193, and Appendix A starts on the next page, p. 194. Alfred’s original Chapters 21–22 review covers service records and technical writing.
 
 ## Official AST practice
 

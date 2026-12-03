@@ -320,7 +320,7 @@
           <summary>Unit review questions</summary>
           <ul>${content.unitReviews.map(([name,pages,chapterIds]) => `<li>${bookLink(pages,name)} · ${chapterIds.map(n => `<a href="${guideChapterUrl(n)}">Chapter ${n}</a>`).join(' · ')}</li>`).join('')}</ul>
           <p class="small">Unit 4 questions 6–7 were checked against printed p. 84. Review <a href="${lessonDetailUrl(modules.get('M12'), 'L08-0-02', 0)}">MOSFET gate impedance</a> and <a href="${lessonDetailUrl(modules.get('M12'), 'L10-0-02', 1)}">IC package space requirements</a>.</p>
-          <p class="small">In this printing, the Chapter 22 quiz on p. 193 leads directly into Appendix A on p. 194. The ${bookLink([223,223],'answer section lists three Unit 9 items')}. <a href="${technicalWorkReview}">Work Alfred’s Chapters 21–22 review</a> for practice with service records and technical writing.</p>
+          <p class="small">Unit 9 appears only in the ${bookLink([223,223],'answer key on p. 223')} in this printing. The Chapter 22 quiz on p. 193 is followed immediately by Appendix A on p. 194. <a href="${technicalWorkReview}">Work Alfred’s original Chapters 21–22 review</a> for practice with service records and technical writing.</p>
         </details>
         ${groups}
         <section class="card" id="guide-appendix-c" aria-labelledby="guide-appendix-c-title">
