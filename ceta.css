@@ -1073,3 +1073,43 @@ body[data-page="assessments"] .card-grid.two > .card:focus-within {
     transition: none !important;
   }
 }
+
+.course-source-links {
+  margin: 1rem 0;
+}
+
+.guide-review-section,
+#competency-task {
+  margin-block: 1rem;
+}
+
+.guide-review-section > summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.guide-review-section > ul li {
+  margin-block: .5rem;
+}
+
+#competency-task-choice,
+.competency-values {
+  max-width: 100%;
+}
+
+.competency-values fieldset {
+  border: 0;
+  margin: 1rem 0;
+  padding: 0;
+}
+
+.competency-value-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr));
+  gap: .75rem;
+}
+
+.competency-value-fields input {
+  display: block;
+  width: 100%;
+}

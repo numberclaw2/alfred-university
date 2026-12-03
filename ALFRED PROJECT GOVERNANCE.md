@@ -6,6 +6,12 @@
 **Historical source:** the exact `ALFRED PROJECT GOVERNANCE.md` compiled 2026-10-07 from commit `c0e831d22ec7d1c345f8a3629d145d483844635f`, appended **verbatim** after this preface.  
 **Later source of authority:** user's October 2026 CETa-only remodel direction, Phases 1–14 design decisions, and the October 23 user correction calling for university personality/beauty and retention of all valid legacy learning rules.  
 
+### December 2, 2026 · Source practice and study-guide alignment
+
+- The live competencies, ETA’s 100-item AST practice test and the supplied Sixth Edition guide have course routes from the Library, Coverage and Assessments. Each competency has an original task and model response. Calculation checks use the stated units. Tasks that call for physical demonstration identify the supervised evidence required.
+- All 45 assigned readings use printed page numbers from the site’s study-guide scan. The chapter guide covers 22 chapters, unit reviews and both Appendix A forms using question ranges and skill links. Use the publisher's errata for corrections to the book. The AST review links each question to its teaching and a related competency task.
+- Scored exam forms, learner progress and guided checkpoint identities carry over. The added practice is formative. Item-level technical validation of every historical textbook exercise and independent exam readiness validation remain separate from this editorial release.
+
 ### December 2, 2026 · ETA 2027 alignment
 
 - The [currently published ETA competency PDF](https://www.etai.org/comps/CETa_comps.pdf) now governs active course scope with 264 entries across 20 categories. Computer electronics through technician work procedures move from categories 15–21 to 14–20. Earlier release records and assessment attempts use their original edition and numbering.
