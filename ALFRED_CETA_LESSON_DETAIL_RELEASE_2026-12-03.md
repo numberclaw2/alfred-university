@@ -2,6 +2,12 @@
 
 Alfred adds 64 teaching sections to 60 existing Learn pages. Each section explains the concept, works a case and gives a fresh unscored prompt with a separate reasoning reveal. Ten illustrations show selected circuits, plots and hardware. Topic links appear near the beginning of each revised lesson and in course search.
 
+## Original scan follow-up
+
+Three further Learn sections use information recovered from the original guide photos. The Appendix A Form 2 item 6 stem and keyed response are readable in the original. Its lesson works through how an analog receiver can reduce gain as the incoming signal gets stronger. The lower answer choices are still cut off.
+
+Two Chapter 18 walkthroughs use the readable labels in Appendix C. Printed p. 217 covers the UHF and VHF tuners, the shared IF circuit and its video and sound paths. Printed p. 218 covers board F, the four-diode bridge D6103–D6106 and how to distinguish it from the nearby rectifier branches. The guide links directly to each worked example. Some fine connector and wire labels remain faint.
+
 ## Competencies
 
 | ETA reference | Instruction |
@@ -34,9 +40,7 @@ The appendix detail also covers optical fiber acceptance angle, legacy display m
 
 ### Source limits
 
-- Printed p. 84 crops Unit 4 items 6–7. Three Unit 9 items appear in the answer section without their question wording in the supplied scan.
-- Appendix A Form 2 item 6 is partly cropped on p. 202. The linked lesson teaches the visible receiver topic, including compression, automatic gain control and limiting.
-- Some labels in the two Appendix C schematic scans are faint. The course teaches the reading and fault-isolation methods needed to work from a legible drawing.
+- The five unresolved question stems comprise Unit 4 items 6–7, clipped along the left edge of printed p. 84, and Unit 9 items 1–3. The original scan goes from the Chapter 22 quiz on p. 193 straight to Appendix A on p. 194. The publisher key on p. 223 lists Unit 9.
 
 ## Official AST practice
 

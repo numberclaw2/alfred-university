@@ -96,17 +96,21 @@
       return moduleUrl(module.id, 'learn', index >= 0 ? index : 0);
     }
 
-    function detailId(module, page, index) {
-      return `detail-${module.id}-${page.id}-${index + 1}`;
+    function detailId(moduleId, pageId, index) {
+      return `detail-${moduleId}-${pageId}-${index + 1}`;
+    }
+
+    function lessonDetailUrl(module, pageId, index) {
+      return lessonUrl(module, pageId) + '#' + detailId(module.id, pageId, index);
     }
 
     function lessonDetails(module, page, formatText) {
       const details = content.lessonDetails?.[module.id + ':' + page.id] || [];
       const links = details.map((detail, index) =>
-        `<a href="#${detailId(module, page, index)}">${esc(detail.title)}</a>`
+        `<a href="#${detailId(module.id, page.id, index)}">${esc(detail.title)}</a>`
       );
       const sections = details.map((detail, index) => {
-        const id = detailId(module, page, index);
+        const id = detailId(module.id, page.id, index);
         const figure = detail.figure;
         const illustration = figure ? `<figure class="gold-visual">
           <img src="${esc(figure.file)}" alt="${esc(figure.alt)}" loading="lazy">
@@ -143,7 +147,7 @@
         const intro = detail.reading[0];
         return [{
           title: detail.title,
-          url: lessonUrl(module, page.id) + '#' + detailId(module, page, index),
+          url: lessonDetailUrl(module, page.id, index),
           kind: module.id + ' · Teaching page',
           detail: intro.length > 160 ? intro.slice(0, 157) + '…' : intro
         }];
@@ -289,7 +293,7 @@
         return `<details class="card guide-review-section" id="guide-practice-${number}"${String(number) === form ? ' open' : ''}>
           <summary>Appendix A · Practice Exam ${number}</summary>
           <p>${bookLink(rows[0].printed,'Open Practice Exam ' + number)} · ${bookLink([223,223],'Publisher answer section')}</p>
-          ${number === 2 ? `<p class="small">Use the <a href="${errataUrl}#page=2" target="_blank" rel="noopener noreferrer">publisher corrections for Q2 and Q24 ↗</a>. The scan crops part of Q6. Review <a href="${lessonUrl(modules.get('M26'), 'L20-0-11')}">receiver gain and compression</a> for the visible topic.</p>` : ''}
+          ${number === 2 ? `<p class="small">Use the <a href="${errataUrl}#page=2" target="_blank" rel="noopener noreferrer">publisher corrections for Q2 and Q24 ↗</a>. The original scan shows Q6’s wording and keyed choice. The lower answer choices are partly cropped. <a href="${lessonDetailUrl(modules.get('M26'), 'L20-0-11', 1)}">Review analog receiver signal compression</a>.</p>` : ''}
           <div class="table-scroll"><table class="simple-table"><thead><tr><th scope="col">Questions</th><th scope="col">Review by topic</th></tr></thead><tbody>
           ${rows.map(row => `<tr><th scope="row">Q${esc(printRange(row.questions))}<br>${bookLink(row.printed)}</th>
             <td><ul>${row.topics.map(topic => `<li>${esc(topic.topic)}<br><span class="small">${objectiveLinks(topic.objectives)}</span></li>`).join('')}</ul></td></tr>`).join('')}
@@ -306,15 +310,24 @@
           <summary>Chapter ${n} · ${esc(ch.title)}</summary>
           <p>${bookLink(ch.printed,'Read chapter · printed pp. ' + printRange(ch.printed))} · ${bookLink(ch.quiz,(ch.quizLabel || 'Chapter quiz') + ' · printed pp. ' + printRange(ch.quiz))}</p>
           ${Number(n) === 1 ? '<p class="small">Program information reflects the printing. Check the current ETA listing for certification policies.</p>' : ''}
+          ${n === '18' ? '<p><a href="#guide-appendix-c">Appendix C drawing walkthroughs</a></p>' : ''}
           <ul>${ch.sections.map(section => `<li>${bookLink(section.printed)} · ${esc(section.topic)}<br><span class="small">${objectiveLinks(section.objectives)}</span></li>`).join('')}</ul>
           <p class="small">${bookLink([223,223],'Open publisher answer section')}</p>
         </details>`).join('')}
         <details class="card guide-review-section">
           <summary>Unit review questions</summary>
           <ul>${content.unitReviews.map(([name,pages,chapterIds]) => `<li>${bookLink(pages,name)} · ${chapterIds.map(n => `<a href="${guideChapterUrl(n)}">Chapter ${n}</a>`).join(' · ')}</li>`).join('')}</ul>
-          <p class="small">Unit 4 questions 6–7 are cropped on printed p. 84. The answer section lists three Unit 9 items, but their wording is missing from this scan. Use <a href="${guideChapterUrl(21)}">Chapter 21</a> and <a href="${guideChapterUrl(22)}">Chapter 22</a> for the service-record and writing material.</p>
+          <p class="small">The original photo crops the left edge of Unit 4 questions 6–7 on printed p. 84. The ${bookLink([223,223],'answer section lists three Unit 9 items')}. The original scan goes directly from the Chapter 22 quiz on printed p. 193 to Appendix A on p. 194. Use <a href="${guideChapterUrl(21)}">Chapter 21</a> and <a href="${guideChapterUrl(22)}">Chapter 22</a> for the service-record and writing material.</p>
         </details>
         ${groups}
+        <section class="card" id="guide-appendix-c" aria-labelledby="guide-appendix-c-title">
+          <h3 id="guide-appendix-c-title">Appendix C · Circuit drawings</h3>
+          <ul>
+            <li>${bookLink([217,217],'Tuner and IF block · printed p. 217')} · <a href="${lessonDetailUrl(modules.get('M05'), 'L13-0-04', 0)}">Trace the tuner and IF block</a></li>
+            <li>${bookLink([218,218],'Line rectifier · printed p. 218')} · <a href="${lessonDetailUrl(modules.get('M05'), 'L13-0-06', 0)}">Trace the line-rectifier section</a></li>
+          </ul>
+          <p class="small">The walkthroughs use labels checked in the original scan. Some fine connector and wire labels require a sharper copy.</p>
+        </section>
       </section>`;
     }
 

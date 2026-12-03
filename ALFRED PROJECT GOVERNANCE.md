@@ -14,6 +14,8 @@
 
 [Detailed lesson release notes](ALFRED_CETA_LESSON_DETAIL_RELEASE_2026-12-03.md)
 
+- The original guide scan follow-up verifies the Appendix A Form 2 item 6 stem and keyed concept. Three additional Learn sections explain receiver gain control and trace the readable tuner, IF and line-rectifier labels on printed pp. 217–218. The guide flags the five unresolved stems, the clipped Form 2 distractors and the schematic text that still needs a sharper source.
+
 ### December 2, 2026 · Source practice and study-guide alignment
 
 - The live competencies, ETA’s 100-item AST practice test and the supplied Sixth Edition guide have course routes from the Library, Coverage and Assessments. Each competency has an original task and model response. Calculation checks use the stated units. Tasks that call for physical demonstration identify the supervised evidence required.

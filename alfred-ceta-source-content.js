@@ -511,6 +511,33 @@
     ]
   };
   const lessonDetails = {
+    "M05:L13-0-04": [
+      {
+        "title": "Trace the Appendix C tuner and IF block",
+        "printed": [161, 217],
+        "reading": [
+          "Turn printed p. 217 until the two tuners sit on the left. BT-842 is the UHF tuner and BT-802 is the VHF tuner. Follow the selected signal path to IF IN on board A and then to the video IF amplifier, VIF AMP, in IC201. From there, track the video detector toward the video output. Follow the SIF DET branch toward IC202 for sound IF, FM detection, volume control and audio drive.",
+          "Trace signal and control lines separately. The RF and video IF automatic gain control (AGC) blocks adjust gain in response to signal level. AFT, shown at IC151, means automatic fine tuning and responds to a tuning error. Comparing reception on the two bands helps locate a fault on a band-specific path or in the shared IF section. Keep the same signal conditions when you compare the two paths."
+        ],
+        "example": "In a paper service case, a known VHF signal gives a normal picture and sound, but a known UHF signal does not reach the shared IF input. Start with the UHF antenna path, band selection and the BT-842 tuner path. The working VHF result shows that the shared IF and output stages can work under the observed conditions.",
+        "prompt": "The picture is normal, but the sound is missing on both bands. Use the block labels to name the branch and the first blocks you would check.",
+        "answer": "The normal picture supports the common path through video IF and detection. Start at SIF DET and follow the separate sound path through IC202, checking sound IF, FM detection, volume control and audio drive. A shared audio supply, mute control or output fault can also affect both bands."
+      }
+    ],
+    "M05:L13-0-06": [
+      {
+        "title": "Trace the Appendix C line-rectifier section",
+        "printed": [162, 218],
+        "reading": [
+          "Locate the chassis drawing marked F (LINE RECT) on printed p. 218. Start with the power-entry region at lower left. In the upper-right portion, D6103, D6104, D6105 and D6106 form a four-diode bridge. Identify the two AC terminals and the DC output and return by following the lines and diode directions. Then trace from the DC output to the filter and onward to the load.",
+          "D6107 and D6108 are shown on separate rectifier branches. D6109 is marked DAMP beside the relay circuit. Follow each net to identify its function even when adjacent devices share the D prefix. This is a paper trace of an older line-powered circuit. Use the equipment service procedure to establish a safe measurement reference for physical service."
+        ],
+        "example": "In a simplified 60 Hz supply with the same four-diode topology, the service record shows normal AC at the bridge input. The output charges its reservoir capacitor once per cycle, at 60 Hz. A healthy bridge charges twice per cycle, at 120 Hz. An open bridge diode or connection on one conduction path could explain the missing alternate charging pulses.",
+        "prompt": "A different record shows unusually large 120 Hz ripple and low DC voltage under load. What would you check next?",
+        "answer": "Check the load current and the reservoir capacitor. Both charging pulses are still present, so excessive load, lost capacitance or increased capacitor resistance could explain the ripple. Compare the observed current and ripple with the service specifications before identifying a failed component.",
+        "references": [["Tektronix on grounded and floating measurements", "https://download.tek.com/document/51W_10640_1.pdf"]]
+      }
+    ],
     "M01:L12-0-09": [
       {
         "title": "How the CET program developed",
@@ -1613,6 +1640,18 @@
         "example": "If the front stage has F₁ = 2 and G₁ = 10 and a later stage has F₂ = 5, the cascade noise factor is 2 + 4/10 = 2.4, about 3.8 dB. A test level that overloads the front stage invalidates that small-signal calculation and can put spurious signals into the IF.",
         "prompt": "A strong nearby signal makes a weak tuned station disappear and the displayed gain drops. Which checks distinguish deliberate gain control from unintended overload?",
         "answer": "Use approved test levels and compare input/output linearity, gain-control voltage or status, and weak-signal sensitivity with and without the strong input. Check the receiver’s gain-control and overload specifications."
+      },
+      {
+        "title": "Analog receiver signal compression",
+        "printed": [202, 223],
+        "reading": [
+          "Appendix A, Practice Exam 2 item 6 asks what analog receiver signal compression does. The keyed response describes reducing the amplitude of a strong signal within the receive path. An automatic gain control loop senses signal level and turns down the gain of a variable RF or IF stage as the received level rises. This narrows the change in level delivered to later stages.",
+          "In this example the gain change leaves the tuned frequency and modulation mode as they were. A mixer translates frequency, an IF filter sets the accepted bandwidth, and an overloaded amplifier can compress through nonlinearity. The clue for automatic gain control is that the receiver deliberately commands a gain change in response to level."
+        ],
+        "example": "A measured input rises from −75 dBm to −55 dBm. The gain controller changes the stage gain from 45 dB to 30 dB. Using output level = input level + gain, the output changes from −30 dBm to −25 dBm. The input rose by 20 dB and the controlled output rose by 5 dB.",
+        "prompt": "An input rises from −65 dBm to −50 dBm while gain falls from 30 dB to 18 dB. How much did the output level rise?",
+        "answer": "The output moved from −35 dBm to −32 dBm, a 3 dB increase. The 12 dB gain reduction absorbed 12 dB of the 15 dB rise in received level.",
+        "references": [["Analog Devices on receiver gain control", "https://www.analog.com/en/resources/technical-articles/integrated-vga-aids-precise-gain-control.html"]]
       }
     ],
     "M26:L20-0-00": [
